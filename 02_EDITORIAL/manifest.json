@@ -1,0 +1,98 @@
+{
+  "schemaVersion": "RecapsReads-G2-Manifest-V1.1",
+  "studioVersion": "RecapsReads VO Studio V1.1.1",
+  "exportStatus": "APPROVED_G2",
+  "exportedAt": "2026-12-08T01:30:48.653Z",
+  "productionId": "RR_DG001",
+  "bookTitle": "The Picture of Dorian Gray",
+  "author": "Oscar Wilde",
+  "scriptVersion": "SCRIPT_EN V0.1",
+  "scriptLocked": true,
+  "scriptHash": "a09d43aa33144b5847544b1e5418cdc7e43ba5a469c846498fa6d5b0de1b5f88",
+  "storyContext": null,
+  "voiceLock": {
+    "source": "snapshot",
+    "globalProfileId": "gvp_rr_n01_sadaltager_v1_0",
+    "profileId": "RR-N01",
+    "profileName": "RR-N01 — The Storyteller / Male (Sadaltager)",
+    "profileVersion": "V1.0",
+    "category": "male",
+    "promptVersion": "RR-DIR-V1.1",
+    "locked": true,
+    "approvedModel": "gemini-3.8-flash-tts",
+    "approvedAdapterId": "gemini-3.8-metadata",
+    "approvedVoice": "Sadaltager",
+    "accent": "Neutral British English",
+    "targetWpm": 136,
+    "voiceDna": "RR-N01 — The Storyteller / Male / V1.0\nA mature male literary storyteller, apparent age 40–50, warm resonant medium-low baritone, subtle natural grain, neutral British English accent, precise natural articulation, quiet authority, intimate warmth, emotional intelligence and restrained cinematic tension.\nTarget pacing: 134–138 words per minute, default 136 WPM. Maintain meaningful pauses, natural breathing, smooth sentence transitions and controlled expressive intonation.\nAcoustics: Clean dry studio voice; no music, ambience or sound effects.\nBoundaries: Never theatrical, robotic, breathily whispering, shouting or advertising-announcer style.\nOne narrator only. Read strictly the approved verbatim transcript with no additions, omissions, repetitions, paraphrases or character voice impersonation.",
+    "approvedAt": "2026-12-07T13:59:03.686Z",
+    "lockedAt": "2026-12-07T13:59:26.240Z",
+    "referenceAuditionBlobId": "gblob_mig_aud_blob_1796613784901_flnt",
+    "approvedReferenceAuditionId": "mig_proj_rr_dg001_AUD_01"
+  },
+  "licenseEvidence": {
+    "providerTermsChecked": true,
+    "commercialRightsNote": "maksimal 10 free generate audio",
+    "accountTier": "Freee Tier",
+    "verifiedDate": "2026-12-08",
+    "verifiedBy": ""
+  },
+  "g2Approval": {
+    "approved": true,
+    "producerName": "Miftahudin",
+    "signedAt": "2026-12-08T01:30:26.584Z",
+    "notes": "lolos"
+  },
+  "g2GateAudit": {
+    "licenseVerified": true,
+    "voiceAuditionApproved": true,
+    "scriptLocked": true,
+    "allCuesApprovedAndListened": true,
+    "masterBuiltAndFresh": true,
+    "allOffsetsAligned": true,
+    "runtimeWithinTarget": true,
+    "producerSignedOff": true,
+    "canApproveG2": true,
+    "isFullyApprovedG2": true,
+    "blockers": [],
+    "warnings": []
+  },
+  "timeline": {
+    "revisionId": "REV_1796693354476",
+    "builtAt": "2026-12-08T01:29:14.476Z",
+    "isFresh": true,
+    "masterFileName": "NARRATION_MASTER.wav",
+    "resampled48k24BitIncluded": false,
+    "resampled48k24BitLabel": null,
+    "sampleRate": 24000,
+    "channels": 1,
+    "bitsPerSample": 16,
+    "totalFrames": 12857280,
+    "totalDurationSec": 535.72,
+    "totalDurationFormatted": "00:08:55.720",
+    "peakDb": -1.05,
+    "rmsDb": -19.72,
+    "lufsApprox": -20.41,
+    "silenceConfig": {
+      "headSilenceSec": 0.5,
+      "tailSilenceSec": 1.5,
+      "withinSceneGapSec": 0.45,
+      "acrossSceneGapSec": 1.4,
+      "customGapOverrides": {}
+    }
+  },
+  "counts": {
+    "scenes": 10,
+    "cues": 28,
+    "totalWords": 1154,
+    "takes": 28,
+    "apiAttempts": 36
+  },
+  "pricingReference": {
+    "sourceLabel": "https://ai.google.dev/gemini-api/docs/pricing (isi manual sesuai akun)",
+    "updatedDate": "",
+    "usdPer1MInputTokens": null,
+    "usdPer1MOutputAudioTokens": null
+  },
+  "securityNotice": "No API keys, session tokens, or server credentials are included in this export."
+}

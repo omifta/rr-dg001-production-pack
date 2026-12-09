@@ -1,0 +1,66 @@
+# ── OS junk ──────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+desktop.ini
+*.lnk
+
+# ── Editors / IDEs ───────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# ── Temp / scratch ───────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
+*~
+*.log
+tmp/
+temp/
+scratch/
+.cache/
+
+# ── Python (scripts / tooling) ───────────────────────────
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ── Node (scripts / tooling) ─────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Secrets ──────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials.json
+
+# ── Large render / export artifacts ──────────────────────
+# Source markdown, CSV, JSON and approved master images stay tracked.
+# Ignore only transient/intermediate render outputs.
+render_tmp/
+render_cache/
+exports/tmp/
+*.tmp.webp
+*.tmp.png
+*.tmp.mp4
+*.partial

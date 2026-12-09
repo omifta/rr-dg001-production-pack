@@ -1,0 +1,43 @@
+﻿asset_id,asset_type,dependency,status,actual_filename,approved_by,notes
+L01,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L01-D,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L02,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L02-A,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L03,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L03-B,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L03-E,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L03-S,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L04,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L04-F,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L04-N,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L05,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L05-A,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L05-D,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L06,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L06-N,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L08,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L08-D,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L09,environment master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+L09-D,look anchor,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O02,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O03,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O04,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O05,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O06,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O07,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O08,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O11,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+O12,prop master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P01,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P02,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P03,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P04,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P05,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P06,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P07,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+P08,character master,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+PS-00,portrait state,G3 concept approval; actual image QC,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+PS-01,portrait state,P01 approved; PS-00 approved before altered states,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+PS-02,portrait state,P01 approved; PS-00 approved before altered states,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+PS-03,portrait state,P01 approved; PS-00 approved before altered states,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.
+PS-04,portrait state,P01 approved; PS-00 approved before altered states,NOT GENERATED / NOT VERIFIED,,,Use exact filename after QC; no fabricated path.

@@ -1,0 +1,734 @@
+# RECAPSREADS — PRODUCTION HANDBOOK
+
+**RRCH V1.0 | Cinematic Book Summary & Analysis**  
+**Tanggal:** 6 Desember 2026  
+**Production engine:** VideoExpress.ai  
+**Signature style:** RR-S01 — Cinematic Painterly Stylized Realism (Style D)  
+**Metode editorial:** HCBS — Hybrid Cinematic Book Summary  
+**Status:** baseline operasional usulan untuk persetujuan produser; Style D telah dipilih, validasi produksi lintas-shot masih berjalan.
+
+> Great Books. Cinematic Stories. In Minutes.
+
+---
+
+## 00. Cara menggunakan handbook
+
+Handbook ini adalah acuan umum untuk menyusun **Production Pack setiap buku**, bukan naskah atau shot list satu judul. RecapsReads merupakan kanal rangkuman buku terkenal dan bestseller dalam bentuk video YouTube dengan visual bergerak, konsistensi karakter, dan nilai tambah editorial. MDF002 Production Handbook V35.2 digunakan sebagai referensi teknik, bukan sebagai kontrak produksi RecapsReads. Ketentuan khusus karakter, lokasi, dialog, durasi scene, dan rute MDF002 tidak diwariskan.
+
+**Hierarki acuan:** hak penggunaan dan naskah yang disetujui → handbook RRCH versi aktif → Production Pack judul bersangkutan → master dan look anchor approved → actual state footage approved untuk menentukan sambungan berikutnya. Jika actual state berbeda dari rencana, jangan mengubah fakta buku atau beat wajib diam-diam; pilih trim, rerender, atau revisi coverage dengan persetujuan produser jika perlu.
+
+**Status pengetahuan:**
+
+| Label | Makna |
+|---|---|
+| LOCKED | Keputusan yang telah dipilih produser, misalnya Style D dan arah kanal |
+| OBSERVED | Terlihat pada aset aktual yang diperiksa; bukan jaminan hasil lain |
+| BASELINE | Standar kerja V1.0 yang diusulkan dan dapat direvisi berdasarkan hasil |
+| EXPERIMENTAL | Teknik belum terbukti pada setup RecapsReads; uji terbatas |
+| DEFERRED | Bukan bagian workflow aktif |
+
+Semua instruksi berlabel **OPERATOR ONLY** adalah catatan manusia dan tidak dimasukkan ke prompt generator. Semua template berisi `[PLACEHOLDER]` wajib diselesaikan sebelum disalin; Production Pack wajib memuat prompt final lengkap, bukan meminta operator menyusun potongan prompt sendiri.
+
+## 01. Identitas kanal dan kontrak editorial
+
+| Komponen | Standar / arah |
+|---|---|
+| Kanal | https://www.youtube.com/@RecapsReads |
+| Produk utama | Cinematic book summary dengan interpretasi dan analisis orisinal |
+| Format | HCBS: narration-led, silent acting, dialog selektif |
+| Durasi | Target 8–10 menit; default perencanaan 9 menit, bukan durasi paksa |
+| Bahasa | English sebagai baseline untuk audiens internasional; subtitle sesuai kebutuhan |
+| Visual | RR-S01 Style D, palet dan atmosfer berbeda menurut buku |
+| Deliverable | Long-form 16:9; opsi Shorts 9:16 dan aset promosi |
+| Tujuan | Pertumbuhan audiens, retensi, kelayakan monetisasi dan produksi berkelanjutan |
+
+**Prioritas:** akurasi sumber, cerita jelas, nilai analisis, kualitas visual, lalu efisiensi. Penonton tidak perlu melihat setiap kejadian atau percakapan di buku untuk memahami inti dan maknanya. Jangan membuat ringkasan yang dimaksudkan menggantikan keseluruhan karya.
+
+### 01.1 HCBS — editorial mix
+
+Baseline pembagian waktu editorial: 70% storytelling narration, 10% dramatic moments/dialog, 20% commentary dan interpretasi. Ini titik awal, bukan kewajiban atau ambang legal. Dramatic moments boleh berupa silent acting dengan narasi; dialog boleh nol. Analisis tersebar sepanjang video, tidak hanya ditempel di akhir. Buku nonfiksi menggunakan penjelasan konsep, contoh, kontra-argumen dan aplikasi, bukan konflik fiksi yang dipaksakan.
+
+| Elemen | Fungsi |
+|---|---|
+| Narrator | Fakta, premis, hubungan sebab-akibat, lompatan waktu, motivasi dan analisis |
+| Silent acting | Emosi, reaksi, pilihan, aksi penting; tidak berbicara |
+| Dialogue | Beat dramatis singkat bila penting dan hak penggunaan memungkinkan |
+| Inserts / B-roll | Simbol, objek, lingkungan, metafora atau detail yang relevan |
+| Graphics | Nama karakter, timeline atau konsep bila membantu pemahaman |
+
+### 01.2 Struktur episode 9 menit (fleksibel)
+
+| Timecode rencana | Fungsi |
+|---|---|
+| 00:00–00:15 | Cold open: konflik, pertanyaan atau insight yang relevan |
+| 00:15–00:35 | Judul, penulis, premis; spoiler notice bila diperlukan |
+| 00:35–01:30 | Dunia, karakter, konteks atau masalah utama |
+| 01:30–04:15 | Perkembangan konflik/gagasan, analisis yang terintegrasi |
+| 04:15–06:40 | Titik balik, akibat atau temuan utama |
+| 06:40–08:30 | Tema, makna, evaluasi dan interpretasi |
+| 08:30–09:00 | Kesimpulan, siapa yang cocok membaca, CTA singkat |
+
+### 01.3 Research dan hak penggunaan — gate sebelum produksi
+
+- Identifikasi judul, penulis, edisi, bahasa, sumber yang benar-benar diakses, dan status hak penggunaan. Pisahkan isi buku, interpretasi RecapsReads dan ilustrasi rekaan. Jangan mengarang kutipan, fakta atau nomor halaman.
+- Tulis narasi orisinal; gunakan analisis substantif, pilihan peristiwa yang diperlukan dan konteks. Jangan menyalin dialog atau membuat rekonstruksi ekstensif buku modern tanpa dasar hak yang memadai. Gunakan visual simbolik, kritik dan pembahasan bila izin adaptasi belum jelas.
+- Untuk dramatisasi ekstensif, prioritaskan karya yang status public domain-nya sudah diperiksa di wilayah relevan atau karya berlisensi. Edisi, terjemahan dan adaptasi dapat memiliki hak terpisah. Jangan meniru wajah aktor film, mengambil soundtrack atau footage tanpa hak.
+- Catat sumber, lisensi dan izin aset, musik, suara, font, gambar, dan ketentuan alat AI. Kredit/disclaimer tidak otomatis menjadi izin. Tidak ada persentase analisis yang menjamin fair use.
+- Periksa kebijakan YPP, kelayakan mid-roll dan disclosure konten sintetis saat rilis melalui YouTube Help/Studio. Target durasi 8–10 menit bukan jaminan monetisasi; video pendek juga dapat menghasilkan pendapatan bila memenuhi syarat. Handbook ini bukan verifikasi hukum atau kebijakan terkini.
+
+## 02. Production pipeline — Audio First
+
+| Gate | Tahap | Keluaran minimal |
+|---|---|---|
+| G0 | Research & rights | Source/rights ledger, book brief, go/no-go |
+| G1 | Editorial | Naskah English final, fakta dan interpretasi terverifikasi, hook |
+| G2 | Audio First | Master narration, cue sheet aktual, voice direction, ruang untuk dialog |
+| G3 | Visual development | Style DNA, character bible, approved masters, lokasi/props dan look anchors |
+| G4 | Previsualization | Storyboard, visual beats, shot list, action routing, continuity plan |
+| G5 | Create Image | Start images approved; QC style, identity, pose, object dan room |
+| G6 | Generate Video | Take terpilih, trim, QC motion/audio, Last Clean Frame dan actual state |
+| G7 | Post | Picture lock, audio mix, subtitle, color match, export |
+| G8 | Release | Rights/disclosure, metadata, thumbnail, final review |
+| G9 | Learn | Analytics, render cost, usable rate, lessons learned |
+
+Render gambar/video satu shot pada satu waktu untuk adegan berkelanjutan; montase independen boleh dibatch setelah acuan terkunci. Gunakan timing master narration aktual, bukan sekadar estimasi kata. Bila voice-over belum selesai, timing diberi label provisional. Target awal narator 120–145 words/minute; sekitar 1.080–1.305 kata untuk 9 menit penuh tanpa jeda. Kurangi sesuai ruang musik, dialog dan silent beats. Jangan menambah dead air untuk mengejar durasi.
+
+## 03. RR-S01 — Visual Style DNA
+
+**LOCKED:** arah Cinematic Stylized Realism (Style D). **BASELINE:** rumusan RR-S01 V1.2 di bawah; disusun dari pemilihan REF-05, penguatan painterly dan koreksi SC01. Wording lengkap masih perlu diuji lintas judul.
+
+### 03.1 Core Visual DNA — reusable English block
+
+```text
+[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+```
+
+Aspek rasio, umur, freckles, wardrobe, palet dan era **bukan DNA universal**; tetapkan di blok khusus. Master portrait 9:16; long-form scene 16:9. Style berlaku juga untuk insert tanpa manusia, props, atmosfer dan background. Pencahayaan boleh berubah sesuai cerita, tetapi tingkat stylization tidak ikut berubah.
+
+### 03.2 Dual Identity & Style Lock
+
+Master karakter approved adalah otoritas identitas **dan** rendering style, bukan sekadar wajah. Untuk tiap adegan, tambahkan anchor lokasi/lighting yang memang diperlukan. Jangan menyalin studio lighting ke scene. Jangan memasukkan referensi foto realistis sebagai style anchor. Untuk objek atau lanskap tanpa karakter, gunakan approved face-free environment/prop anchor; tidak perlu master wajah.
+
+**PASS:** wajah tetap terbaca sebagai desain karakter yang sama, kulit artistik, sculpted painterly hair, kain/kayu bertekstur kuas, volume 3D, pencahayaan menyatu, tidak menjadi manusia nyata. **REJECT:** photorealistic live-action, kartun ekstrem, lingkungan fotografis yang kontras dengan karakter, perubahan bentuk wajah/umur/proporsi, atau perubahan style sepanjang klip.
+
+### 03.3 Look development per buku
+
+Tetapkan genre, era, palet utama dan aksen, bahan/tekstur, mood, sumber cahaya, lokasi, weather/time dan intensitas stylization. Buat look anchor approved per kondisi ruang/waktu. Misalnya gothic: charcoal, muted burgundy dan cold moonlight; romance klasik: cream, sage, amber. Ini contoh desain, bukan LUT wajib. Tidak perlu meniru studio animasi tertentu.
+
+## 04. Character, location & prop bible
+
+### 04.1 Data minimum
+
+| Bible | Field wajib |
+|---|---|
+| Character | P-ID, nama, age design, face geometry, skin, eyes, hair, body silhouette, wardrobe per scene, ciri khas, master file/version, voice DNA jika berdialog |
+| Location | L-ID, layout, pintu/jendela, furnitur, fixed spatial landmarks, lighting/time, room plate, look anchor, camera axis |
+| Prop | O-ID, bentuk, bahan, warna, skala relatif, jumlah, posisi awal, state transitions, approved insert/reference |
+| Narrator | N-ID, voice source/license, accent, pitch/timbre, pace, pronunciation notes, sample approved |
+
+Master portrait harus netral, dua mata terlihat, satu karakter, pose natural, rambut tidak menutupi wajah, background polos, head-to-mid-torso, lighting lembut, tanpa props. Untuk shot full body, buat body reference tambahan bila diperlukan dan verifikasi terhadap master wajah; jangan mengganti identitas master. Jangan campur kandidat wajah berbeda untuk satu karakter.
+
+### 04.2 Reference routing (baseline adaptasi MDF002)
+
+| Shot | Referensi Create Image |
+|---|---|
+| Clean single | Ref 1: master aktor. Ref 2 opsional: room plate/prop crop bebas manusia |
+| OTS | Satu wajah + tepi bahu kain blur, tanpa kepala kedua; fallback clean single |
+| Two-shot | Ref 1 dan 2: master masing-masing aktor; jelaskan look/ruang via teks |
+| 3+ wajah | Pecah ke coverage single/pasangan sebagai default |
+| Insert/establishing tanpa aktor | Approved prop/environment reference yang sesuai angle dan Style D |
+| Direct continuation | Last Clean Frame approved sebagai active image I2V; jangan rantai frame drift |
+
+Batas dua reference image adalah baseline konservatif dari workflow MDF002, bukan klaim limit universal semua mode/akun VideoExpress. Periksa fitur aktual sebelum pack dikunci. Ref 2 bebas wajah, figur, bayangan manusia dan pantulan. Jangan gunakan full frame dua karakter sebagai ref 2 single. Simpan full frame sebagai acuan operator.
+
+## 05. Shot design, metode dan continuity
+
+Scene (SC) = unit cerita/waktu/lokasi. Shot (SH) = satu coverage kamera. Take (T) = percobaan render. Bedakan shot type dari metode; penamaan pilot lama SC01–SC04 boleh dipertahankan tanpa rename.
+
+| Metode | Routing |
+|---|---|
+| A — Direct continuation | Active image = Last Clean Frame; locked camera; pose/angle/state sama. Evaluasi terhadap master setelah satu continuation, jangan chain drift. |
+| B — Master-anchored | Default untuk clean single, angle baru, insert dan establishing. Hard cut di editor. Gentle push-in opsional, locked bila wajah/style berubah. |
+| C — Motivated action | Satu aksi penting dengan kontak/support terlihat; utamakan single actor, kamera locked. Pisahkan dialog jika gagal. |
+| D — Dual frame | DEFERRED sebagai default; risiko lingkungan berubah dari dua gambar independen. Jika diuji, gunakan endpoint sepadan, cek overlay dan seluruh motion. |
+| R — Reverse action | DEFERRED untuk duduk/berdiri; jangan asumsikan membalik video memperbaiki skala. |
+
+Metode D/R dan single-actor posture change belum tervalidasi untuk RecapsReads. Temuan kegagalan MDF002 adalah peringatan desain, bukan bukti bahwa semua model/style akan gagal.
+
+### 05.1 Prinsip penyutradaraan
+
+- Satu klip = satu shot kontinu, satu tujuan cerita, satu aksi dominan (atau tanpa aksi fisik). Shot baru dibuat sebagai coverage terpisah, bukan meminta native hard cut atau beberapa angle dalam satu generasi.
+- Prioritaskan karakter dominan dan wajah terbaca ketika emosi penting. MCU/CU untuk emosi, medium untuk gestur, wide untuk establishing atau aksi seluruh tubuh. Jangan paksa istilah lens/look yang menimbulkan photorealism; rendering Style D lebih tinggi prioritasnya.
+- Jaga 180-degree axis, posisi layar dan eyeline. Reverse shot boleh menampilkan sisi cahaya berbeda secara fisik benar. Jangan flip shot yang mengubah arah atau wardrobe asimetris.
+- Untuk aksi fisik: tampilkan anggota tubuh dan support yang relevan. Grip → lift → hold, atau lower → contact → release, adalah satu aksi kausal. Jangan minta berjalan, duduk, membuka surat dan berdialog sekaligus.
+- Gunakan elipsis editorial jika aksi tidak perlu dilihat: sealed envelope → cutaway → surat sudah terbuka dengan state termotivasi. Jangan memakai elipsis untuk menyembunyikan morph atau teleport tanpa konteks.
+- Variasi visual datang dari coverage, komposisi, objek dan lingkungan. Jangan mengandalkan push-in pada setiap shot.
+
+### 05.2 Actual state ledger — OPERATOR ONLY
+
+Sebelum render shot berikutnya, catat:
+
+| Field | Isi aktual |
+|---|---|
+| Shot / take / trim | ID, timecode usable in/out, metode, kamera/axis |
+| Character | Master ID, visible face count, pose, posisi layar, eyeline, tangan, emosi, wardrobe |
+| Prop & environment | Objek terlihat dan off-crop, siapa memegang, support, state, room landmarks |
+| Look | Anchor ID, arah cahaya, exposure, WB, kontras, saturasi, texture/style |
+| Audio | Silent/narrator/dialog, kata, speaker, native audio status |
+| Endpoint | Last Clean Frame timestamp, closing state terlihat, inferred/unknown state off-crop, next opening |
+| QC | PASS/AMBER/REJECT, deviation, correction, fallback, approval |
+
+Last Clean Frame mengunci sambungan state terbaru; Scene Look Anchor mengunci warna/lighting tetap untuk lokasi/waktu. Jangan menyamakan dua fungsi tersebut. Properti yang keluar frame tidak otomatis hilang atau kembali ke meja; jika endpoint tidak terlihat, label UNKNOWN/INFERRED dan pilih coverage yang tidak menimbulkan kontradiksi.
+
+## 06. Create Image — prompt architecture
+
+**OPERATOR ONLY:** pilih reference sesuai routing. Tulis prompt English, lengkap, konsisten dengan gambar acuan dan tujuan shot. Prioritas: reference authority → core DNA → identity/wardrobe → visible state/action readiness → environment → composition → lighting → restrictions. Hapus instruksi yang tidak relevan; tidak boleh ada dua pose, dua angle atau dua lighting yang bertentangan. Untuk scene berisi karakter, jangan mengulang detail wajah generik yang bertentangan dengan master approved.
+
+### 06.1 Master portrait — template
+
+```text
+[VISUAL STYLE — RR-S01]
+Premium cinematic painterly stylized realism. Sophisticated 3D
+animated character rendering, believable anatomy appropriate to age,
+subtle facial stylization, organic skin shading, moderately sized
+expressive eyes, sculpted painterly hair, visible artistic surface
+textures and tactile fabrics. Not photorealistic or glossy cartoon.
+
+[CHARACTER IDENTITY]
+Exactly one fictional [AGE / CHARACTER / ERA]. [FACE GEOMETRY,
+SKIN, EYES, HAIR, DISTINCTIVE FEATURES, BODY SILHOUETTE].
+This portrait defines the permanent character identity and rendering
+style for all subsequent shots.
+
+[WARDROBE]
+[APPROVED COSTUME, MATERIAL, COLOR, ACCESSORIES].
+
+[COMPOSITION]
+Vertical 9:16 casting portrait, head to mid-torso, eye level,
+slight three-quarter shoulder turn, nearly frontal face, both eyes
+clearly visible, complete hair silhouette, neutral closed lips,
+plain warm-gray studio background, natural headroom.
+
+[LIGHTING]
+Soft broad key, balanced fill, neutral-warm color balance, gentle
+shadows and clear facial details. Preserve painterly surface rendering.
+
+[RESTRICTIONS]
+No photographic skin, hyperrealistic CGI, oversized eyes or head,
+doll-like features, extra character, props, text, logo or watermark.
+```
+
+### 06.2 Scene image — master-anchored single
+
+```text
+[REFERENCE AUTHORITY — HIGHEST PRIORITY]
+Image 1 is the approved [CHARACTER] master and the sole authority
+for facial identity, character design and artistic rendering style.
+Preserve the exact degree of stylization, facial proportions,
+hair silhouette, apparent age and established costume of Image 1.
+The scene must look like a frame from the same animated feature film.
+[IF USED: Image 2 is the approved face-free room/prop plate;
+use it only for spatial, object and lighting continuity.]
+
+[RECAPSREADS VISUAL STYLE DNA — RR-S01]
+Premium cinematic painterly stylized realism. Sophisticated 3D
+animated storytelling with believable anatomy, subtle facial
+stylization, organic artistic skin shading, expressive natural eyes,
+sculpted painterly hair, visible brush-like surface treatment and
+tactile materials. Apply the same rendering to character, props,
+furniture and environment. Physically inspired lighting, soft shadows,
+controlled highlights and atmospheric depth. Never live-action.
+
+[VISIBLE CHARACTER AND STATE]
+Exactly one visible character: [NAME, WARDROBE, SCREEN POSITION,
+CURRENT POSE, EYELINE, EXPRESSION, HAND POSITION].
+[VISIBLE PROP COUNT, SUPPORT, CONTACT AND CURRENT STATE].
+
+[ENVIRONMENT]
+[VISIBLE ROOM LANDMARKS / LOCATION, ANGLE-APPROPRIATE BACKGROUND].
+Preserve approved geometry and painterly environmental rendering.
+
+[COMPOSITION]
+Horizontal 16:9 animated feature-film frame. [SHOT SIZE, ANGLE,
+FRAMING, SCREEN POSITION, HEADROOM, REQUIRED CONTACT VISIBILITY].
+
+[LIGHTING AND COLOR]
+[APPROVED PHYSICAL LIGHT SOURCE, WB, EXPOSURE, SOFTNESS,
+CONTRAST, PALETTE]. Preserve approved style under scene lighting.
+
+[RESTRICTIONS]
+No identity or style reinterpretation, photographic skin or background,
+extra face, duplicate prop, unsupported pose, unintended wardrobe
+change, oversized eyes, glossy plastic surfaces, text or watermark.
+```
+
+### 06.3 Other coverage — adaptation rules
+
+- Two-shot: replace reference block with Image 1 = actor A identity/style, Image 2 = actor B identity/style; each distinct, exactly two visible faces. List actual screen position, pose, eyeline and costume for each. No third reference; match lighting by description. If identity blends, use separate singles.
+- Insert: omit character block if no person visible; use approved prop/room plate and exact object state. If hands appear, match sleeves/skin style and established grip; avoid generating an unintended face. Do not describe unseen whole characters.
+- Establishing: environment reference if available; retain core DNA, era, geometry and palette. Define whether human figures are needed; avoid unintended figures.
+- Action start image: establish pre-action state (not mid-action unless explicitly planned), show hands, object/support and enough body to execute movement within frame. Do not start from the intended endpoint.
+- For all variants, include full RR-S01 core or a validated equivalent complete style block. Production Pack must resolve conditional lines and provide copy-ready final prompt for each variant.
+
+## 07. Generate Video — directed motion prompt standard
+
+**Purpose:** memperjelas adegan yang harus terjadi, bukan menjanjikan kepatuhan engine. Prompt panjang saja tidak cukup. Detail harus dapat diamati, berurutan, tidak kontradiktif, dan sesuai kapasitas klip. Definisikan aksi yang boleh terjadi, yang tidak boleh terjadi, serta endpoint. Model bisa mengabaikan batas atau timing; QC adalah bagian wajib.
+
+### 07.1 Prompt priority & action contract
+
+| Priority | Isi |
+|---|---|
+| 1 — Opening & render authority | Active image = exact opening frame, character identity + degree of painterly 3D rendering |
+| 2 — Audio/speaker mode | Silent / one visible speaker; jika dialog, speaker assignment di baris paling atas |
+| 3 — Performance | Tujuan emosi, baseline posture, eye target, ekspresi, gerakan kecil yang diizinkan |
+| 4 — Action beats | Start → one motivated action → settled endpoint; actor, direction, contact/support, timing relatif |
+| 5 — Camera | Satu framing/axis, locked atau satu gentle move; apa yang harus tetap terlihat |
+| 6 — Continuity | Wajah, rambut, body scale, costume, props, room, style, source light, exposure dan palette |
+| 7 — Closing state & exclusions | Pose/prop/kamera yang harus ditahan, larangan aksi ekstra/cut/relighting, next action tidak dimulai |
+
+**Action budget:** satu aksi fisik dominan per shot. Ekspresi kecil, bernapas dan berkedip adalah supporting motion, bukan tugas tambahan. Untuk narrative B-roll, cukup satu gerak lingkungan/kamera yang bermakna. Gunakan hold untuk mendapatkan edit point yang bersih.
+
+**Timing:** nyatakan early / middle / final beat atau persentase, sesuai durasi mode yang tersedia. Contoh klip aktual sekitar 6 detik: 0–1 detik establish, 1–4 detik action, 4–6 detik settle/hold. Ini target penyutradaraan, bukan keyframe yang dijamin engine. Jangan menyebut 8 detik jika mode hanya menghasilkan 6 detik. Jangan menumpuk terlalu banyak aksi agar sesuai target runtime.
+
+**Camera:** locked untuk Method A/C dan aksi sensitif; Method B boleh gentle push-in then hold jika stabil. Hindari zoom ekstrem, orbit, angle change, cut, face reveal, reframing yang menghilangkan kontak penting. Jika framing endpoint perlu berbeda, generate coverage baru dan cut di editor. Boleh menambahkan push-in digital ringan di post bila footage tajam.
+
+### 07.2 Universal I2V — silent acting / narration-led
+
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected image as the exact opening frame and the sole
+visual authority for the approved character design and rendering.
+This is a cinematic painterly 3D animated feature-film shot,
+not live-action. Preserve the exact degree of stylization, artistic
+skin shading, eye proportions, sculpted hair and brush-like
+surface textures on the character, costume, props and environment.
+Do not reinterpret or re-render the scene into photographic realism.
+
+[SILENT PERFORMANCE]
+Exactly [COUNT] visible character(s). [NAME / VISIBLE IDENTIFIER]
+is [ACTUAL SCREEN POSITION, POSE AND EYELINE].
+All visible characters remain silent, with naturally closed lips.
+The intended emotion is [EMOTION], expressed through restrained
+facial performance, natural blinking and subtle breathing.
+
+[ACTION CHOREOGRAPHY — ONE MOTIVATED BEAT]
+Early: [EXACT OPENING STATE AND INITIAL ATTENTION].
+Middle: [ONE OBSERVABLE ACTION OR SUBTLE EXPRESSION CHANGE].
+Final: [SETTLED ENDPOINT AND SHORT CLEAN HOLD].
+[IF OBJECT CONTACT IS REQUIRED: describe grip, trajectory,
+support, release or hold; include object count and state.]
+Do not initiate any subsequent action.
+
+[CAMERA]
+One continuous [LOCKED OR SPECIFIC GENTLE MOVE] shot, established
+axis and perspective. [REQUIRED VISIBILITY / END FRAMING].
+No cut, orbit, abrupt zoom, new angle or face reveal.
+
+[CONTINUITY AND LIGHT]
+Preserve facial identity, apparent age, body/head proportions,
+hairstyle, wardrobe, object geometry and spatial relationships.
+Maintain the opening physical light source, exposure, white balance,
+contrast, saturation, shadow softness and painterly rendering
+on every frame. No flicker, relighting, style drift or background warp.
+
+[CLOSING STATE — HOLD]
+[EXACT VISIBLE CHARACTER, HAND, PROP AND CAMERA ENDPOINT].
+[EXPLICITLY FORBIDDEN UNPLANNED ACTIONS FOR THIS SHOT].
+Quiet consistent ambience only if native audio is generated.
+No speech, narration, music, subtitles or added text.
+```
+
+Narration dibuat terpisah di post, bukan meminta karakter atau native voice video membacakan script. Jika native audio memuat speech tidak diinginkan, mute/replace ambience bila mulut tidak tampak berbicara; jika bibir terlihat berbicara dan bertentangan dengan adegan, reject atau trim bagian valid.
+
+### 07.3 Universal I2V — selective dialogue (bila hak penggunaan jelas)
+
+```text
+[SPEAKER ASSIGNMENT — HIGHEST PRIORITY]
+[NAME, VISIBLE WARDROBE/HAIR, ACTUAL SCREEN POSITION] is the ONLY
+speaking character. All spoken words and lip/jaw motion belong to
+this face. [VISIBLE LISTENER, POSITION, LIPS CLOSED / NO LISTENER
+VISIBLE]. Exactly one native voice.
+
+[OPENING FRAME AND STYLE LOCK]
+Use the selected image as the exact opening frame. Preserve the
+approved facial identity, artistic eye proportions, sculpted
+painterly hair, organic artistic skin shading and brush-like texture
+of this cinematic painterly 3D animated feature-film frame.
+Do not convert the scene into live-action or glossy cartoon.
+
+[PERFORMANCE AND DIALOGUE]
+[ACTUAL POSE, EYELINE AND RESTRAINED EMOTIONAL INTENTION].
+Speak exactly: "[APPROVED ORIGINAL OR AUTHORIZED ENGLISH LINE]"
+[EXACT APPROVED CHARACTER VOICE DNA]. Natural pronunciation,
+[DELIVERY / PAUSE / INTONATION]. Complete the line without adding,
+repeating or changing words. Close lips after the line.
+Listener remains silent. [ONE SUBTLE SUPPORTING GESTURE IF NEEDED].
+
+[CAMERA AND CONTINUITY]
+One continuous [LOCKED OR GENTLE PUSH-IN THEN HOLD] shot.
+Preserve established axis, character proportions, clothing, props,
+room geometry, physical light direction, exposure, white balance,
+contrast, saturation, shadow softness and painterly 3D rendering.
+No cut, new angle, face reveal, morphing, relighting or style drift.
+
+[CLOSING STATE]
+[EXPECTED VISIBLE POSE, HANDS, PROP STATE AND EMOTION].
+Quiet room tone, one native voice only. No second speaker,
+additional dialogue, narration, music or subtitles.
+```
+
+Dialogue length harus muat dalam klip dengan timing suara aktual. Jika tidak muat, pecah di beat kalimat, jangan mempercepat secara tidak natural. Jangan menumpuk native voice dan WAV eksternal untuk dialog sama. Speaker salah atau kata berubah = reject/rerender; clean single B adalah fallback pertama.
+
+### 07.4 I2V action C — contact and support template
+
+```text
+[SILENT ACTION — NO SPEAKER]
+Use the selected image as the exact opening frame. Preserve its
+cinematic painterly 3D animated style, facial design and visible
+artistic surface textures throughout the entire shot.
+[NAME] is the only visible actor, [ACTUAL START POSE].
+
+Early: [OBJECT STATE, HAND POSITION, SUPPORT].
+Middle: [ACTOR'S HAND MAKES CONTACT; ONE CONTROLLED MOVEMENT
+WITH SPECIFIC DIRECTION; OBJECT REMAINS SUPPORTED BY HAND/FLOOR].
+Final: [OBJECT SETTLES ON SUPPORT OR REMAINS HELD; RELEASE ONLY
+IF REQUIRED; BODY AND HANDS SETTLE]. Hold this final state.
+
+Preserve realistic body/head size and limb lengths, facial identity,
+wardrobe, object count and geometry. Keep contact and support visible.
+One continuous locked shot; preserve axis, perspective and room.
+Maintain original exposure, WB, contrast, saturation, shadows and
+painterly rendering. No additional action, independent object motion,
+body morph, duplicate props, new characters, cuts or relighting.
+Mouth closed. Quiet ambience and contact sound only. No speech/music.
+```
+
+Jika dialog + aksi gagal, pecah menjadi silent action C dan dialog-only B; jangan mengulang aksi atau dialog di edit. Jika aksi tidak penting, pakai motivated cut. Single actor sit/stand dan gerakan kompleks masih EXPERIMENTAL; framing harus memperlihatkan pinggul, lutut, kaki, sofa/lantai dan ruang gerak.
+
+### 07.5 Insert / environment motion template
+
+```text
+Use the selected image as the exact opening frame. Preserve the
+approved RR-S01 painterly 3D animated rendering, object geometry,
+material texture, established environment and original lighting.
+[ONE VISIBLE SUBJECT AND ACTUAL STATE].
+[ONE CONTROLLED CAMERA OR ENVIRONMENTAL MOTION].
+[EXPECTED END FRAMING / SETTLED STATE].
+All unmentioned props remain stationary and unchanged.
+One continuous shot; no new human figures, duplicate objects,
+object morphing, flickering, relighting, cuts or style changes.
+No dialogue, narration, music or added text.
+```
+
+## 08. Pilot reference — The Forgotten Letter
+
+**Case ID:** RRTEST / Eleanor / SC01. Bukan buku yang akan direkap; sequence orisinal untuk R&D. Master locked: `MASTER-REF-05.webp` (Eleanor, 27, chestnut wavy bob, hazel-green eyes, emerald high-collar dress). Jangan mencampur REF-01/03/04 sebagai reference wajah Eleanor.
+
+### 08.1 Evidence log (inspeksi aktual 6 Desember 2026)
+
+| Aset / observasi | Status |
+|---|---|
+| Master REF-05 | LOCKED untuk Eleanor; painterly stylized 3D |
+| SC01 image awal | OBSERVED: komposisi kuat, rendering bergeser ke live-action |
+| SC01 image revisi | OBSERVED: painterly 3D kembali pada karakter dan library; wardrobe sedikit berbeda, termasuk detail kancing; wajah sedikit lebih stylized |
+| Prompt correction | Dual Identity & Style Lock + treatment untuk seluruh lingkungan; hasil image revisi selaras dengan arah ini, bukan bukti kausal tunggal |
+| SC01 video | 1920 × 1080, 24 fps, 145 frame, 6,041667 detik; audio stream tersedia |
+| Sample frame 0 / 1,21 / 2,42 / 3,62 / 4,83 / 6,00 s | Style relatif terjaga; Eleanor mengangkat amplop, kamera mendekat ke wajah; tidak terlihat perubahan skala tubuh ekstrem pada sampel |
+| Action deviation | Rencana awal amplop tetap di meja; aktual diangkat. Sekitar 2,42 s segel terlihat utuh; endpoint close-up membuat amplop/tangan keluar frame |
+| Endpoint | Eleanor duduk, pandangan ke bawah; status amplop di tangan merupakan inferensi dari frame sebelumnya, bukan fakta yang terlihat pada frame akhir |
+| Approval | Visual footage approved pada review sebelumnya; audio isi belum diverifikasi, keseluruhan motion frame-by-frame belum diaudit pada revisi ini |
+
+Sumber lokal: `Image 1 approved ELEANOR master, sole facial_identity.webp` (image awal), `[REFERENCE AUTHORITY — HIGHEST PRIORITY]__Image 1.webp` (image revisi), `A cinematic medium shot with a gentle push-in that ends on a___.mp4` (video). Exact prompt I2V yang benar-benar dikirim operator tidak tersedia lengkap; nama file dan prompt usulan sebelumnya tidak cukup membuktikan wording yang digunakan. Jangan mengklaim prompt template baru sudah berhasil dirender.
+
+### 08.2 Example A — SC01 strict intended silent acting (template test, bukan instruksi rerender)
+
+**OPERATOR ONLY:** gunakan approved revised SC01 image sebagai active image. Rencana awal adalah mengamati amplop tanpa mengangkatnya. Jika gerak amplop memang dibutuhkan, gunakan Example B, bukan menumpuk dua prompt. SC01 yang approved tidak perlu dirender ulang hanya untuk membuktikan template.
+
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected image as the exact opening frame. Preserve
+Eleanor's approved painterly 3D animated facial design, natural
+stylized eyes, chestnut wavy hair, emerald high-collar dress,
+brush-like fabric texture and the handcrafted library environment.
+Maintain the exact artistic rendering of the opening image.
+This is an animated feature film, not live-action.
+
+[SILENT PERFORMANCE AND ACTION]
+Eleanor is seated on screen right at the wooden library table.
+One sealed cream envelope with a red wax seal lies flat on the table.
+Her hands maintain their opening positions beside/on the envelope.
+Early: she quietly attends to the envelope, with lips closed.
+Middle: her gaze subtly settles on the wax seal, with gentle breathing
+and one natural blink. Her hands remain resting and do not move it.
+Final: she holds the same seated posture and restrained curiosity.
+The envelope remains flat, sealed and stationary throughout.
+
+[CAMERA AND LIGHT]
+One continuous locked medium-wide shot. Keep her face, hands and
+envelope visible. Preserve the window on screen left, furniture,
+bookshelves, soft warm afternoon light, shadow softness, exposure,
+white balance, contrast and painterly color palette.
+
+[CLOSING STATE — HOLD]
+Eleanor remains seated, both hands resting, envelope flat and sealed
+on the table. No lifting, sliding, opening, tearing or reading the
+letter. No speech, exaggerated smile, new object, cut, zoom,
+relighting, identity drift, body morph or conversion to live-action.
+Quiet library ambience only; no music or narration.
+```
+
+### 08.3 Example B — intentional envelope lift (Method C, EXPERIMENTAL wording)
+
+```text
+[OPENING FRAME AND STYLE LOCK]
+Use the selected image as the exact opening frame. Preserve
+Eleanor's facial identity, mature stylized eye proportions,
+chestnut painterly hair, emerald high-collar dress and artistic
+skin shading. Preserve the painterly 3D library, all brush-like
+material textures and the opening warm window lighting.
+Never reinterpret this shot as live-action.
+
+[SILENT ACTION — ONE ENVELOPE LIFT]
+Eleanor remains seated on screen right. A single cream envelope
+with a red wax seal is flat on the wooden table before her.
+Early: she looks down and gently takes hold of the envelope edges
+with both hands, fingers making natural contact.
+Middle: she slowly lifts the sealed envelope once to a comfortable
+height above the table, supported by both hands; it stays intact.
+Final: she holds it steady and looks at the red wax seal with quiet
+curiosity. Her lips remain closed. No further action begins.
+
+[CAMERA AND CONTINUITY]
+One continuous locked medium shot. Keep the face, both hands,
+envelope and tabletop visible throughout the action and final hold.
+Preserve facial design, body/head size, limb lengths, finger count,
+wardrobe, envelope geometry, room layout and established axis.
+Maintain the physical window light, exposure, white balance,
+contrast, saturation and the exact painterly 3D rendering.
+
+[CLOSING STATE — HOLD]
+Eleanor is seated, holding exactly one sealed envelope with both
+hands; the red wax seal is unbroken and visible.
+No opening, tearing, reading the contents, putting it down,
+second lift, speech, exaggerated reaction, new person or object,
+cut, zoom, morphing, background warp or relighting.
+Quiet library ambience and soft paper contact only. No narration/music.
+```
+
+### 08.4 Handoff pilot berikutnya
+
+Gunakan actual state SC01. SC02 sebaiknya insert amplop yang dipegang, setelah memeriksa frame 2,42–3,62 detik untuk detail grip/arah/segel; gunakan crop/plate yang aman. Jangan langsung memakai SC02 lama (amplop diam di meja). Jika pose endpoint tidak dapat dipastikan, gunakan trim/coverage yang mendukung sambungan. SC03 surat terbuka dapat menjadi elipsis setelah insert segel utuh jika pembukaan dapat dipahami; jika aksi pembukaan wajib, buat action bridge. SC04 reaksi emosional. Naskah/timing pilot 30 detik harus dicocokkan dengan audio dan klip aktual; empat klip 6 detik saja tidak otomatis mencapai 30 detik. Pilot belum merupakan bukti konsistensi sepanjang episode.
+
+## 09. Quality control, rerender & fallback
+
+| Gate | PASS | REJECT / tindakan |
+|---|---|---|
+| Image identity | Face match, count, age, costume, pose, eye/limb anatomy | Swap, duplicate, wajah berbeda, anatomi rusak → regenerate dari master |
+| Image style | Character + world painterly RR-S01 | Live-action, plastic/cartoon ekstrem, photographic room → perbaiki authority dan style block |
+| Motion | Awal, tengah, akhir dan seluruh aksi stabil | Morph, flicker, body scale, prop warp, unsupported contact → reject/trim valid |
+| Acting & action | Emosi, aksi dan endpoint sesuai naskah/approved revision | Unplanned gesture/action → evaluasi narrative impact, jangan otomatis approve |
+| Camera & environment | Axis, geometry, screen direction, framing dan support benar | Native cut, warp, crossing axis, hilang objek tanpa alasan → alternate coverage |
+| Audio | Silent atau speaker benar, kata lengkap, ambience sesuai | Wrong speaker, dialogue berubah, unwanted visible speech → reject; mute bila visual aman |
+| Boundary | State, style, look, props dan eyeline antarklip masuk akal | Teleport / state contradiction / style drift → reroute; minor tonal match di post |
+| Editorial | Fakta, analisis, pacing, rights dan final audio/visual aman | Revisi naskah/edit; jangan sekadar mengejar runtime |
+
+**QC procedure:** compare master dan look anchor side by side; scrub motion seluruh klip, tonton normal speed dengan audio, periksa sambungan pada timeline. Simpan Last Clean Frame dari bagian usable, bukan otomatis frame terakhir. Gunakan GREEN/PASS (layak), AMBER (koreksi terbatas / approval perubahan), RED/REJECT (hard failure). Skor artistik 0–100 opsional untuk perbandingan; tidak membatalkan hard gate dan tidak dianggap metrik objektif.
+
+### 09.1 Stop rule dan troubleshooting
+
+Baseline: satu kandidat + satu retry terarah per pendekatan bermasalah, setelah itu ubah metode atau edit. Bukan batas teknis platform. Catat prompt/version dan variabel yang berubah; jangan ubah semua sekaligus.
+
+| Problem | Fallback |
+|---|---|
+| Style berubah ke live-action | Tegaskan master sebagai identity + style authority; painterly treatment untuk seluruh environment; hapus kata fotografis yang tidak perlu; rerender image dulu |
+| Style drift saat I2V | Active image approved + style lock opening dan continuity; kurangi gerak dan locked camera; jika gagal, alternatif coverage |
+| Aksi ekstra | Tegaskan opening/endpoint, allowed motion dan prop invariants; kurangi aksi/camera; accept hanya jika cerita dan continuity tetap benar dan perubahan dicatat |
+| Body scale / contact failure | Single actor, satu aksi dengan support; jika gagal gunakan insert/elipsis yang masuk akal |
+| Face drift / duplicate | Master-anchored clean single; jangan chain drift atau campur master |
+| Room/lighting berubah | Gunakan look anchor/room plate sesuai angle; minor tone correction boleh; geometry/relighting berat reject |
+| Salah speaker | Single visible face, speaker lock di awal, satu voice; tidak menutupi lip-sync salah dengan VO |
+| Waktu produksi tinggi | Eliminate nonessential bridges, gunakan relevant B-roll/graphic, bukan pengulangan footage pengisi durasi |
+
+## 10. Post-production & release
+
+- **Picture:** susun menurut master narration aktual, beat emosi dan continuity. Hard cut, reaction cut, insert, montage dan J/L cut yang termotivasi. Jangan menyembunyikan morph dengan dissolve. Jaga variasi shot size dan ritme tanpa mengorbankan pemahaman.
+- **Color:** match scene look anchor sebelum grade kreatif. Periksa exposure, WB/tint, contrast, shadows/highlights, saturation, kulit dan warna material. Jangan grading untuk mencoba memperbaiki style drift atau identitas rusak.
+- **Audio:** narator menjadi prioritas, natural pronunciation dan pace; gunakan room tone, foley sesuai kontak dan score berlisensi. Mute native audio yang mengganggu bila visual aman. Jangan menggandakan voice tracks. Baseline internal jika meter tersedia: dialog/narasi representatif sekitar -16 LUFS, final true peak ≤ -1 dBTP; bukan aturan platform.
+- **Export:** 16:9, 1080p bila sumber mendukung, fps dominan (pilot 24 fps), H.264 MP4, AAC 48 kHz bila tersedia. Jangan mengklaim upscale sebagai native detail. Subtitle dibuat di post. Tonton final di layar dan ponsel, cek teks, visual, audio, hak media.
+- **Packaging:** judul berisi nama buku + angle yang relevan, thumbnail dengan satu fokus, deskripsi sumber/AI secara transparan, chapters, CTA, playlist dan end screen. Satu buku dapat menghasilkan satu long-form, tiga Shorts yang diedit ulang secara editorial dan satu community post. Jangan upload varian repetitif tanpa nilai baru.
+- **Growth review:** simpan impressions, CTR, retention 30s, average view duration, average percentage viewed, watch hours, subscriber change, traffic sources, komentar dan waktu produksi. Baseline eksperimen (bukan jaminan): CTR 5–8%, retention 30s ≥70%, APV 45–55%, usable rate ≥75%; sesuaikan dengan data aktual dan sumber trafik. Mulai dengan jadwal yang realistis; jangan memaksakan 2–4 video per bulan jika QC belum stabil.
+
+## 11. Standard Production Pack — deliverables per judul
+
+Contoh struktur folder; semua nama adalah konvensi usulan V1.0. Setiap Pack harus dapat dipakai tanpa mencari-cari prompt dari percakapan lama.
+
+```text
+RR_[BOOKID]_PRODUCTION_PACK_V01/
+  00_README_AND_STATUS.md
+  01_RESEARCH_RIGHTS/
+    BOOK_BRIEF.md
+    SOURCE_RIGHTS_LEDGER.csv
+  02_EDITORIAL/
+    SCRIPT_EN.md
+    NARRATION_CUE_SHEET.csv
+    NARRATION_MASTER.wav
+    PRONUNCIATION_AND_VOICE_DNA.md
+  03_VISUAL_BIBLE/
+    STYLE_AND_LOOK_BIBLE.md
+    CHARACTER_BIBLE.md
+    LOCATION_PROP_BIBLE.md
+    MASTER_ASSETS/
+    LOOK_ANCHORS/
+  04_STORYBOARD_SHOTLIST/
+    STORYBOARD.md
+    SHOT_LIST.csv
+  05_PRODUCTION_PROMPTS/
+    RR_[BOOKID]_SC01_SH01.md
+    ...
+  06_RENDER_QC/
+    RENDER_LOG.csv
+    ACTUAL_STATE_LEDGER.csv
+    APPROVED_IMAGES/
+    APPROVED_VIDEO/
+    LAST_CLEAN_FRAMES/
+  07_POST_PRODUCTION/
+    EDIT_TIMELINE.md
+    SOUND_DESIGN.md
+    SUBTITLES_EN.srt
+    RELEASE_QC.md
+  08_YOUTUBE/
+    TITLE_THUMBNAIL_OPTIONS.md
+    DESCRIPTION_CHAPTERS.md
+    SHORTS_PLAN.md
+  09_LESSONS_AND_ANALYTICS.md
+```
+
+Files yang belum dibuat diberi NOT STARTED / PLACEHOLDER di status; jangan menganggap contoh struktur berarti aset sudah ada. Cue sheet wajib menyertakan actual audio in/out, narration/line verbatim, pronunciation, visual beat dan shot IDs. Untuk dokumen bahasa campuran, operator notes Indonesia, prompt dan narasi English.
+
+### 11.1 Shot pack — template wajib per shot
+
+```markdown
+# RR_[BOOKID]_SCxx_SHxx — [SHOT TITLE]
+
+## OPERATOR ONLY — JANGAN DICOPAS
+- Handbook / Pack / Prompt version:
+- Scene, story beat, narrative function:
+- Shot type: ESTABLISHING / CHARACTER / INSERT / ACTION / REACTION / GRAPHIC
+- Method: A / B / C
+- Priority: MAIN / CONDITIONAL / SKIP
+- Variant: PRIMARY / FALLBACK-ACTION / FALLBACK-DIALOG / ALT-COVERAGE
+- Narration cue ID, exact line, audio in/out:
+- Planned duration / generator duration / usable duration:
+- Reference image 1 / 2 / active image (exact filename):
+- Style ID / Master ID / Look Anchor ID:
+- Previous approved actual state / opening pose / props:
+- Screen position / axis / eyeline:
+- Allowed action / forbidden action / expected endpoint:
+- Camera / audio mode:
+- QC risks and fallback trigger:
+
+## CREATE IMAGE — COPY-PASTE
+[Complete English prompt, all placeholders resolved. For Method A
+use the approved Last Clean Frame; mark Create Image N/A.]
+
+## IMAGE QC — OPERATOR ONLY
+[Identity, style, anatomy, framing, props, support, look and state.]
+
+## GENERATE VIDEO — COPY-PASTE
+[Complete English prompt, all placeholders resolved.]
+
+## VIDEO QC & HANDOFF — OPERATOR ONLY
+- Actual trim and duration:
+- Identity / motion / style / camera / environment / audio:
+- Expected vs actual action and endpoint:
+- Last Clean Frame filename + timestamp:
+- Approved / AMBER / REJECT; reason:
+- Next shot opening and changes to continuity plan:
+```
+
+Fallback yang direncanakan harus memiliki prompt lengkap tersendiri bila siap digunakan. Fallback bukan klip tambahan wajib. Pilih hanya varian yang diperlukan pada final edit.
+
+### 11.2 CSV field definitions
+
+```csv
+# SOURCE_RIGHTS_LEDGER.csv
+source_id,title,author,edition,source_location,accessed_date,claim_or_asset,rights_basis,territory,permission_evidence,verification_status,notes
+# NARRATION_CUE_SHEET.csv
+cue_id,scene_id,audio_in,audio_out,text_verbatim,voice_id,pronunciation,visual_beat,shot_ids,status
+# SHOT_LIST.csv
+order,scene_id,shot_id,shot_type,method,priority,variant,cue_id,planned_seconds,ref1,ref2,style_id,look_anchor_id,opening_state,action,endpoint,dependency,status
+# RENDER_LOG.csv
+shot_id,take_id,asset_type,method,variant,prompt_version,ref_ids,render_seconds,usable_seconds,credits,operator_minutes,identity_qc,style_qc,motion_qc,body_scale_qc,environment_qc,contact_qc,speaker_qc,tone_qc,boundary_qc,status,failure_reason,endpoint_id,notes
+# ACTUAL_STATE_LEDGER.csv
+shot_id,take_id,trim_in,trim_out,lcf_file,lcf_timestamp,characters,pose,screen_position,eyeline,hands,wardrobe,visible_props,offcrop_state,confidence,axis,look_anchor,lighting,audio,actual_endpoint,next_opening,approval,notes
+```
+
+Baris berawalan `#` adalah label dokumentasi, bukan bagian file CSV. Gunakan encoding UTF-8 dan quoted fields untuk koma/newline. Hitung usable rate = jumlah take PASS / total kandidat yang dirender, pisahkan image/video; AMBER dihitung PASS hanya setelah koreksi dan approval. Cost per usable minute = total biaya terkait / menit footage usable unik; catat juga jam operator. Estimasi awal 9 menit / 6 detik = 90 shot bila seluruh durasi berisi footage baru tanpa trim; pada 75% pass rate sekitar 120 percobaan video, belum termasuk image, grafik, trim dan reuse. Ukur durasi usable aktual sebelum menetapkan kuota produksi.
+
+### 11.3 Naming convention
+
+`RR_[BOOKID]_SC01_SH01_B_PRIMARY_T01_IMG_V01.webp`  
+`RR_[BOOKID]_SC01_SH01_B_PRIMARY_T01_VID_V01.mp4`  
+`RR_[BOOKID]_SC01_SH01_T01_LCF_0005p750.png`  
+`RR_[BOOKID]_P01_[NAME]_MASTER_RRS01_V01.webp`  
+`RR_[BOOKID]_L01_LOOK_WARM_AFTERNOON_V01.png`
+
+Pertahankan format file yang sebenarnya; jangan mengganti ekstensi tanpa konversi. Original raw assets tetap disimpan. ID aset immutable; timeline order terpisah. Version prompt, pack dan handbook tidak harus sama. Timestamp LCF harus sesuai frame aktual, bukan contoh nama.
+
+## 12. Release checklist & change control
+
+- [ ] Source dan rights ledger selesai, naskah akurat, nilai analisis jelas.
+- [ ] Audio master dan cue sheet cocok dengan timeline.
+- [ ] Character masters, Style DNA, room/prop anchors approved.
+- [ ] Semua shot terpilih lolos image/motion/style/identity/audio/boundary QC.
+- [ ] Actual state dan endpoint disimpan; tidak ada primary/fallback duplikat.
+- [ ] Tidak ada perubahan aksi/fakta tanpa approval yang diperlukan.
+- [ ] Color match, audio, subtitle, export dan mobile viewing selesai.
+- [ ] Metadata, thumbnail, hak media, disclosure dan kebijakan monetisasi diperiksa saat upload.
+- [ ] Render log, cost, usable rate dan lesson learned dicatat.
+
+**Change control:** revisi minor untuk wording prompt dan klarifikasi; revisi mayor jika mengubah Style DNA, metode editorial atau routing utama. Log: tanggal | versi | issue | evidence | perubahan | status uji | approval. Jangan mengganti master/shot approved hanya karena ada template baru. Uji perubahan dengan shot kontrol, reference sama, durasi/mode sama dan satu variabel utama bila memungkinkan.
+
+### 12.1 R&D backlog
+
+| ID | Uji | Acceptance criteria |
+|---|---|---|
+| T01 | MCU Eleanor di library | Wajah/style match REF-05 pada image dan motion |
+| T02 | Full body di taman | Proporsi tubuh stabil; wardrobe dan style konsisten |
+| T03 | Close-up emosi sedih | Emosi natural; identity dan texture bertahan |
+| T04 | Berjalan di lorong | Kontak kaki, skala tubuh dan environment stabil |
+| T05 | Pencahayaan malam | Style tetap sama, lighting berubah secara termotivasi |
+| T06 | Insert → character continuity | Prop state dan look cocok pada dua coverage |
+| T07 | Detailed action template A/B | Opening, aksi dan endpoint sesuai; catat deviation dan render attempts |
+| T08 | Selective dialogue | Satu speaker, kata benar, lipsync, style stabil |
+
+Jalankan R&D secara terbatas, bukan menghambat pilot. RR-S01 sudah dipilih secara artistik, namun efektivitasnya lintas shot, karakter dan judul belum terbukti. Satu klip tidak mengesahkan semua template.
+
+## 13. Source notes dan batas V1.0
+
+1. **MDF002 Production Handbook V35.2**, 4 Desember 2026, hlm. 2–12 (routing A/B/C, reference, identity, look, prompt, camera, speaker, QC), 18–29 (actual state, drift, stop rule, fallback, naming dan handoff). Diadaptasi secara selektif; bukan sumber narasi atau aturan wajib RecapsReads. Metode D/R tetap ditunda sebagai baseline konservatif. Temuan MDF002 dilaporkan untuk setup tersebut.
+2. **Keputusan RecapsReads dalam diskusi produser:** kanal summary buku terkenal/bestseller, VideoExpress.ai, target 8–10 menit, preferensi Style D, master Eleanor REF-05 dikunci. HCBS, English, struktur 9 menit dan target analytics adalah baseline yang diusulkan dalam diskusi, bukan data performa terukur.
+3. **Aset pilot aktual** sebagaimana tercatat di §08.1: inspeksi image awal/revisi, metadata ffprobe dan enam sampel frame video; belum merupakan audit keseluruhan gerak/audio atau verifikasi exact submitted prompt.
+4. **Tambahan V1.0:** action contract bertahap, strict ending state, full style lock pada image-to-video, template per jenis shot, pack schema, QC log dan stop rule. Ini rancangan operasional untuk diuji, bukan klaim fitur kontrol deterministik VideoExpress.ai atau jaminan hasil. Tidak ada akun/platform yang dijalankan atau render baru dilakukan saat menulis handbook.
+5. Kebijakan platform dan hukum dapat berubah; verifikasi melalui sumber resmi dan hak penggunaan yang relevan per judul. Tidak ada audit Analytics RecapsReads atau benchmarking biaya aktual pada penyusunan ini.
+
+**Prinsip akhir:** Story first. Audio first. Style stays locked. Actual state beats assumed state. Render with intention, edit with discipline. Gunakan AI sebagai alat produksi, bukan sebagai alasan mengabaikan kualitas cerita, hak cipta dan kontribusi kreator.

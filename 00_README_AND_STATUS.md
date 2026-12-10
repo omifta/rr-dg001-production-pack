@@ -1,6 +1,16 @@
 # RR_DG001 — PRODUCTION PACK V0.4 / G4
 
-8 December 2026 · RRCH V1.0 · The Picture of Dorian Gray
+8 December 2026 baseline · handbook governance update 10 December 2026 · The Picture of Dorian Gray
+
+## Handbook and workflow
+
+Active handbook after producer approval and merge of the V1.1 activation PR: [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md). [RRCH V1.0 archive](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) is unchanged; [changelog](00_HANDBOOK/CHANGELOG.md). [AGENTS.md](AGENTS.md) defines repository operator instructions. Earlier pack/prompt version labels are provenance, not a requirement to regenerate assets or change decisions.
+
+G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md) and [tracker](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv). Review cuts per scene with actual audio; no approval inferred from tracker existence. [Production tutorial](07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md) is an operator aid; handbook V1.1 and current approvals govern if tutorial snapshot differs.
+
+## Episode baseline and gate status
+
+Status below records the original V0.4 baseline; consult current registry, tracker, render logs and explicit producer decisions for progress after that baseline. This handbook update does not verify new assets or approve any gates.
 
 G0 CONDITIONAL GO. G1 APPROVED (SCRIPT_EN V0.1 unchanged). G2 producer approved / conditional handoff accepted; master WAV absent, rights evidence follow-up. G3 concept APPROVED by producer; masters/anchors not generated. G4 storyboard / shot list READY FOR REVIEW; no bulk render. G5–G9 pending.
 

@@ -1,6 +1,6 @@
 # AGENTS.md — RecapsReads / RR_DG001
 
-Version: 1.0 | 2026-12-09 | Scope: entire `omifta/rr-dg001-production-pack` repository
+Version: 1.1 | 2026-12-10 | Scope: entire `omifta/rr-dg001-production-pack` repository
 
 ## 1. Role and authority
 
@@ -9,7 +9,7 @@ You are the repository operator for RecapsReads, a narration-led cinematic book 
 Use the current GitHub `main` as the approved repository baseline; verify current status before editing. Follow this production authority order:
 
 1. Verified source/rights constraints and approved narration/script.
-2. Active RecapsReads Production Handbook (RRCH V1.0 unless explicitly superseded by the producer).
+2. Active [RecapsReads Production Handbook RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md), effective after producer approval and merge of the handbook activation PR. Until then V1.0 remains the baseline; [V1.0 archive](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) is preserved unchanged.
 3. Current approved episode Production Pack and producer-approved addenda.
 4. Approved character masters, prop/environment plates and scene look anchors.
 5. Observed state of approved footage for continuity decisions, without silently changing story beats or higher-level locks.
@@ -25,16 +25,17 @@ A specific authorized handoff defines the scope of a revision; it does not overr
 - Reported audio master runtime 535.720 s (00:08:55.720), 28 cues, 10 scenes, 1,154 words. These are baseline values, not new independent measurements.
 - Visual direction: RR-S01 Style D, Cinematic Painterly Stylized Realism; use the exact approved RR-S01 V1.2 core DNA from the pack. Do not rewrite the style block or substitute photorealism, cartoon or another rendering style. Character master portrait 9:16; episode frames 16:9.
 - G3 concept approved; approved rendered masters and anchors must be verified in the asset registry. G4 V0.4 baseline contains 125 planned slots (78 I2V candidates, 47 editorial stills). Do not assume G4, rendered assets or subsequent gates are approved merely because files exist. Read latest status and explicit producer approvals.
-- G4.1 Audio-to-Shot Conform workflow addition is producer-authorized; individual cuts require review. Do not assume its supplement is already installed or its timings approved.
+- G4.1 Audio-to-Shot Conform workflow addition is producer-authorized; individual cuts require review. Its SOP and tracker were merged via PR #2; verify current files and row-level approvals. Do not assume measured timings or cut approval.
 
 Do not reopen G0/G1/G2, redesign established assets, change shot IDs/order/count, switch routing or modify planned timings merely to implement a wording fix. Such changes require a scoped handoff and explicit producer approval. Keep source accuracy and original analysis; no unauthorized adaptation footage, actor likeness, music or unsupported rights claims.
 
 ## 3. Repository map and required reading
 
-Before a revision, read `00_README_AND_STATUS.md`, the applicable target files, current git status and relevant dependencies. Inspect the actual paths; do not invent filenames. Review the active handbook if present or supplied. If missing, apply this baseline and request the exact relevant section if needed rather than assuming details.
+Before a revision, read `00_README_AND_STATUS.md`, the applicable target files, current git status and relevant dependencies. Inspect the actual paths; do not invent filenames. Read the active handbook under `00_HANDBOOK/` and its `CHANGELOG.md`. If absent or conflicting, report the missing source; do not infer its contents or supersede the active version. Older episode file version references are historical provenance, not permission for mass migration.
 
 | Location | Purpose |
 |---|---|
+| `00_HANDBOOK/` | Active RRCH V1.1, byte-preserved V1.0 archive and changelog |
 | `01_RESEARCH_RIGHTS/` | Sources, rights, book brief |
 | `02_EDITORIAL/` | Locked script, cue sheet, audio metadata if present |
 | `03_VISUAL_BIBLE/` | Style, character/wardrobe, locations, props, portrait states and master prompts |
@@ -52,6 +53,8 @@ For a shot revision, read its prompt, shot-list row, relevant cue, asset/wardrob
 - Single actor: one character master plus optional face-free room/prop plate; no second face, figure, human shadow or reflection in the latter. Two actors: two distinct masters; three or more faces: default split coverage. Inserts/establishing: appropriate approved prop/room reference, no face master unless necessary. Two references are a conservative workflow baseline, not a universal platform claim.
 - Method B: default master-anchored independent coverage, cut in editor. Method C: one motivated action with visible contact/support, locked camera; prefer single actor. Method A: direct continuation only when needed, from approved Last Clean Frame (LCF), locked camera and state; evaluate after one continuation. D/R deferred; do not introduce them without authorization.
 - I2V: exact approved opening image, silent performance with naturally closed lips, one continuous shot and one dominant action, early/middle/final beats, controlled camera, continuity locks, settled endpoint and clean hold. No native cuts, extra actions, native narration or music. Keep generator instructions feasible for the selected mode; do not promise exact motion or duration.
+- Visual Narrative Alignment (RRCH §05.3): before rendering, identify cue/phrase, story function, what the viewer must understand, why the visual subject/prop is present, and whether pose, eyeline, expression and composition communicate it. Prefer a still if sufficient; do not invent narrative facts or change coverage without approval.
+- Minimum Effective Prompt (RRCH §07.6): Create Image sets appearance, expression and composition; I2V animates the exact approved opening. Preserve expression unless a motivated change is required. Avoid unnecessary emotion instructions, but retain required identity/style, action, camera, contact, speaker and endpoint constraints. Compare actual footage, not prompt length; record producer-reported versus independently observed evidence.
 - POST STILL: create/use approved still; no I2V. Add gentle movement, titles and author text in editor as specified. Do not turn still slots into motion slots without approval.
 - PRIMARY is the normal route. FALLBACK SINGLE REFERENCE is optional when primary fails; not a mandatory additional render. Keep fallback prompt consistent with the actual single reference used. Stop rule: one candidate plus one targeted retry per failing approach, then change coverage/method with appropriate approval.
 - Portrait states are narrative continuity assets, not live Dorian aging. Preserve the approved state sequence and artwork geometry; use exact pristine master for restoration if approved. No in-shot portrait morph or unapproved adaptation likeness. Verify proposed state/design corrections against the addendum and approvals.
@@ -64,7 +67,7 @@ For a shot revision, read its prompt, shot-list row, relevant cue, asset/wardrob
 - Record observed phrase onset separately from chosen picture cut. Use motivated cuts on meaning, reaction, inserts, match eyeline/axis and purposeful ellipsis; hard cut is default. No forced sentence-end cuts or dissolve to hide broken continuity.
 - Use actual editor frame rate, shared global cut boundaries, zero-based frame indices and exclusive out frames. Adjacent out/in boundaries must match; duration = frame count / fps. Cover audio including planned head/tail and gaps; final picture frame covers the audio endpoint. Record sub-frame rounding without retiming VO.
 - Use `AUDIO_TO_SHOT_CONFORM.csv` for working/approved cut timing, preserving planned columns. Leave measured/conformed fields blank when source audio or edit decisions are unavailable; no fabricated frame rates or markers. Use PENDING CONFORM / CONFORMED — REVIEW / APPROVED / REOPENED per SOP. APPROVED requires producer sign-off. If a cut changes, update both sides of the shared boundary and check adjacent shots.
-- Choose an available generator duration at or above conformed slot duration, with useful trimming handles when practical; verify actual platform mode and rendered length. POST STILL duration is set in editor. Do not force a broken clip to fill a slot. G7 rechecks with selected footage.
+- Choose an available generator duration at or above conformed slot duration, with useful trimming handles when practical; verify actual platform mode and rendered length. POST STILL duration is set in editor. Do not force a broken clip to fill a slot. G7 rechecks with selected footage. Use a rough animatic before bulk I2V; allow motivated cutaways, reaction cuts, hard cuts and audio bridges without changing locked VO. Reopen and record both boundaries if a cut changes.
 - SC01 example (planned only): CUE_001 audio 00:00.500–00:16.210 = 15.710 s; picture sequence 00:00.000–00:17.610 includes 0.500 s head and 1.400 s gap. SH01 6.348 s, SH02 2.967 s, SH03 3.688 s (still), SH04 4.607 s. Symbolic coverage, not one continuous physical action.
 
 ## 6. QC and evidence discipline

@@ -1,12 +1,12 @@
-# RR_DG001 — SOUND DESIGN BIBLE V1.0
+# RR_DG001 — SOUND DESIGN BIBLE V1.1
 
-10 December 2026 | RRCH V1.1 | Production Pack V0.4 supplement | Task RR_DG001_REV_004
+10 December 2026 | RRCH V1.1 | Production Pack V0.4 supplement | Task RR_DG001_REV_004 baseline / RR_DG001_REV_005 library update
 
 **Status:** Producer authorized preparation of this episode-specific sound plan. Creative cues, candidate audio, licenses, mix and final release remain pending review. This document is not an approval of a soundtrack, a new handbook version or a change to narration/picture locks.
 
 ## 1. Authority and purpose
 
-Read [AGENTS](../AGENTS.md), [RRCH V1.1 §10](../00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md), [Style and Look Bible](../03_VISUAL_BIBLE/STYLE_AND_LOOK_BIBLE.md), [scene summary](../04_STORYBOARD_SHOTLIST/SCENE_SUMMARY.csv), [cue sheet](../02_EDITORIAL/NARRATION_CUE_SHEET.csv), [conform SOP](../04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md), [conform tracker](../04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv), [edit timeline](EDIT_TIMELINE.md), and [rights ledger](../01_RESEARCH_RIGHTS/SOURCE_RIGHTS_LEDGER.csv). Baseline inspected on main commit `31a0e663c6422563ec70ef959cbe1906ec4bf9c6`.
+Read [AGENTS](../AGENTS.md), [RRCH V1.1 §10](../00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md), [Style and Look Bible](../03_VISUAL_BIBLE/STYLE_AND_LOOK_BIBLE.md), [scene summary](../04_STORYBOARD_SHOTLIST/SCENE_SUMMARY.csv), [cue sheet](../02_EDITORIAL/NARRATION_CUE_SHEET.csv), [conform SOP](../04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md), [conform tracker](../04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv), [edit timeline](EDIT_TIMELINE.md), and [rights ledger](../01_RESEARCH_RIGHTS/SOURCE_RIGHTS_LEDGER.csv). Original sound-plan baseline inspected on main commit `31a0e663c6422563ec70ef959cbe1906ec4bf9c6`; library revision checked against main `6c002a16e5a538a5118229109c94aeac42e9dac9`.
 
 Narration tells the story; visuals reveal the world; music reveals emotion; silence gives it meaning. Gothic psychological tragedy, aristocratic elegance and cumulative moral decay. Music supports the narrator, never competes with him. Preserve selected RR-N01 Sadaltager VO, cue offsets, script, RR-S01 style and shot order. Mute every native I2V audio track in edit; if the image visibly contains unwanted speech, apply existing visual QC, not merely mute. No synthetic character dialogue. Use restrained non-graphic sound design; no sensational stingers, graphic reenactment sounds or literal screams for the ending. Do not add sounds for actions not present in footage.
 
@@ -44,6 +44,25 @@ Instrumental intimate chamber underscore for a Victorian psychological tragedy, 
 ```text
 Instrumental gothic psychological tension underscore for a refined Victorian literary tragedy. Low sustained cello and viola textures, restrained bowed strings, sparse mildly dissonant harmony and long spaces between musical events. Gradual moral decay and concealed dread, intimate acoustic character, controlled low dynamic intensity. Minimal melodic activity, designed to sit beneath spoken narration. No vocals, jumpscare stingers, horror clichés, trailer percussion, sudden impacts or epic escalation. Quiet clean ending.
 ```
+
+## 3.1 Reusable Music Library — Generate Once, Reuse Intelligently
+
+[MUSIC_PROMPT_BANK.md](MUSIC_PROMPT_BANK.md) supplies eight copy-ready English mood prompts for Gemini App. M01/M02/M03 remain parent families and the original three prompts remain available. Mood IDs are catalog concepts, not generated tracks, licenses or approved cue assignments. `music_mood_options` in [SOUND_CUE_MAP.csv](SOUND_CUE_MAP.csv) is an advisory column; a semicolon denotes alternatives or successive moods, never a requirement to generate or layer all of them. The original family options and planned cue windows remain authoritative for the existing plan.
+
+| Mood ID | Parent | Narrative function | Generation priority |
+|---|---|---|---|
+| M01-A | M01 | Elegant Beauty | Optional; if M01-B is too dark |
+| M01-B | M01 | Mysterious Contemplation | Core; SC01 first |
+| M01-C | M01 | Philosophical Reflection | Optional; first try actual M01 reprise |
+| M02-A | M02 | Tender Romance | Optional; use only if an existing tender passage is inadequate |
+| M02-B | M02 | Melancholy & Loss | Core |
+| M03-A | M03 | Hidden Secrets | Core |
+| M03-B | M03 | Psychological Dread | Optional; first try M03-A |
+| M03-C | M03 | Dark Reckoning | Optional; first try M03 fading to silence |
+
+Operator sequence: identify the cue's emotional function; search existing music; audition usable passages under the locked VO; trim/fade/automate or use silence; generate a new candidate only if there is a material mood/quality gap. Start M01-B with SC01 and review; then M02-B and M03-A if needed. Use Gemini App music generation if the feature is available in the actual account. No fixed model, duration, output format, API or commercial entitlement is assumed. Music-only, no narration/ambience/foley. Check original audio quality and permitted use before adoption. A fresh prompt does not reproduce the actual melody; SC10 should first reuse the selected opening motif (even if the preferred mood label is M01-C).
+
+Keep shared audio binaries in a local/approved `RECAPSREADS_AUDIO_LIBRARY/` outside the episode repo (MUSIC/M01_BEAUTY, M02_FRACTURE, M03_CORRUPTION; AMBIENCE; FOLEY; LICENSES). Preserve originals, unique asset IDs and backup; reference the same audio from multiple timelines without copying or overwriting. Keep episode metadata in the existing registry. Parent → mood → actual candidate is a catalog relationship: e.g. M01 → M01-B → `RR_DG001_M01-B_T01` (example only). The eight mood rows are `NOT SELECTED`, with no actual filename, measured duration, provider or approval. Actual candidate rows are appended only when a file exists; their `parent_family` can point to a mood ID or directly to an existing family, with lineage traceable. Record actual provider/model/plan if displayed, prompt version/block or exact prompt reference, date, unique filename, actual duration/format and evidence in existing registry fields/notes or a referenced local sidecar. Reuse across episodes requires fit and permission for commercial synchronization/editing, reuse and distribution; no AI output is presumed copyright-free. No audio binaries, secrets or account details committed. See §8 for rights and review.
 
 ## 4. Ambience and foley palette
 
@@ -111,8 +130,8 @@ A fader at -20 dB is NOT proof of a 20 dB relative difference. LUFS and dBTP mea
 1. Choose a service/library or original recording; obtain asset-specific rights for intended YouTube commercial use, synchronization/editing and distribution territories as applicable. AI provider/plan and terms must be checked at creation, not assumed. Verify attribution and Content ID restrictions, claim handling and any restrictions on reuse/looping. A public-domain composition does not automatically clear a modern recording.
 2. Record source URL, creator/provider, track ID/version, license evidence location, acquisition date, rights notes and actual filename in [AUDIO_ASSET_REGISTRY.csv](AUDIO_ASSET_REGISTRY.csv). Keep actual files and evidence local/approved storage; do not commit media, private credentials or sensitive account details. Candidate IDs in this registry are not licenses.
 3. A02 in rights ledger remains PENDING until evidence is verified and recorded via a separate authorized revision. Do not claim monetization or distribution clearance from this plan. If evidence is missing or contradictory, replace asset or block release of that mix.
-4. Review candidate solo for quality and artifacts, then under VO. Assign a selected candidate to family ID or append a versioned asset ID with clear parent family; update cue references/notes accordingly. Never erase rejected candidate history. Producer sign-off and rights verification are distinct.
-5. Fill cue-map actual music/ambience/foley IDs and actual global timeline interval only after real editorial review; cue-map one row per cue is a summary, detailed overlapping clips/fades/automation belong in editor timeline or linked local edit log. Record measured mix results only from actual meter/readings. Reopen changed boundaries, keep master unchanged.
+4. Review candidate solo for quality and artifacts, then under VO. Append a unique candidate ID/version with clear parent mood or family; keep concept rows separate and unchanged. Update cue references/notes only after actual selection and review. Never erase rejected candidate history. Producer sign-off and rights verification are distinct.
+5. Treat `music_mood_options` as planning guidance only. Fill cue-map actual music/ambience/foley IDs and actual global timeline interval only after real editorial review; cue-map one row per cue is a summary, detailed overlapping clips/fades/automation belong in editor timeline or linked local edit log. Record measured mix results only from actual meter/readings. Reopen changed boundaries, keep master unchanged.
 
 ## 9. G7 sound QC and release check
 
@@ -124,4 +143,4 @@ A fader at -20 dB is NOT proof of a 20 dB relative difference. LUFS and dBTP mea
 - [ ] Representative VO loudness and complete mix true peak checked where meter available; record actual settings and results; export rechecked.
 - [ ] SC01 pilot approved before broad application; full film review and producer approval documented; all release rights checks remain required.
 
-Limitations: no music/ambience candidates selected or generated, no license verified, no waveform/footage/mix inspected for this revision. Full master WAV remains unavailable for independent inspection. All sound choices and timing directions are proposals for operator review, not actual placement or measured QC. No change to handbook, original pack, picture conform, render logs, script or VO.
+Limitations: no music/ambience candidates selected or generated, no license verified, no waveform/footage/mix inspected for this revision. Full master WAV remains unavailable for independent inspection. All sound choices and timing directions are proposals for operator review, not actual placement or measured QC. Library update adds prompt bank, mood guidance and concept rows only. No change to handbook, picture conform, render logs, script, VO or A02 rights status.

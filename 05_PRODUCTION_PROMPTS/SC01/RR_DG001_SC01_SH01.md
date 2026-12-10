@@ -19,8 +19,10 @@
 ## CREATE IMAGE — COPY-PASTE
 ```text
 [REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P01 master, sole authority for Dorian Gray facial identity and rendering style. Reference 2: approved face-free O02 plate, for object or spatial and lighting cues only.
-Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+Reference 1: approved P01 master, sole authority for Dorian Gray facial identity and rendering style.
+Reference 2: approved face-free O02 plate, for object, spatial and lighting cues only.
+Preserve the approved references' identity, degree of stylization and established geometry.
+Do not introduce any second visible face or any human reflection.
 
 [RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
@@ -43,19 +45,38 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
-Dorian sits beside an ornate mirror, youthful face visible directly, the mirror angled away so only a sliver of empty room reflects.
+[VISIBLE SUBJECT AND DRAMATIC INTENT]
+Exactly one visible living human face: Dorian Gray.
+He is a youthful late Victorian aristocratic man with golden-blond wavy hair, blue-grey eyes, a clean-shaven face and refined oval features. No physical ageing.
+Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt.
 
-[ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, MCU, mirror-side profile. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Dorian is seated beside an ornate wall mirror in his residence.
+He is not posing, not smiling, not admiring himself, and not behaving vainly.
+He appears quietly contemplating the mirror, as if reflecting on the strange idea of seeing the same young face forever.
+His expression is thoughtful, restrained, calm and faintly uneasy.
+
+[COMPOSITION]
+Horizontal 16:9 animated feature-film frame.
+Medium close-up.
+Dorian is shown in a three-quarter side angle near the mirror, with his real face clearly visible to camera.
+His gaze is directed subtly toward the mirror, but his face is not reflected in it.
+The mirror is angled away so it reflects only a narrow sliver of empty room.
+No person appears in reflection.
+Maintain a clear visual relationship between Dorian and the mirror so the mirror reads as a symbolic story element, not a random background prop.
+
+[ENVIRONMENT]
+Late Victorian England, Dorian’s residence.
+Polished walnut desk near a left-side window, ivory walls, dark emerald accents, antique gold details, elegant upper-class interior.
+Show only angle-appropriate elements; approved plate overrides proposed layout.
 
 [LIGHT AND COLOR]
-Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
+Refined residence interior, warm side light from the window, muted emerald, cream, walnut and antique gold, controlled highlights, subtle atmospheric depth.
+The mood is elegant, reflective and faintly unsettling.
 
 [RESTRICTIONS]
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
+Original fictional designs only.
+No actor likeness, no modern objects, no extra face, no duplicate prop, no human reflection, no exaggerated grin, no vanity pose, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark.
+No photographic skin or photographic background, no glossy plastic or exaggerated cartoon look.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)

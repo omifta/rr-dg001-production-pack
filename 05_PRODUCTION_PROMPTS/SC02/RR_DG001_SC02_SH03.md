@@ -1,20 +1,21 @@
 # RR_DG001_SC02_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): First published in 1890 and expanded in 1891,
 - Planned picture slot 00:00:25.904 – 00:00:29.918 (4.014 s); conform using master audio.
-- Generator: POST STILL (0 I2V). Actual usable duration: NOT RENDERED.
+- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O11 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates.
-- Action and endpoint: Post-only date graphic 1890 / 1891, no generated lettering. Hold final described state; no subsequent action
+- Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point. Title, date, notice or end-card text remains an editor-only overlay.
 - Camera: CU, overhead; One restrained motion or editorial crop as described; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O11 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: Use approved still with conservative crop/pan in editor; no I2V. If composition is incompatible, regenerate the still from approved asset; do not invent change.
+- Fallback: Bila I2V gagal, lakukan satu targeted retry. Jika tetap gagal, gunakan approved opening still dengan crop konservatif setelah review; jangan ubah state atau menambah aksi.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
@@ -105,7 +106,16 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
 
 ## GENERATE VIDEO — COPY-PASTE
-N/A — POST STILL. Do not generate video. Post-only date graphic 1890 / 1891, no generated lettering.
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates.
+
+[ACTION AND CAMERA]
+One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
+
+[CONTINUITY AND RESTRICTIONS]
+Preserve the existing clear negative space throughout the move. Do not generate lettering; add the planned title, dates, notice or end-card text in the editor where applicable. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY
 - Actual trim / usable duration: NOT RENDERED

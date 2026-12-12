@@ -1,23 +1,24 @@
 # RR_DG001_SC09_SH10 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_025, actual cue audio in/out 00:07:31.550 – 00:07:58.750; full exact cue: When the servants finally enter, they find the portrait restored to the radiant beauty Basil originally painted. On the floor lies a dead man, withered and scarcely recognisable. Only his rings reveal that he is Dorian Gray. The outward marks of his hidden life return to him. Destroying the image has not destroyed the truth.
 - Intended phrase (not word-aligned): Destroying the image has not destroyed the truth.
 - Planned picture slot 00:07:54.534 – 00:08:00.150 (5.616 s); conform using master audio.
-- Generator: POST STILL (0 I2V). Actual usable duration: NOT RENDERED.
+- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-00 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-F / no living face / N/A.
 - Opening: Restored youthful painted face, brushwork radiant against dim room.
-- Action and endpoint: Post-only slow push, no living face or transformation. Hold final described state; no subsequent action
+- Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
 - Camera: CU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
 - Continuity: L04-F / LK-G; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-00 approved; L04 approved if used; look anchor L04-F approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: Use approved still with conservative crop/pan in editor; no I2V. If composition is incompatible, regenerate the still from approved asset; do not invent change.
+- Fallback: Bila I2V gagal, lakukan satu targeted retry. Jika tetap gagal, gunakan approved opening still dengan crop konservatif setelah review; jangan ubah state atau menambah aksi.
 
-## CREATE IMAGE — OPTIONAL ROOM PLATE ONLY / PRIMARY POST REUSE
-Primary: crop the approved PS-00 artwork itself, without regenerating it. If room context is essential, use a clean room plate and composite the exact original artwork in the editor. The prompt below is optional reference coverage, never the authority for restored artwork.
+## CREATE IMAGE — OPTIONAL ROOM PLATE / EXACT PS-00 REUSE FOR I2V OPENING
+Primary: crop the approved PS-00 artwork itself, without regenerating it; approve this crop or composite as the I2V opening image. If room context is essential, use a clean room plate and composite the exact original artwork in the editor. The prompt below is optional reference coverage, never the authority for restored artwork.
 ```text
 [REFERENCE AUTHORITY — HIGHEST PRIORITY]
 Reference 1: approved PS-00 artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free L04 environment plate. Preserve painting as an inanimate object.
@@ -106,9 +107,19 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
 
 ## GENERATE VIDEO — COPY-PASTE
-N/A — POST STILL. Do not generate video. Post-only slow push, no living face or transformation.
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Restored youthful painted face, brushwork radiant against dim room.
+
+[ACTION AND CAMERA]
+One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
+
+[CONTINUITY AND RESTRICTIONS]
+The portrait is inanimate: painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY
+- Periksa setiap frame usable terhadap PS-00; jika I2V mengubah artwork asli atau detailnya, reject dan gunakan approved still setelah review.
 - Actual trim / usable duration: NOT RENDERED
 - Check opening, middle and closing, full motion, face, painterly style, scale, camera, environment, contact, native audio and cut boundary.
 - Actual endpoint / LCF filename and timestamp: NOT RENDERED

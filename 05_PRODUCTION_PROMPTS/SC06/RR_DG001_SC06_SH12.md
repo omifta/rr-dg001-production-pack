@@ -1,20 +1,21 @@
 # RR_DG001_SC06_SH12 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): At first, it was a private warning.
 - Planned picture slot 00:05:00.654 – 00:05:04.248 (3.594 s); conform using master audio.
-- Generator: POST STILL (0 I2V). Actual usable duration: NOT RENDERED.
+- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change.
-- Action and endpoint: Post-only reuse approved earlier image, no new generation. Hold final described state; no subsequent action
+- Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
 - Camera: ECU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: PS-01 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: Use approved still with conservative crop/pan in editor; no I2V. If composition is incompatible, regenerate the still from approved asset; do not invent change.
+- Fallback: Bila I2V gagal, lakukan satu targeted retry. Jika tetap gagal, gunakan approved opening still dengan crop konservatif setelah review; jangan ubah state atau menambah aksi.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
@@ -105,7 +106,16 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
 
 ## GENERATE VIDEO — COPY-PASTE
-N/A — POST STILL. Do not generate video. Post-only reuse approved earlier image, no new generation.
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change.
+
+[ACTION AND CAMERA]
+One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
+
+[CONTINUITY AND RESTRICTIONS]
+The portrait is inanimate: painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. This is an editorial recall of the earlier PS-01 state, not a new chronological change; use the approved earlier image. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY
 - Actual trim / usable duration: NOT RENDERED

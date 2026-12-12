@@ -1,20 +1,21 @@
 # RR_DG001_SC01_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Handbook RRCH V1.0 (historical) / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Revisi 12 Desember 2026: produser meminta SH03 menjadi I2V dan fokus gambar diperjelas; hasil render dan persetujuan footage masih pending.
 - Cue CUE_001, actual cue audio in/out 00:00:00.500 – 00:00:16.210; full exact cue: Imagine looking into a mirror and seeing the same young face for the rest of your life. Somewhere behind a locked door, a portrait grows older, darker, and more cruel. Would you still want that gift?
 - Intended phrase (not word-aligned): a portrait grows older, darker, and more cruel.
 - Planned picture slot 00:00:09.315 – 00:00:13.003 (3.688 s); conform using master audio.
-- Generator: POST STILL (0 I2V). Actual usable duration: NOT RENDERED.
+- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Slot 3.688 s masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-02 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
-- Opening: Tight crop of the aged painted face; canvas weave visible, no living face.
-- Action and endpoint: Post-only slow push on the approved PS-02 crop; painting stays still. Hold final described state; no subsequent action
-- Camera: ECU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Opening: Crop frontal ketat pada wajah lukisan PS-02; kedua mata dan mulut terbaca jelas, tekstur kanvas terlihat, dengan ruang kecil untuk push. Tidak ada wajah hidup.
+- Action and endpoint: Kamera bergerak maju sangat perlahan ke wajah lukisan; lukisan tetap diam dan tidak berubah. Akhiri dengan framing stabil dan clean hold.
+- Camera: ECU frontal; satu gerak maju kamera yang halus, tanpa perubahan sudut. Narasi terpisah; mute audio native.
 - Continuity: L04-N / LK-D; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-02 approved; L04 approved if used; look anchor L04-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: Use approved still with conservative crop/pan in editor; no I2V. If composition is incompatible, regenerate the still from approved asset; do not invent change.
+- Fallback: Bila I2V gagal, satu targeted retry; jika tetap gagal, gunakan approved still dengan crop/push konservatif di editor setelah review. Jangan ubah keadaan lukisan.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
@@ -44,12 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one inanimate painted figure, same painted Dorian, aged face, sallow tones and moral decay before Basil’s death. No visible living human figure. No additional portrait or reflected face.
-Tight crop of the aged painted face; canvas weave visible, no living face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Portrait stays on fixed rear wall; close crops may exclude room.
-Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
 [LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
@@ -87,12 +87,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one inanimate painted figure, same painted Dorian, aged face, sallow tones and moral decay before Basil’s death. No visible living human figure. No additional portrait or reflected face.
-Tight crop of the aged painted face; canvas weave visible, no living face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Portrait stays on fixed rear wall; close crops may exclude room.
-Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
 [LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
@@ -102,14 +101,23 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ```
 
 ## IMAGE QC — OPERATOR ONLY
-Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
+Bandingkan wajah, ekspresi, tekstur dan geometri dengan PS-02 yang benar-benar disetujui; pastikan kedua mata dan mulut terbaca, margin push cukup, serta L04-N konsisten. Tolak wajah hidup, perubahan state, morph atau detail yang menutupi fokus. PS-02, L04 dan L04-N masih NOT GENERATED / NOT VERIFIED pada registry; tunggu approval dan nama file aktual sebelum render.
 
 ## GENERATE VIDEO — COPY-PASTE
-N/A — POST STILL. Do not generate video. Post-only slow push on the approved PS-02 crop; painting stays still.
+```text
+[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its PS-02 painted identity, aged appearance, fixed expression, facial proportions, canvas weave, brushwork, artwork geometry, composition and cool-neutral light with restrained amber spill. Preserve the approved cinematic painterly stylized realism throughout.
+
+[ACTION AND CAMERA]
+One continuous frontal shot. Early: hold the exact opening image briefly. Middle: make one very slow, slight forward camera push toward the painted face, keeping both eyes and mouth clearly readable. The painting and every painted feature remain completely still and unchanged. Final: gently settle the camera and hold the resulting composition as a clean edit point.
+
+[CONTINUITY AND RESTRICTIONS]
+No living figure, blinking, breathing, speaking, facial movement, aging, morphing or change of expression. No pan, tilt, orbit, cut, abrupt zoom, flicker, relighting, warping, added objects or text. No speech, narration, music or subtitles; mute any native audio in editing.
+```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY
 - Actual trim / usable duration: NOT RENDERED
-- Check opening, middle and closing, full motion, face, painterly style, scale, camera, environment, contact, native audio and cut boundary.
+- Review opening, middle and end against the approved start image: painted identity and expression, canvas texture, stationary artwork, readable eyes/mouth, smooth push, clean hold, lighting, native audio and adjacent cut. Reject blinking, morph, new details or style drift.
 - Actual endpoint / LCF filename and timestamp: NOT RENDERED
 - QC PASS / AMBER / REJECT: NOT TESTED
 - Next shot: check actual edit continuity, never assume planned state is achieved.

@@ -1,7 +1,7 @@
 # RR_DG001_SC07_SH07 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_019, actual cue audio in/out 00:05:52.770 – 00:06:09.340; full exact cue: Dorian is terrified when he later believes he has seen James watching him at his country estate. During a shooting party, a man is accidentally killed. Dorian discovers that the dead man is James. His pursuer is gone, and he feels relieved.
 - Intended phrase (not word-aligned): Dorian is terrified when he later believes he has seen James watching him at his country estate.
 - Planned picture slot 00:05:52.770 – 00:05:58.323 (5.553 s); conform using master audio.

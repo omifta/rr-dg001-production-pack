@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH07 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_016, actual cue audio in/out 00:04:38.880 – 00:04:56.610; full exact cue: But Dorian turns his anger against the artist. He murders Basil, the friend who has finally seen the truth. He then blackmails a former friend, the scientist Alan Campbell, into disposing of the evidence. Another life is drawn into the consequences.
 - Intended phrase (not word-aligned): He murders Basil, the friend who has finally seen the truth.

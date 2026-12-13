@@ -1,7 +1,7 @@
 # RR_DG001_SC09_SH04 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_024, actual cue audio in/out 00:07:15.970 – 00:07:31.100; full exact cue: Unable to endure the portrait's judgment, Dorian decides to destroy it. He attacks the painting, hoping to destroy the evidence of his past and free himself from its power. A terrible cry breaks the silence.
 - Intended phrase (not word-aligned): A terrible cry breaks the silence.
 - Planned picture slot 00:07:27.971 – 00:07:31.550 (3.579 s); conform using master audio.

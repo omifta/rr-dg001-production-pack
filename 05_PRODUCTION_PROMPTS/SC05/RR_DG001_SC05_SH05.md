@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH05 — ESTABLISHING
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
 - Intended phrase (not word-aligned): Years pass.
 - Planned picture slot 00:03:10.630 – 00:03:13.228 (2.598 s); conform using master audio.

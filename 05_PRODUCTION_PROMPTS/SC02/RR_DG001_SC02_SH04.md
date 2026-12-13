@@ -1,7 +1,7 @@
 # RR_DG001_SC02_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): it asks whether a beautiful life can conceal an ugly one.
 - Planned picture slot 00:00:29.918 – 00:00:34.725 (4.807 s); conform using master audio.

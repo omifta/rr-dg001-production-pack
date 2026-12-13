@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH14 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_013, actual cue audio in/out 00:03:37.350 – 00:03:59.580; full exact cue: Dorian discovers that people find it hard to believe the worst about someone who looks so innocent. Meanwhile, the painting preserves the evidence that society overlooks. In our reading, the supernatural portrait exposes a very ordinary human temptation: to care more about appearing good than being good.
 - Intended phrase (not word-aligned): to care more about appearing good than being good.
 - Planned picture slot 00:03:54.738 – 00:04:00.030 (5.292 s); conform using master audio.

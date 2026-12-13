@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH05 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): Then Lord Henry Wotton enters Dorian's life.
 - Planned picture slot 00:00:54.901 – 00:00:58.730 (3.829 s); conform using master audio.

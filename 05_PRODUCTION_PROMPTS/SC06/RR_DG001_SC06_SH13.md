@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH13 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): Now, it is something Dorian is prepared to destroy other people to protect.
 - Planned picture slot 00:05:04.248 – 00:05:09.368 (5.120 s); conform using master audio.

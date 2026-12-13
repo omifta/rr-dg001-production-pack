@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_007, actual cue audio in/out 00:01:39.230 – 00:01:51.750; full exact cue: Dorian soon falls in love with Sibyl Vane, a young actress performing Shakespeare in a modest theatre. Onstage, she embodies all the beauty that art promises Dorian. They become engaged.
 - Intended phrase (not word-aligned): They become engaged.
 - Planned picture slot 00:01:49.653 – 00:01:52.200 (2.547 s); conform using master audio.

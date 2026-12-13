@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Planned picture slot 00:03:05.609 – 00:03:10.630 (5.021 s); conform using master audio.

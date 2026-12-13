@@ -6,7 +6,7 @@ Manual kerja untuk *The Picture of Dorian Gray*, novel revisi 1891 karya Oscar W
 
 ## Bab 01 — Gambaran produksi
 
-HCBS adalah ringkasan dan analisis sinematik dengan narasi asli bahasa Inggris, acting diam tanpa dialog karakter, dan gambar 16:9. **Audio First** berarti narasi yang sudah disetujui menjadi landasan durasi dan makna; gambar mengikuti audio, bukan sebaliknya. `M` adalah kandidat image-to-video (I2V), `S` adalah still untuk editor. Rencana berisi 125 slot, 78 M dan 47 S, 28 cue, 10 scene, sepanjang 535.720 detik. Angka ini rencana, bukan hasil conform atau pengukuran audio baru.
+HCBS adalah ringkasan dan analisis sinematik dengan narasi asli bahasa Inggris, acting diam tanpa dialog karakter, dan gambar 16:9. **Audio First** berarti narasi yang sudah disetujui menjadi landasan durasi dan makna; gambar mengikuti audio, bukan sebaliknya. `M` adalah kandidat image-to-video (I2V), `S` adalah still untuk editor. Rencana berisi 125 kandidat M dengan fallback still editorial (V0.4 historis: 78 M dan 47 S), 28 cue, 10 scene, sepanjang 535.720 detik. Angka ini rencana, bukan hasil conform atau pengukuran audio baru.
 
 ```mermaid
 flowchart LR
@@ -35,8 +35,8 @@ ChatGPT membantu menyiapkan arahan dan handoff untuk keputusan produser; Codex m
 1. **Wajib:** buka [README/status](../00_README_AND_STATUS.md), [storyboard](../04_STORYBOARD_SHOTLIST/STORYBOARD.md), [shot list](../04_STORYBOARD_SHOTLIST/SHOT_LIST.csv), [cue map](../04_STORYBOARD_SHOTLIST/CUE_TO_SHOT_MAP.csv), [cue sheet](../02_EDITORIAL/NARRATION_CUE_SHEET.csv), dan [registry](../04_STORYBOARD_SHOTLIST/ASSET_REGISTRY.csv). Script dan offsets tetap utuh. Folder `01_RESEARCH_RIGHTS` menyimpan sumber dan hak; `03_VISUAL_BIBLE` desain; `05_PRODUCTION_PROMPTS` prompt per shot; `06_RENDER_QC` catatan take; `07_POST_PRODUCTION` edit.
 2. Siapkan penyimpanan lokal yang dibackup untuk audio sumber, master disetujui, kandidat gambar, video, still, LCF, proyek editor, ekspor dan lisensi. **Contoh konvensi lokal, bukan nama file yang sudah ada:** `RR_DG001_SC01_SH01_IMG_T01` atau `RR_DG001_SC01_SH01_VID_T01`, tambahkan ekstensi aktual. Nama harus unik dan tercatat; jangan mengisi filename registry sebelum file nyata ada. Jangan commit WAV atau media besar.
 3. Dapatkan master VO produser yang benar atau selected cue WAV beserta manifest dan offset; cek versi/trim. [manifest.json](../02_EDITORIAL/manifest.json) dan cue sheet adalah metadata, bukan bukti mendengarkan master. Full master tidak tersedia untuk pemeriksaan independen pada penyusunan pack. Hak komersial voice/account juga perlu bukti; [rights ledger](../01_RESEARCH_RIGHTS/SOURCE_RIGHTS_LEDGER.csv) mencatat item yang harus dicek ulang dan sebagian barisnya lebih lama dari status G2. Jangan menyimpulkan VO belum dipilih dari baris lama tersebut.
-4. **Tidak perlu diulang:** G1, G2, script, model suara, cue offsets dan style lock. Konsep G3 sudah disetujui, tetapi gambar master/anchor dan keputusan addendum tetap memerlukan bukti approval. Handbook RRCH V1.0 lengkap tidak tersedia di repository; aturan terpetik dalam AGENTS, pack dan kutipan yang diberikan produser digunakan di sini. Minta bagian handbook yang relevan bila muncul konflik atau rincian yang tidak tersedia.
-5. Buka [SC01 start](../04_STORYBOARD_SHOTLIST/START_HERE_SC01.md) dan [G4 checklist](../04_STORYBOARD_SHOTLIST/G4_APPROVAL_CHECKLIST.md). Review G4 dan [addendum](../04_STORYBOARD_SHOTLIST/G3_CONTROLLED_ASSET_ADDENDUM.md) bersama produser. Usulan full-length versus chest-up, chronology, desain James, P08, props dan lokasi Alan belum otomatis disetujui. Jangan memilih salah satunya hanya karena muncul di prompt.
+4. **Tidak perlu diulang:** G1, G2, script, model suara, cue offsets dan style lock. Konsep REV_007A sudah disetujui. Gunakan handbook aktif RRCH V1.1 dan periksa master aktual.
+5. Buka [SC01 start](../04_STORYBOARD_SHOTLIST/START_HERE_SC01.md) dan [G4 checklist](../04_STORYBOARD_SHOTLIST/G4_APPROVAL_CHECKLIST.md). Review G4 dan [addendum](../04_STORYBOARD_SHOTLIST/G3_CONTROLLED_ASSET_ADDENDUM.md) bersama produser. Konsep dan keputusan REV_007A tercatat dalam addendum. Periksa approval master aktual di registry.
 
 ## Bab 03 — Produksi master aset
 
@@ -44,8 +44,8 @@ ChatGPT membantu menyiapkan arahan dan handoff untuk keputusan produser; Codex m
 
 1. **Karakter:** buka [character prompts](../03_VISUAL_BIBLE/CHARACTER_MASTER_PROMPTS.md), pilih blok karakter P01–P07 yang disetujui; baca [character bible](../03_VISUAL_BIBLE/CHARACTER_BIBLE.md). Portrait master 9:16, identitas orisinal, bibir tertutup. Salin blok English lengkap yang berlaku, termasuk full RR-S01 V1.2 yang disetujui dari pack; jangan menganggap ringkasan gaya sebagai penggantinya. Jika blok master dan style lock tidak selaras, berhenti dan minta handoff koreksi, bukan menebak. Review usia tampak, wajah, rambut, anatomi dan tekstur painterly; produser memilih master.
 2. **Lingkungan:** [environment prompts](../03_VISUAL_BIBLE/ENVIRONMENT_MASTER_PROMPTS.md) dan [location bible](../03_VISUAL_BIBLE/LOCATION_BIBLE.md) menentukan geometri. Buat plate face-free untuk penggunaan bersama karakter; pastikan tidak ada orang, bayangan atau refleksi manusia. Bandingkan letak jendela, pintu, arah cahaya, warna dan skala. Lokasi/anchor yang belum memiliki prompt atau persetujuan lengkap harus ditanyakan, bukan direka.
-3. **Prop:** buka [prop prompts](../03_VISUAL_BIBLE/PROP_MASTER_PROMPTS.md) dan [prop bible](../03_VISUAL_BIBLE/PROP_BIBLE.md). Pilih ID yang diperlukan, pertahankan jumlah dan bentuk. O02 mirror dan O04 lock penting untuk pilot. Props/desain tambahan dalam addendum masih usulan sampai produser menyetujuinya; jangan menggunakan usulan sebagai keputusan final.
-4. **Portrait states:** baca [portrait system](../03_VISUAL_BIBLE/PORTRAIT_EVOLUTION_SYSTEM.md) dan [prompts](../03_VISUAL_BIBLE/PORTRAIT_MASTER_PROMPTS.md). Setelah produser memutuskan geometri PS-00, buat state terpisah PS-01, PS-02, PS-03, PS-04 dengan frame, pose, kostum dan identitas lukisan tetap. PS-00R memakai PS-00 asli jika disetujui. PS-01 adalah perubahan awal, PS-02 sebelum kematian Basil, PS-03 sesudahnya, PS-04 kemunafikan; selesaikan konflik chronology/addendum dengan produser. Jangan morph dalam shot atau memakai wajah lukisan rusak sebagai identitas Dorian hidup. PS-02 di SC01 adalah flash-forward simbolik.
+3. **Prop:** buka [prop prompts](../03_VISUAL_BIBLE/PROP_MASTER_PROMPTS.md) dan [prop bible](../03_VISUAL_BIBLE/PROP_BIBLE.md). Pilih ID yang diperlukan, pertahankan jumlah dan bentuk. O02 mirror dan O04 lock penting untuk pilot. Gunakan konsep REV_007A dan periksa master aktual.
+4. **Portrait states:** baca [portrait system](../03_VISUAL_BIBLE/PORTRAIT_EVOLUTION_SYSTEM.md) dan [prompts](../03_VISUAL_BIBLE/PORTRAIT_MASTER_PROMPTS.md). Setelah master full-length PS-00 lolos QC, buat state terpisah PS-01, PS-02, PS-03, PS-04 dengan frame, pose, kostum dan identitas lukisan tetap. PS-00R memakai master PS-00 asli. PS-01 adalah perubahan awal, PS-02 sebelum kematian Basil, PS-03 sesudahnya, PS-04 kemunafikan. Jangan morph dalam shot atau memakai wajah lukisan rusak sebagai identitas Dorian hidup. PS-02 di SC01 adalah flash-forward simbolik.
 5. **Wardrobe:** gunakan [wardrobe continuity](../03_VISUAL_BIBLE/WARDROBE_CONTINUITY.md) dan ID di shot. Master karakter mengunci identitas dan gaya, bukan pencahayaan studio untuk scene. Dorian tetap muda; kostum berganti hanya sesuai konteks yang disetujui. **Look anchor:** cocokkan [lighting bible](../03_VISUAL_BIBLE/LIGHTING_AND_COLOUR_BIBLE.md), anchor di shot list, dan addendum yang relevan; buat atau pilih gambar aktual setelah keputusan desain. L05-A adalah acuan warm residence dan L04-N schoolroom dingin. Jangan menganggap anchor teks sebagai gambar yang sudah approved.
 6. Untuk setiap kandidat, simpan versi dan referensi aktual; periksa pada ukuran penuh, catat kegagalan dan minta produser memilih. Isi `actual_filename`, status dan `approved_by` di registry hanya berdasarkan hasil nyata dan sign-off. Lanjut ke shot yang bergantung padanya setelah identitas, style, prop dan anchor relevan disetujui. Jika gagal, satu candidate dan satu targeted retry per pendekatan; setelah itu hentikan dan minta approval sebelum mengubah coverage/metode. Jangan mengganti master approved hanya karena prompt baru ada.
 
@@ -140,12 +140,12 @@ Baca empat file shot, [SC01 start](../04_STORYBOARD_SHOTLIST/START_HERE_SC01.md)
 ```mermaid
 flowchart LR
   A[00:00.000 SH01 cermin] -->|06.348| B[SH02 pintu]
-  B -->|09.315| C[SH03 portrait still]
+  B -->|09.315| C[SH03 ECU portrait / I2V]
   C -->|13.003| D[SH04 reaksi]
   D -->|17.610| E[SC02]
 ```
 
-**Semua boundary diagram dalam mm:ss.sss dan planned.** VO CUE_001 dimulai 00:00.500 dan berakhir 00:16.210; gap sampai 00:17.610. Setelah mendengar WAV, keputusan conform dapat berbeda tanpa menggeser cue. Sebelum mulai, produser review G4/addendum dan memilih bentuk portrait; approved P01, PS-00 lalu PS-01 dan PS-02, O02/O04, L05-A dan L04-N, serta catat nama file aktual. Tidak ada filename master yang dapat diasumsikan dari registry.
+**Semua boundary diagram dalam mm:ss.sss dan planned.** VO CUE_001 dimulai 00:00.500 dan berakhir 00:16.210; gap sampai 00:17.610. Setelah mendengar WAV, keputusan conform dapat berbeda tanpa menggeser cue. Sebelum mulai, produser review G4/addendum dengan konsep portrait full-length; approved P01, PS-00 lalu PS-01 dan PS-02, O02/O04, L05-A dan L04-N, serta catat nama file aktual. Tidak ada filename master yang dapat diasumsikan dari registry.
 
 ### SH01 — Dorian dan mirror
 
@@ -161,11 +161,11 @@ flowchart LR
 - **Generate Video:** exact opening image, salin blok video SH02: advance kamera sangat kecil menuju lock yang diam, tanpa pintu bergerak, lalu hold. 5 detik adalah saran prompt **jika tersedia**; pilih mode cukup setelah conform dan trim footage yang bersih. Bila gerak gagal, still approved/crop editorial yang termotivasi adalah fallback yang disebut shot; jangan mengubah rencana tanpa review yang sesuai.
 - **Edit/QC:** cek tidak ada warp, orang atau perubahan lock. Hard cut ke portrait sebagai reveal, bukan bukti bahwa kamera melewati pintu. Catat take, state aktual dan boundary conform pada tiga CSV yang relevan.
 
-### SH03 — portrait rusak, still
+### SH03 — portrait rusak, I2V
 
-- [Prompt SH03](../05_PRODUCTION_PROMPTS/SC01/RR_DG001_SC01_SH03.md); frase: “a portrait grows older, darker, and more cruel.” 00:00:09.315–00:00:13.003, 3,688 detik; B / S. PS-02 approved sebagai referensi utama; L04 bila dipakai, L04-N anchor. Ini flash-forward simbolik, bukan penuaan Dorian hidup.
+- [Prompt SH03](../05_PRODUCTION_PROMPTS/SC01/RR_DG001_SC01_SH03.md); frase: “a portrait grows older, darker, and more cruel.” 00:00:09.315–00:00:13.003, 3,688 detik; B / M. PS-02 approved sebagai referensi utama; L04 bila dipakai, L04-N anchor. Ini flash-forward simbolik, bukan penuaan Dorian hidup.
 - **Create Image:** gunakan crop approved PS-02 atau buat still sesuai blok image SH03 dengan PS-02 dan L04 approved jika dibutuhkan. QC identitas lukisan, pose, frame, tekstur kanvas dan kondisi PS-02; jangan munculkan wajah hidup. Jika crop tidak cocok, regenerate still dari approved asset sesuai shot, bukan ubah desain.
-- **Video:** tidak ada I2V. Di editor lakukan slow push/crop halus pada still, jaga lukisan diam, tanpa morph. Set durasi sesuai conform; hard cut ke SH04 untuk kontras dan pertanyaan. Log still aktual; ledger gunakan N/A untuk motion/LCF jika tidak relevan, dan catat cut pada tracker.
+- **Video:** Gunakan ECU frontal PS-02 dengan kedua mata dan mulut terbaca. Sisakan margin untuk push maju sangat perlahan. Jaga lukisan diam hingga clean hold. Jika artwork atau framing bergeser, gunakan still approved. Catat take dan cut hasil conform.
 
 ### SH04 — reaksi
 
@@ -178,25 +178,25 @@ flowchart LR
 
 - [ ] G4 dan keputusan desain yang relevan direview; master, props dan anchor aktual diapprove dan diregister.
 - [ ] Selected cue/master didengar pada offset yang benar; fps dan shared cuts dicatat, VO tidak berubah.
-- [ ] SH01 image dan motion diuji dahulu; SH02/SH04 independen; SH03 post still saja.
+- [ ] SH01 image dan motion diuji dahulu; SH02/SH04 independen; SH03 menguji push perlahan pada PS-02 yang diam.
 - [ ] Setiap take dicatat termasuk yang gagal; produser memilih, ledger diisi dari footage nyata.
 - [ ] Tonton pilot normal speed dan di ponsel dengan VO, cek identitas/refleksi/continuity; produser review sebelum memperluas produksi.
 
 ## Bab 10 — Roadmap SC02–SC10
 
-Jumlah, cue, durasi dan referensi berikut diturunkan dari shot list; **durasi adalah planned picture**, termasuk gap, bukan durasi ucapan. Daftar referensi adalah gabungan kebutuhan seluruh scene, bukan instruksi upload semuanya sekaligus. Untuk tiap shot gunakan `ref1/ref2`, prompt dan dependency aktual. `O11`, `O12`, `P08` dan desain tambahan yang relevan memerlukan keputusan produser; registry belum membuktikan hasil approved. Scene dapat mengandung referensi/chronology yang bertentangan dengan addendum yang masih usulan: berhenti pada shot terkait dan minta keputusan, jangan memilih diam-diam.
+Jumlah, cue, durasi dan referensi berikut diturunkan dari shot list; **durasi adalah planned picture**, termasuk gap, bukan durasi ucapan. Daftar referensi adalah gabungan kebutuhan seluruh scene, bukan instruksi upload semuanya sekaligus. Untuk tiap shot gunakan `ref1/ref2`, prompt dan dependency aktual. Konsep O11, O12 dan P08 telah disahkan. File master tetap perlu QC.
 
 | Scene dan tujuan | Cue | Slot / detik | M / S | Referensi dari shot list; cek approval & anchor |
 |---|---|---:|---:|---|
-| SC02 — perkenalan buku dan spoiler | CUE_002–CUE_002 | 5 / 22.530 | 2 / 3 | L01, L04, L05, O04, O08, O11, P01, PS-00; anchor L01-D, L04-N, L05-A |
-| SC03 — pertemuan dan permohonan Dorian | CUE_003–CUE_006 | 16 / 59.090 | 12 / 4 | L01, O08, O12, P01, P02, P03, PS-00; anchor L01-D |
-| SC04 — Sibyl dan konsekuensi penolakan | CUE_007–CUE_010 | 20 / 76.790 | 17 / 3 | L03, L05, P01, P02, P03, P04, PS-01; anchor L03-B, L03-E, L03-S, L05-A, L05-D |
-| SC05 — tahun tersembunyi dan potret | CUE_011–CUE_014 | 18 / 80.940 | 10 / 8 | L02, L04, L05, O02, O03, O04, O06, O07, P01, P03, PS-01, PS-02; anchor L02-A, L04-N, L05-A, L05-D |
-| SC06 — Basil dan rahasia | CUE_015–CUE_017 | 17 / 69.710 | 9 / 8 | L03, L04, L05, O04, O05, P01, P02, P06, PS-01, PS-02, PS-03; anchor L03-E, L04-N, L05-A, L05-D |
-| SC07 — masa lalu kembali | CUE_018–CUE_020 | 13 / 58.070 | 11 / 2 | L06, L08, P01, P05; anchor L06-N, L08-D |
-| SC08 — pertobatan semu | CUE_021–CUE_023 | 11 / 51.230 | 7 / 4 | L02, L04, L05, L09, O02, P01, P07, PS-04; anchor L02-A, L04-N, L05-A, L09-D |
-| SC09 — akhir dan pemulihan portrait | CUE_024–CUE_025 | 10 / 44.180 | 4 / 6 | L04, O04, O06, P01, P08, PS-00, PS-04; anchor L04-F, L04-N |
-| SC10 — interpretasi dan CTA | CUE_026–CUE_028 | 11 / 55.570 | 3 / 8 | L01, L03, L04, L05, O02, O11, P01, P02, P04, PS-00, PS-02; anchor L01-D, L03-S, L04-N, L05-A |
+| SC02 — perkenalan buku dan spoiler | CUE_002–CUE_002 | 5 / 22.530 | 5 / 0 | L01, L04, L05, O04, O08, O11, P01, PS-00; anchor L01-D, L04-N, L05-A |
+| SC03 — pertemuan dan permohonan Dorian | CUE_003–CUE_006 | 16 / 59.090 | 16 / 0 | L01, O08, O12, P01, P02, P03, PS-00; anchor L01-D |
+| SC04 — Sibyl dan konsekuensi penolakan | CUE_007–CUE_010 | 20 / 76.790 | 20 / 0 | L03, L05, P01, P02, P03, P04, PS-01; anchor L03-B, L03-E, L03-S, L05-A, L05-D |
+| SC05 — tahun tersembunyi dan potret | CUE_011–CUE_014 | 18 / 80.940 | 18 / 0 | L02, L04, L05, O02, O03, O04, O06, O07, P01, P03, PS-01, PS-02; anchor L02-A, L04-N, L05-A, L05-D |
+| SC06 — Basil dan rahasia | CUE_015–CUE_017 | 17 / 69.710 | 17 / 0 | L03, L04, L05, O04, O05, P01, P02, P06, PS-01, PS-02, PS-03; anchor L03-E, L04-N, L05-A, L05-D |
+| SC07 — masa lalu kembali | CUE_018–CUE_020 | 13 / 58.070 | 13 / 0 | L06, L08, P01, P05; anchor L06-N, L08-D |
+| SC08 — pertobatan semu | CUE_021–CUE_023 | 11 / 51.230 | 11 / 0 | L02, L04, L05, L09, O02, P01, P07, PS-04; anchor L02-A, L04-N, L05-A, L09-D |
+| SC09 — akhir dan pemulihan portrait | CUE_024–CUE_025 | 10 / 44.180 | 10 / 0 | L04, O04, O06, P01, P08, PS-00, PS-04; anchor L04-F, L04-N |
+| SC10 — interpretasi dan CTA | CUE_026–CUE_028 | 11 / 55.570 | 11 / 0 | L01, L03, L04, L05, O02, O11, P01, P02, P04, PS-00, PS-02; anchor L01-D, L03-S, L04-N, L05-A |
 
 ### Urutan kerja dan risiko scene
 

@@ -4,7 +4,7 @@
 
 ## SC01 — Cold open
 
-Picture: 00:00:00.000–00:00:17.610 | 4 shots | 3 I2V candidates
+Picture: 00:00:00.000–00:00:17.610 | 4 shots | 4 I2V candidates
 
 ### SC01_SH01 · 00:00:00.000 → 00:00:06.348
 **CUE_001** — *Imagine looking into a mirror and seeing the same young face for the rest of your life.*
@@ -19,7 +19,7 @@ Picture: 00:00:00.000–00:00:17.610 | 4 shots | 3 I2V candidates
 ### SC01_SH03 · 00:00:09.315 → 00:00:13.003
 **CUE_001** — *a portrait grows older, darker, and more cruel.*
 
-**Panel:** Tight crop of the aged painted face; canvas weave visible, no living face. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slow push on the approved PS-02 crop; painting stays still. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Frontal ECU of the inanimate PS-02 painted face. Both eyes and mouth are readable, with canvas texture and a small framing margin. **Frame:** ECU, frontal; Very slow forward camera push. **Motion:** Move very slowly toward the stationary PS-02 face, preserving both painted eyes and mouth. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC01_SH04 · 00:00:13.003 → 00:00:17.610
 **CUE_001** — *Would you still want that gift?*
@@ -28,12 +28,12 @@ Picture: 00:00:00.000–00:00:17.610 | 4 shots | 3 I2V candidates
 
 ## SC02 — Introduction
 
-Picture: 00:00:17.610–00:00:40.140 | 5 shots | 2 I2V candidates
+Picture: 00:00:17.610–00:00:40.140 | 5 shots | 5 I2V candidates
 
 ### SC02_SH01 · 00:00:17.610 → 00:00:21.361
 **CUE_002** — *This is The Picture of Dorian Gray,*
 
-**Panel:** Pristine painted face on easel, rich negative space left for title, no person. **Frame:** MCU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only gentle move; add title and author in editor, not generator. **Assets:** PS-00 / L01; L01-D; B; post still.
+**Panel:** Pristine painted face on easel, rich negative space left for title, no person. **Frame:** MCU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L01; L01-D; B; I2V.
 
 ### SC02_SH02 · 00:00:21.361 → 00:00:25.904
 **CUE_002** — *Oscar Wilde's unsettling novel of beauty, influence, and moral escape.*
@@ -43,7 +43,7 @@ Picture: 00:00:17.610–00:00:40.140 | 5 shots | 2 I2V candidates
 ### SC02_SH03 · 00:00:25.904 → 00:00:29.918
 **CUE_002** — *First published in 1890 and expanded in 1891,*
 
-**Panel:** A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates. **Frame:** CU, overhead; One restrained motion or editorial crop as described. **Motion:** Post-only date graphic 1890 / 1891, no generated lettering. **Assets:** O11 / L01; L01-D; B; post still.
+**Panel:** A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates. **Frame:** CU, overhead; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O11 / L01; L01-D; B; I2V.
 
 ### SC02_SH04 · 00:00:29.918 → 00:00:34.725
 **CUE_002** — *it asks whether a beautiful life can conceal an ugly one.*
@@ -53,11 +53,11 @@ Picture: 00:00:17.610–00:00:40.140 | 5 shots | 2 I2V candidates
 ### SC02_SH05 · 00:00:34.725 → 00:00:40.140
 **CUE_002** — *Our story contains spoilers, including its haunting ending.*
 
-**Panel:** Dark closed door at end of upper corridor, empty composition. **Frame:** MS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only spoiler notice; restrained crop; door remains closed. **Assets:** O04 / L04; L04-N; B; post still.
+**Panel:** Dark closed door at end of upper corridor, empty composition. **Frame:** MS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O04 / L04; L04-N; B; I2V.
 
 ## SC03 — The wish
 
-Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
+Picture: 00:00:40.140–00:01:39.230 | 16 shots | 16 I2V candidates
 
 ### SC03_SH01 · 00:00:40.140 → 00:00:42.770
 **CUE_003** — *In a London studio,*
@@ -97,7 +97,7 @@ Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
 ### SC03_SH08 · 00:01:05.839 → 00:01:08.650
 **CUE_004** — *Beauty will fade, he suggests,*
 
-**Panel:** Single fresh rose next to one wilted rose on table, symbolic insert, no people. **Frame:** CU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only measured lateral crop, no generated wilting. **Assets:** O12 / L01; L01-D; B; post still.
+**Panel:** Single fresh rose next to one wilted rose on table, symbolic insert, no people. **Frame:** CU, tabletop; Very slow, slight lateral camera slide. **Motion:** A very slow, slight lateral camera slide; subject and all depicted states remain unchanged. **Assets:** O12 / L01; L01-D; B; I2V.
 
 ### SC03_SH09 · 00:01:08.650 → 00:01:13.150
 **CUE_004** — *so pleasure must be pursued before time takes it away.*
@@ -107,7 +107,7 @@ Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
 ### SC03_SH10 · 00:01:13.150 → 00:01:16.057
 **CUE_005** — *When Dorian sees the finished portrait,*
 
-**Panel:** Finished youthful portrait upright on easel, same approved PS-00 artwork and frame, no other face. **Frame:** MS, straight-on; One restrained motion or editorial crop as described. **Motion:** Post-only gentle push on the painting; no morph. **Assets:** PS-00 / L01; L01-D; B; post still.
+**Panel:** Finished youthful portrait upright on easel, same approved PS-00 artwork and frame, no other face. **Frame:** MS, straight-on; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L01; L01-D; B; I2V.
 
 ### SC03_SH11 · 00:01:16.057 → 00:01:18.506
 **CUE_005** — *admiration turns into fear.*
@@ -122,7 +122,7 @@ Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
 ### SC03_SH13 · 00:01:24.158 → 00:01:27.522
 **CUE_005** — *No supernatural figure appears to accept the bargain.*
 
-**Panel:** Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only held crop; no magical effect or new figure. **Assets:** PS-00 / L01; L01-D; B; post still.
+**Panel:** Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L01; L01-D; B; I2V.
 
 ### SC03_SH14 · 00:01:27.522 → 00:01:30.650
 **CUE_005** — *Yet the wish changes everything.*
@@ -132,7 +132,7 @@ Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
 ### SC03_SH15 · 00:01:30.650 → 00:01:33.582
 **CUE_006** — *The first danger is not magic.*
 
-**Panel:** Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people. **Frame:** CU, oblique; One restrained motion or editorial crop as described. **Motion:** Post-only subtle push, objects still. **Assets:** O12 / L01; L01-D; B; post still.
+**Panel:** Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people. **Frame:** CU, oblique; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O12 / L01; L01-D; B; I2V.
 
 ### SC03_SH16 · 00:01:33.582 → 00:01:39.230
 **CUE_006** — *It is the belief that growing older makes a life less valuable.*
@@ -141,7 +141,7 @@ Picture: 00:00:40.140–00:01:39.230 | 16 shots | 12 I2V candidates
 
 ## SC04 — Sibyl Vane
 
-Picture: 00:01:39.230–00:02:56.020 | 20 shots | 17 I2V candidates
+Picture: 00:01:39.230–00:02:56.020 | 20 shots | 20 I2V candidates
 
 ### SC04_SH01 · 00:01:39.230 → 00:01:42.475
 **CUE_007** — *Dorian soon falls in love with Sibyl Vane,*
@@ -201,7 +201,7 @@ Picture: 00:01:39.230–00:02:56.020 | 20 shots | 17 I2V candidates
 ### SC04_SH12 · 00:02:21.771 → 00:02:24.466
 **CUE_009** — *the mouth now seems cruel.*
 
-**Panel:** Painted mouth with the first faint cruel curl, portrait still young. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only hold on approved PS-01 crop, no morph. **Assets:** PS-01 / L05; L05-A; B; post still.
+**Panel:** Painted mouth with the first faint cruel curl, portrait still young. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-01 / L05; L05-A; B; I2V.
 
 ### SC04_SH13 · 00:02:24.466 → 00:02:27.162
 **CUE_009** — *He resolves to make amends.*
@@ -216,7 +216,7 @@ Picture: 00:01:39.230–00:02:56.020 | 20 shots | 17 I2V candidates
 ### SC04_SH15 · 00:02:30.635 → 00:02:33.780
 **CUE_009** — *Sibyl has died by suicide.*
 
-**Panel:** Empty theatre stage after performance, closed curtain, no human figure. **Frame:** WS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only still with gentle crop; no body, method or reenactment. **Assets:** L03 / —; L03-E; B; post still.
+**Panel:** Empty theatre stage after performance, closed curtain, no human figure. **Frame:** WS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L03 / —; L03-E; B; I2V.
 
 ### SC04_SH16 · 00:02:33.780 → 00:02:37.778
 **CUE_010** — *Instead of allowing grief to deepen his sense of responsibility,*
@@ -231,7 +231,7 @@ Picture: 00:01:39.230–00:02:56.020 | 20 shots | 17 I2V candidates
 ### SC04_SH18 · 00:02:42.625 → 00:02:46.411
 **CUE_010** — *This is one of the novel's most disturbing reversals.*
 
-**Panel:** First cruel painted mouth and fine brush texture; symbolic juxtaposition, not relocation. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only still, slight crop in. **Assets:** PS-01 / L05; L05-D; B; post still.
+**Panel:** First cruel painted mouth and fine brush texture; symbolic juxtaposition, not relocation. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-01 / L05; L05-D; B; I2V.
 
 ### SC04_SH19 · 00:02:46.411 → 00:02:50.410
 **CUE_010** — *Art could have taught Dorian to understand another person's suffering.*
@@ -245,12 +245,12 @@ Picture: 00:01:39.230–00:02:56.020 | 20 shots | 17 I2V candidates
 
 ## SC05 — The hidden years
 
-Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
+Picture: 00:02:56.020–00:04:16.960 | 18 shots | 18 I2V candidates
 
 ### SC05_SH01 · 00:02:56.020 → 00:02:59.445
 **CUE_011** — *Dorian hides the painting in an old schoolroom*
 
-**Panel:** Portrait already installed in hidden schoolroom against fixed rear wall, partial purple drape beside frame, no people. **Frame:** MS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slight crop; relocation implied by cut, no carrying animation. **Assets:** PS-01 / L04; L04-N; B; post still.
+**Panel:** Portrait already installed in hidden schoolroom against fixed rear wall, partial purple drape beside frame, no people. **Frame:** MS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-01 / L04; L04-N; B; I2V.
 
 ### SC05_SH02 · 00:02:59.445 → 00:03:02.413
 **CUE_011** — *at the top of his house.*
@@ -260,7 +260,7 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 ### SC05_SH03 · 00:03:02.413 → 00:03:05.609
 **CUE_011** — *Henry sends him a strange yellow book,*
 
-**Panel:** A single mustard-yellow bound book on polished walnut desk, no readable lettering. **Frame:** CU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only slight pan, book unmoving. **Assets:** O03 / L05; L05-A; B; post still.
+**Panel:** A single mustard-yellow bound book on polished walnut desk, no readable lettering. **Frame:** CU, tabletop; Very slow, slight lateral camera slide. **Motion:** A very slow, slight lateral camera slide; subject and all depicted states remain unchanged. **Assets:** O03 / L05; L05-A; B; I2V.
 
 ### SC05_SH04 · 00:03:05.609 → 00:03:10.630
 **CUE_011** — *and its fascination with sensation and decadence helps shape the life Dorian chooses.*
@@ -275,7 +275,7 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 ### SC05_SH06 · 00:03:13.228 → 00:03:17.397
 **CUE_012** — *He collects jewels, perfumes, and rare fabrics.*
 
-**Panel:** Jewelled case, one perfume bottle and folded embroidered fabric arranged neatly on walnut tabletop. **Frame:** CU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only lateral slide across the still arrangement. **Assets:** O07 / L05; L05-A; B; post still.
+**Panel:** Jewelled case, one perfume bottle and folded embroidered fabric arranged neatly on walnut tabletop. **Frame:** CU, tabletop; Very slow, slight lateral camera slide. **Motion:** A very slow, slight lateral camera slide; subject and all depicted states remain unchanged. **Assets:** O07 / L05; L05-A; B; I2V.
 
 ### SC05_SH07 · 00:03:17.397 → 00:03:22.195
 **CUE_012** — *His face remains youthful, but rumours gather around him.*
@@ -290,12 +290,12 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 ### SC05_SH09 · 00:03:27.934 → 00:03:32.417
 **CUE_012** — *Wilde leaves many of the scandals deliberately indistinct.*
 
-**Panel:** One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal. **Frame:** ECU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only slow crop on still hand; seed the ring identity used in CUE_025. **Assets:** O06 / L05; L05-A; B; post still.
+**Panel:** One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal. **Frame:** ECU, tabletop; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O06 / L05; L05-A; B; I2V.
 
 ### SC05_SH10 · 00:03:32.417 → 00:03:37.350
 **CUE_012** — *The portrait, however, becomes increasingly aged and grotesque.*
 
-**Panel:** Aged corrupt portrait in same frame, dim schoolroom, clearly painted not living. **Frame:** MCU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only measured push, no visible transformation. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Aged corrupt portrait in same frame, dim schoolroom, clearly painted not living. **Frame:** MCU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC05_SH11 · 00:03:37.350 → 00:03:44.273
 **CUE_013** — *Dorian discovers that people find it hard to believe the worst about someone who looks so innocent.*
@@ -305,12 +305,12 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 ### SC05_SH12 · 00:03:44.273 → 00:03:49.115
 **CUE_013** — *Meanwhile, the painting preserves the evidence that society overlooks.*
 
-**Panel:** Aged painted eyes and mouth, rich canvas texture, no graphic injury. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only hold and slow push. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Aged painted eyes and mouth, rich canvas texture, no graphic injury. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC05_SH13 · 00:03:49.115 → 00:03:54.738
 **CUE_013** — *In our reading, the supernatural portrait exposes a very ordinary human temptation:*
 
-**Panel:** Ornate mirror showing only reflected empty wallpaper and warm light; no human figure. **Frame:** CU, oblique; One restrained motion or editorial crop as described. **Motion:** Post-only gentle crop, symbolic visual. **Assets:** O02 / L05; L05-A; B; post still.
+**Panel:** Ornate mirror showing only reflected empty wallpaper and warm light; no human figure. **Frame:** CU, oblique; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O02 / L05; L05-A; B; I2V.
 
 ### SC05_SH14 · 00:03:54.738 → 00:04:00.030
 **CUE_013** — *to care more about appearing good than being good.*
@@ -330,7 +330,7 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 ### SC05_SH17 · 00:04:09.000 → 00:04:12.718
 **CUE_014** — *Instead of changing when the portrait first warns him,*
 
-**Panel:** Aged portrait crop with purple drape visible at edge, no figure. **Frame:** CU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only static warning image, no morph. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Aged portrait crop with purple drape visible at edge, no figure. **Frame:** CU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC05_SH18 · 00:04:12.718 → 00:04:16.960
 **CUE_014** — *he locks the warning away.*
@@ -339,7 +339,7 @@ Picture: 00:02:56.020–00:04:16.960 | 18 shots | 10 I2V candidates
 
 ## SC06 — Basil and the secret
 
-Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
+Picture: 00:04:16.960–00:05:26.670 | 17 shots | 17 I2V candidates
 
 ### SC06_SH01 · 00:04:16.960 → 00:04:21.772
 **CUE_015** — *On the eve of Dorian's thirty-eighth birthday, Basil confronts him*
@@ -359,7 +359,7 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH04 · 00:04:30.245 → 00:04:34.770
 **CUE_015** — *Basil recognises his own work beneath its terrible corruption.*
 
-**Panel:** Aged portrait unveiled in fixed location, same PS-02 state; no post-crime damage. **Frame:** MS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slow reveal via crop; no drape movement. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Aged portrait unveiled in fixed location, same PS-02 state; no post-crime damage. **Frame:** MS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC06_SH05 · 00:04:34.770 → 00:04:38.880
 **CUE_015** — *Horrified, he urges Dorian to repent.*
@@ -374,7 +374,7 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH07 · 00:04:42.378 → 00:04:46.590
 **CUE_016** — *He murders Basil, the friend who has finally seen the truth.*
 
-**Panel:** Closed schoolroom door viewed from empty landing, no figures, no violence. **Frame:** MS, exterior corridor; One restrained motion or editorial crop as described. **Motion:** Post-only held frame; offscreen event carried by narration, no weapon or scream recreation required. **Assets:** O04 / L04; L04-N; B; post still.
+**Panel:** Closed schoolroom door viewed from empty landing, no figures, no violence. **Frame:** MS, exterior corridor; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O04 / L04; L04-N; B; I2V.
 
 ### SC06_SH08 · 00:04:46.590 → 00:04:50.565
 **CUE_016** — *He then blackmails a former friend, the scientist Alan Campbell,*
@@ -384,7 +384,7 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH09 · 00:04:50.565 → 00:04:53.349
 **CUE_016** — *into disposing of the evidence.*
 
-**Panel:** One folded cream letter on polished desk, no legible text, no hands or tools. **Frame:** CU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only slow push; no disposal method depicted. **Assets:** O05 / L05; L05-D; B; post still.
+**Panel:** One folded cream letter on polished desk, no legible text, no hands or tools. **Frame:** CU, tabletop; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O05 / L05; L05-D; B; I2V.
 
 ### SC06_SH10 · 00:04:53.349 → 00:04:57.060
 **CUE_016** — *Another life is drawn into the consequences.*
@@ -394,12 +394,12 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH11 · 00:04:57.060 → 00:05:00.654
 **CUE_017** — *Notice how the portrait's role has changed.*
 
-**Panel:** Post-crime corrupt portrait in its fixed frame; deterioration non-graphic, painted face only. **Frame:** CU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only held crop; no blood or morph. **Assets:** PS-03 / L04; L04-N; B; post still.
+**Panel:** Post-crime corrupt portrait in its fixed frame; deterioration non-graphic, painted face only. **Frame:** CU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-03 / L04; L04-N; B; I2V.
 
 ### SC06_SH12 · 00:05:00.654 → 00:05:04.248
 **CUE_017** — *At first, it was a private warning.*
 
-**Panel:** Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only reuse approved earlier image, no new generation. **Assets:** PS-01 / L05; L05-A; B; post still.
+**Panel:** Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-01 / L05; L05-A; B; I2V.
 
 ### SC06_SH13 · 00:05:04.248 → 00:05:09.368
 **CUE_017** — *Now, it is something Dorian is prepared to destroy other people to protect.*
@@ -409,7 +409,7 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH14 · 00:05:09.368 → 00:05:13.725
 **CUE_017** — *Basil's appeal offers a way out through confession and responsibility.*
 
-**Panel:** Earlier Basil reaction image, pleading face in same schoolroom; editorial recall. **Frame:** CU, eye level; One restrained motion or editorial crop as described. **Motion:** Post-only reuse clean still from reveal; no implication he survives. **Assets:** P02 / L04; L04-N; B; post still.
+**Panel:** Earlier Basil reaction image, pleading face in same schoolroom; editorial recall. **Frame:** CU, eye level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** P02 / L04; L04-N; B; I2V.
 
 ### SC06_SH15 · 00:05:13.725 → 00:05:16.556
 **CUE_017** — *Dorian chooses concealment instead.*
@@ -419,16 +419,16 @@ Picture: 00:04:16.960–00:05:26.670 | 17 shots | 9 I2V candidates
 ### SC06_SH16 · 00:05:16.556 → 00:05:20.659
 **CUE_017** — *The painting has not made that choice for him.*
 
-**Panel:** Static painted eyes, visible brushwork, no autonomous motion. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only contrasting crop, no morph. **Assets:** PS-03 / L04; L04-N; B; post still.
+**Panel:** Static painted eyes, visible brushwork, no autonomous motion. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-03 / L04; L04-N; B; I2V.
 
 ### SC06_SH17 · 00:05:20.659 → 00:05:26.670
 **CUE_017** — *Nor has it removed the pain his actions inflict on others.*
 
-**Panel:** Empty theatre curtain, visual callback to loss, not literal chronological revisit. **Frame:** WS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only held crop; no people. **Assets:** L03 / —; L03-E; B; post still.
+**Panel:** Empty theatre curtain, visual callback to loss, not literal chronological revisit. **Frame:** WS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L03 / —; L03-E; B; I2V.
 
 ## SC07 — The past returns
 
-Picture: 00:05:26.670–00:06:24.740 | 13 shots | 11 I2V candidates
+Picture: 00:05:26.670–00:06:24.740 | 13 shots | 13 I2V candidates
 
 ### SC07_SH01 · 00:05:26.670 → 00:05:30.981
 **CUE_018** — *One night, while seeking escape in the darker corners of London,*
@@ -478,7 +478,7 @@ Picture: 00:05:26.670–00:06:24.740 | 13 shots | 11 I2V candidates
 ### SC07_SH10 · 00:06:05.740 → 00:06:09.790
 **CUE_019** — *His pursuer is gone, and he feels relieved.*
 
-**Panel:** Empty woodland path and disturbed leaves, no body, no weapon. **Frame:** MS, ground level; One restrained motion or editorial crop as described. **Motion:** Post-only still, quiet absence. **Assets:** L08 / —; L08-D; B; post still.
+**Panel:** Empty woodland path and disturbed leaves, no body, no weapon. **Frame:** MS, ground level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L08 / —; L08-D; B; I2V.
 
 ### SC07_SH11 · 00:06:09.790 → 00:06:13.739
 **CUE_020** — *But that relief reveals how little he has changed.*
@@ -488,7 +488,7 @@ Picture: 00:05:26.670–00:06:24.740 | 13 shots | 11 I2V candidates
 ### SC07_SH12 · 00:06:13.739 → 00:06:17.688
 **CUE_020** — *He still measures justice by whether it reaches him.*
 
-**Panel:** Estate lawn receding into distant trees, beautiful but deserted, symbolic solitude. **Frame:** WS, eye level; One restrained motion or editorial crop as described. **Motion:** Post-only slow push toward empty path. **Assets:** L08 / —; L08-D; B; post still.
+**Panel:** Estate lawn receding into distant trees, beautiful but deserted, symbolic solitude. **Frame:** WS, eye level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L08 / —; L08-D; B; I2V.
 
 ### SC07_SH13 · 00:06:17.688 → 00:06:24.740
 **CUE_020** — *Even when the threat of public exposure disappears, Dorian must live with the person he has become.*
@@ -497,7 +497,7 @@ Picture: 00:05:26.670–00:06:24.740 | 13 shots | 11 I2V candidates
 
 ## SC08 — A counterfeit redemption
 
-Picture: 00:06:24.740–00:07:15.970 | 11 shots | 7 I2V candidates
+Picture: 00:06:24.740–00:07:15.970 | 11 shots | 11 I2V candidates
 
 ### SC08_SH01 · 00:06:24.740 → 00:06:28.778
 **CUE_021** — *Dorian eventually tells Henry that he intends to become better.*
@@ -527,7 +527,7 @@ Picture: 00:06:24.740–00:07:15.970 | 11 shots | 7 I2V candidates
 ### SC08_SH06 · 00:06:46.280 → 00:06:51.487
 **CUE_022** — *Instead, the painted face seems to have acquired a new expression of hypocrisy.*
 
-**Panel:** Hypocritical painted eyes and mouth; same aged portrait identity, no added graphic detail. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only measured hold, no facial movement. **Assets:** PS-04 / L04; L04-N; B; post still.
+**Panel:** Hypocritical painted eyes and mouth; same aged portrait identity, no added graphic detail. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-04 / L04; L04-N; B; I2V.
 
 ### SC08_SH07 · 00:06:51.487 → 00:06:56.207
 **CUE_022** — *Dorian wonders whether his apparent kindness was motivated by vanity, curiosity,*
@@ -537,12 +537,12 @@ Picture: 00:06:24.740–00:07:15.970 | 11 shots | 7 I2V candidates
 ### SC08_SH08 · 00:06:56.207 → 00:07:00.160
 **CUE_022** — *or the desire to feel virtuous.*
 
-**Panel:** Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it. **Frame:** MS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only gentle crop out; no morph. **Assets:** PS-04 / L04; L04-N; B; post still.
+**Panel:** Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it. **Frame:** MS, frontal; Very slow, slight camera pull back. **Motion:** A very slow, slight camera pull back; subject and all depicted states remain unchanged. **Assets:** PS-04 / L04; L04-N; B; I2V.
 
 ### SC08_SH09 · 00:07:00.160 → 00:07:04.963
 **CUE_023** — *Here the novel distinguishes moral change from a performance of goodness.*
 
-**Panel:** Mirror with empty wallpaper reflection, polished surface; symbolic only. **Frame:** CU, oblique; One restrained motion or editorial crop as described. **Motion:** Post-only slow crop, no reflection of people. **Assets:** O02 / L05; L05-A; B; post still.
+**Panel:** Mirror with empty wallpaper reflection, polished surface; symbolic only. **Frame:** CU, oblique; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O02 / L05; L05-A; B; I2V.
 
 ### SC08_SH10 · 00:07:04.963 → 00:07:09.526
 **CUE_023** — *One respectable decision cannot erase an entire history of harm,*
@@ -552,11 +552,11 @@ Picture: 00:06:24.740–00:07:15.970 | 11 shots | 7 I2V candidates
 ### SC08_SH11 · 00:07:09.526 → 00:07:15.970
 **CUE_023** — *especially when its purpose is to make the person feel innocent again.*
 
-**Panel:** Hypocrisy expression on painted face, static oil texture. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only still; hold to next cue. **Assets:** PS-04 / L04; L04-N; B; post still.
+**Panel:** Hypocrisy expression on painted face, static oil texture. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-04 / L04; L04-N; B; I2V.
 
 ## SC09 — The final reckoning
 
-Picture: 00:07:15.970–00:08:00.150 | 10 shots | 4 I2V candidates
+Picture: 00:07:15.970–00:08:00.150 | 10 shots | 10 I2V candidates
 
 ### SC09_SH01 · 00:07:15.970 → 00:07:20.287
 **CUE_024** — *Unable to endure the portrait's judgment, Dorian decides to destroy it.*
@@ -566,12 +566,12 @@ Picture: 00:07:15.970–00:08:00.150 | 10 shots | 4 I2V candidates
 ### SC09_SH02 · 00:07:20.287 → 00:07:22.941
 **CUE_024** — *He attacks the painting,*
 
-**Panel:** Closed schoolroom door, empty landing, no person or visible action. **Frame:** MS, exterior corridor; One restrained motion or editorial crop as described. **Motion:** Post-only hold; narration implies event, no self-harm action. **Assets:** O04 / L04; L04-N; B; post still.
+**Panel:** Closed schoolroom door, empty landing, no person or visible action. **Frame:** MS, exterior corridor; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O04 / L04; L04-N; B; I2V.
 
 ### SC09_SH03 · 00:07:22.941 → 00:07:27.971
 **CUE_024** — *hoping to destroy the evidence of his past and free himself from its power.*
 
-**Panel:** Last glimpse of corrupted painted face, visual recollection of what he seeks to erase. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only hold; do not show canvas struck or torn. **Assets:** PS-04 / L04; L04-N; B; post still.
+**Panel:** Last glimpse of corrupted painted face, visual recollection of what he seeks to erase. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-04 / L04; L04-N; B; I2V.
 
 ### SC09_SH04 · 00:07:27.971 → 00:07:31.550
 **CUE_024** — *A terrible cry breaks the silence.*
@@ -586,17 +586,17 @@ Picture: 00:07:15.970–00:08:00.150 | 10 shots | 4 I2V candidates
 ### SC09_SH06 · 00:07:34.950 → 00:07:40.254
 **CUE_025** — *they find the portrait restored to the radiant beauty Basil originally painted.*
 
-**Panel:** Original PS-00 artwork restored exactly, frame on fixed schoolroom wall, no other figure. **Frame:** MS, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slow reveal with crop; reuse approved original artwork, not regenerate. **Assets:** PS-00 / L04; L04-F; B; post still.
+**Panel:** Original PS-00 artwork restored exactly, frame on fixed schoolroom wall, no other figure. **Frame:** MS, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L04; L04-F; B; I2V.
 
 ### SC09_SH07 · 00:07:40.254 → 00:07:45.286
 **CUE_025** — *On the floor lies a dead man, withered and scarcely recognisable.*
 
-**Panel:** Empty strip of oak floor, chair leg and edge of dark cloth, unseen body outside crop, no injury. **Frame:** CU, floor level; One restrained motion or editorial crop as described. **Motion:** Post-only quiet still; narration conveys discovery. **Assets:** L04 / —; L04-F; B; post still.
+**Panel:** Empty strip of oak floor, chair leg and edge of dark cloth, unseen body outside crop, no injury. **Frame:** CU, floor level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L04 / —; L04-F; B; I2V.
 
 ### SC09_SH08 · 00:07:45.286 → 00:07:49.774
 **CUE_025** — *Only his rings reveal that he is Dorian Gray.*
 
-**Panel:** Two distinctive rings on still aged hand partly concealed by dark sleeve at floor level, no wound, no body detail beyond hand. **Frame:** ECU, floor level; One restrained motion or editorial crop as described. **Motion:** Post-only held insert; use approved ring design, no hand motion. **Assets:** O06 / L04; L04-F; B; post still.
+**Panel:** Two distinctive rings on still aged hand partly concealed by dark sleeve at floor level, no wound, no body detail beyond hand. **Frame:** ECU, floor level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O06 / L04; L04-F; B; I2V.
 
 ### SC09_SH09 · 00:07:49.774 → 00:07:54.534
 **CUE_025** — *The outward marks of his hidden life return to him.*
@@ -606,21 +606,21 @@ Picture: 00:07:15.970–00:08:00.150 | 10 shots | 4 I2V candidates
 ### SC09_SH10 · 00:07:54.534 → 00:08:00.150
 **CUE_025** — *Destroying the image has not destroyed the truth.*
 
-**Panel:** Restored youthful painted face, brushwork radiant against dim room. **Frame:** CU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slow push, no living face or transformation. **Assets:** PS-00 / L04; L04-F; B; post still.
+**Panel:** Restored youthful painted face, brushwork radiant against dim room. **Frame:** CU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L04; L04-F; B; I2V.
 
 ## SC10 — Interpretation and CTA
 
-Picture: 00:08:00.150–00:08:55.720 | 11 shots | 3 I2V candidates
+Picture: 00:08:00.150–00:08:55.720 | 11 shots | 11 I2V candidates
 
 ### SC10_SH01 · 00:08:00.150 → 00:08:04.254
 **CUE_026** — *Wilde’s preface resists reducing art to a moral lesson.*
 
-**Panel:** Plain period book on desk with empty margin for editor text, no generated writing. **Frame:** CU, overhead; One restrained motion or editorial crop as described. **Motion:** Post-only restrained motion, optional text PREFACE. **Assets:** O11 / L01; L01-D; B; post still.
+**Panel:** Plain period book on desk with empty margin for editor text, no generated writing. **Frame:** CU, overhead; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O11 / L01; L01-D; B; I2V.
 
 ### SC10_SH02 · 00:08:04.254 → 00:08:08.358
 **CUE_026** — *This novel is more than a warning against vanity.*
 
-**Panel:** Pristine painted face, original studio look, memory/symbolic recall. **Frame:** CU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only approved portrait crop. **Assets:** PS-00 / L01; L01-D; B; post still.
+**Panel:** Pristine painted face, original studio look, memory/symbolic recall. **Frame:** CU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L01; L01-D; B; I2V.
 
 ### SC10_SH03 · 00:08:08.358 → 00:08:12.935
 **CUE_026** — *Beauty itself is not the villain. Basil's art begins in admiration,*
@@ -635,17 +635,17 @@ Picture: 00:08:00.150–00:08:55.720 | 11 shots | 3 I2V candidates
 ### SC10_SH05 · 00:08:16.803 → 00:08:22.540
 **CUE_026** — *The danger comes when beauty becomes an excuse to deny the humanity of others.*
 
-**Panel:** Corrupt painted face, symbolic contrast rather than story chronology. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only still crop; no further change. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Corrupt painted face, symbolic contrast rather than story chronology. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC10_SH06 · 00:08:22.540 → 00:08:27.062
 **CUE_027** — *For modern readers, a carefully managed public image can hide behaviour,*
 
-**Panel:** Elegant mirror reflecting only empty wall, symbolic public image. **Frame:** CU, oblique; One restrained motion or editorial crop as described. **Motion:** Post-only slow push, reflection static. **Assets:** O02 / L05; L05-A; B; post still.
+**Panel:** Elegant mirror reflecting only empty wall, symbolic public image. **Frame:** CU, oblique; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O02 / L05; L05-A; B; I2V.
 
 ### SC10_SH07 · 00:08:27.062 → 00:08:30.421
 **CUE_027** — *but it cannot undo its effects.*
 
-**Panel:** Aged painted face, symbolic comparison; identical artwork. **Frame:** ECU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only slow crop, no morph. **Assets:** PS-02 / L04; L04-N; B; post still.
+**Panel:** Aged painted face, symbolic comparison; identical artwork. **Frame:** ECU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-02 / L04; L04-N; B; I2V.
 
 ### SC10_SH08 · 00:08:30.421 → 00:08:36.090
 **CUE_027** — *Dorian wants to change what his life looks like without changing how he lives.*
@@ -655,15 +655,15 @@ Picture: 00:08:00.150–00:08:55.720 | 11 shots | 3 I2V candidates
 ### SC10_SH09 · 00:08:36.090 → 00:08:42.915
 **CUE_028** — *If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel.*
 
-**Panel:** Plain period book and blank desk area for editorial recommendation text. **Frame:** CU, tabletop; One restrained motion or editorial crop as described. **Motion:** Post-only gentle crop, no generated title or lettering. **Assets:** O11 / L01; L01-D; B; post still.
+**Panel:** Plain period book and blank desk area for editorial recommendation text. **Frame:** CU, tabletop; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** O11 / L01; L01-D; B; I2V.
 
 ### SC10_SH10 · 00:08:42.915 → 00:08:48.274
 **CUE_028** — *And tell us: what would your own portrait reveal?*
 
-**Panel:** Youthful painted face, clear negative space for question overlay. **Frame:** CU, frontal; One restrained motion or editorial crop as described. **Motion:** Post-only hold and optional text What would your portrait reveal? **Assets:** PS-00 / L01; L01-D; B; post still.
+**Panel:** Youthful painted face, clear negative space for question overlay. **Frame:** CU, frontal; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** PS-00 / L01; L01-D; B; I2V.
 
 ### SC10_SH11 · 00:08:48.274 → 00:08:55.720
 **CUE_028** — *For more great books, told through cinematic stories, subscribe to RecapsReads.*
 
-**Panel:** Empty studio with tall window and unoccupied easel area, atmospheric clean negative space for end card. **Frame:** WS, eye level; One restrained motion or editorial crop as described. **Motion:** Post-only CTA and end screen in editor; no generated text, stable still. **Assets:** L01 / —; L01-D; B; post still.
+**Panel:** Empty studio with tall window and unoccupied easel area, atmospheric clean negative space for end card. **Frame:** WS, eye level; Very slow, slight forward camera push. **Motion:** A very slow, slight forward camera push; subject and all depicted states remain unchanged. **Assets:** L01 / —; L01-D; B; I2V.
 

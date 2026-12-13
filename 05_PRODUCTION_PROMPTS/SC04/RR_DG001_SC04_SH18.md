@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH18 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_010, actual cue audio in/out 00:02:33.780 – 00:02:54.620; full exact cue: Instead of allowing grief to deepen his sense of responsibility, Dorian accepts Henry's suggestion that her death can be understood as a beautiful tragedy. This is one of the novel's most disturbing reversals. Art could have taught Dorian to understand another person's suffering. Instead, he uses it to keep that suffering at a distance.
 - Intended phrase (not word-aligned): This is one of the novel's most disturbing reversals.

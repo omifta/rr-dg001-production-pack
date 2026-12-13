@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH17 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_014, actual cue audio in/out 00:04:00.030 – 00:04:15.560; full exact cue: Dorian is not simply a prisoner of Henry's philosophy. Henry may provide the language of pleasure, but Dorian repeatedly decides what to do with it. Instead of changing when the portrait first warns him, he locks the warning away.
 - Intended phrase (not word-aligned): Instead of changing when the portrait first warns him,

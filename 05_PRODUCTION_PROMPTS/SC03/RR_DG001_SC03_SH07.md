@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH07 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_004, actual cue audio in/out 00:00:58.730 – 00:01:12.700; full exact cue: Charming and provocative, Henry makes youth sound like the most precious thing a person can possess. Beauty will fade, he suggests, so pleasure must be pursued before time takes it away.
 - Intended phrase (not word-aligned): youth sound like the most precious thing a person can possess.
 - Planned picture slot 00:01:01.541 – 00:01:05.839 (4.298 s); conform using master audio.

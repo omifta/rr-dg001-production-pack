@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH10 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_023, actual cue audio in/out 00:07:00.160 – 00:07:14.570; full exact cue: Here the novel distinguishes moral change from a performance of goodness. One respectable decision cannot erase an entire history of harm, especially when its purpose is to make the person feel innocent again.
 - Intended phrase (not word-aligned): One respectable decision cannot erase an entire history of harm,
 - Planned picture slot 00:07:04.963 – 00:07:09.526 (4.563 s); conform using master audio.

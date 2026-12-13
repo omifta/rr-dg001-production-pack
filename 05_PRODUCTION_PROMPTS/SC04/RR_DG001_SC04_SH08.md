@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH08 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_008, actual cue audio in/out 00:01:52.200 – 00:02:17.330; full exact cue: But when he brings Basil and Henry to see her perform, something has changed. Sibyl is suddenly unconvincing onstage. Having experienced love herself, she no longer finds meaning in pretending to feel it. Dorian does not understand. Ashamed before his friends, he cruelly rejects her. Her humanity has interrupted the fantasy he wanted to possess.
 - Intended phrase (not word-aligned): Dorian does not understand.
 - Planned picture slot 00:02:06.147 – 00:02:09.037 (2.890 s); conform using master audio.

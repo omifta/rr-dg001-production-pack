@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH11 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): Notice how the portrait's role has changed.

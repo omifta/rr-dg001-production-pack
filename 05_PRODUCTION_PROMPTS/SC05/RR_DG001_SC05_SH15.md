@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH15 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_014, actual cue audio in/out 00:04:00.030 – 00:04:15.560; full exact cue: Dorian is not simply a prisoner of Henry's philosophy. Henry may provide the language of pleasure, but Dorian repeatedly decides what to do with it. Instead of changing when the portrait first warns him, he locks the warning away.
 - Intended phrase (not word-aligned): Dorian is not simply a prisoner of Henry's philosophy. Henry may provide the language of pleasure,
 - Planned picture slot 00:04:00.030 – 00:04:05.281 (5.251 s); conform using master audio.

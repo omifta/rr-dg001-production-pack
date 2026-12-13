@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_021, actual cue audio in/out 00:06:24.740 – 00:06:41.110; full exact cue: Dorian eventually tells Henry that he intends to become better. In the countryside, he has chosen not to continue a romance with a young woman named Hetty Merton. He hopes this act of restraint will begin to undo the portrait's corruption.
 - Intended phrase (not word-aligned): He hopes this act of restraint will begin to undo the portrait's corruption.
 - Planned picture slot 00:06:36.414 – 00:06:41.560 (5.146 s); conform using master audio.

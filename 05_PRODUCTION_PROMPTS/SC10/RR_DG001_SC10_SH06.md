@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH06 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_027, actual cue audio in/out 00:08:22.540 – 00:08:35.640; full exact cue: For modern readers, a carefully managed public image can hide behaviour, but it cannot undo its effects. Dorian wants to change what his life looks like without changing how he lives.
 - Intended phrase (not word-aligned): For modern readers, a carefully managed public image can hide behaviour,

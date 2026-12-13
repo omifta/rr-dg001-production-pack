@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH05 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_022, actual cue audio in/out 00:06:41.560 – 00:06:59.710; full exact cue: When he returns to the locked room, he finds no restoration. Instead, the painted face seems to have acquired a new expression of hypocrisy. Dorian wonders whether his apparent kindness was motivated by vanity, curiosity, or the desire to feel virtuous.
 - Intended phrase (not word-aligned): When he returns to the locked room, he finds no restoration.
 - Planned picture slot 00:06:41.560 – 00:06:46.280 (4.720 s); conform using master audio.

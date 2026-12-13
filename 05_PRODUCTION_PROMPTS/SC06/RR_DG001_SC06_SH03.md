@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH03 — ESTABLISHING
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_015, actual cue audio in/out 00:04:16.960 – 00:04:38.430; full exact cue: On the eve of Dorian's thirty-eighth birthday, Basil confronts him about the disturbing stories circulating in London. Dorian takes him upstairs and reveals the hidden portrait. Basil recognises his own work beneath its terrible corruption. Horrified, he urges Dorian to repent.
 - Intended phrase (not word-aligned): Dorian takes him upstairs and reveals the hidden portrait.
 - Planned picture slot 00:04:25.721 – 00:04:30.245 (4.524 s); conform using master audio.

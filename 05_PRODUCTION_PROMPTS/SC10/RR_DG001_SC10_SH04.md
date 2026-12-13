@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_026, actual cue audio in/out 00:08:00.150 – 00:08:22.090; full exact cue: Wilde’s preface resists reducing art to a moral lesson. This novel is more than a warning against vanity. Beauty itself is not the villain. Basil's art begins in admiration, and Sibyl's art once makes Dorian feel wonder. The danger comes when beauty becomes an excuse to deny the humanity of others.
 - Intended phrase (not word-aligned): and Sibyl's art once makes Dorian feel wonder.
 - Planned picture slot 00:08:12.935 – 00:08:16.803 (3.868 s); conform using master audio.

@@ -24,7 +24,7 @@ Authority: original `SCRIPT_EN.md`, current `NARRATION_CUE_SHEET.csv`, producer'
 |---|---|---|---:|---|
 | SH01 | 00:00.000 | 00:06.348 | 6.348 s | Start picture, mirror and youthful face |
 | SH02 | 00:06.348 | 00:09.315 | 2.967 s | Somewhere behind a locked door |
-| SH03 | 00:09.315 | 00:13.003 | 3.688 s | a portrait grows older; POST STILL |
+| SH03 | 00:09.315 | 00:13.003 | 3.688 s | a portrait grows older; frontal PS-02 ECU, I2V candidate |
 | SH04 | 00:13.003 | 00:17.610 | 4.607 s | Would you still want that gift?; reaction hold |
 
 CUE_001 audio window 00:00.500–00:16.210 (15.710 s). Head 0.500 s + cue 15.710 s + gap 1.400 s = picture sequence 17.610 s. SH02 estimate uses 55% word share + 45% equal-shot share, not measured speech. Place actual markers first, then revise shared cut boundaries. Keep head and next cue intact. The cold open is symbolic coverage, not a continuous physical action requiring Dorian to walk from mirror to schoolroom. Use purposeful cuts.
@@ -45,4 +45,4 @@ CUE_001 audio window 00:00.500–00:16.210 (15.710 s). Head 0.500 s + cue 15.710
 - [ ] Durations feasible for chosen generator or POST STILL; handles considered.
 - [ ] Producer approves conform for the scene; final post conform rechecked.
 
-Limitations: no full master WAV available to the assistant; no actual phrase timing or cut approval claimed. Do not regenerate VO or reopen software development.
+REV_007 source inspection verified the local master and all 28 cue payloads. Semantic listening, actual timeline fps and picture review are pending. Do not regenerate VO or reopen software development.

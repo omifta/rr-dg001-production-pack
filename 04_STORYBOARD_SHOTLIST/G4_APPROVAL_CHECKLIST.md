@@ -5,7 +5,7 @@
 - [ ] Register actual approved P01 and PS-00; test one youth face image and one portrait insert; inspect style and likeness.
 - [ ] Validate selected VideoExpress mode, refs and duration; test SC01 first before expanding.
 - [ ] Approve other needed masters and look anchors in sequence before respective shots; exact filenames recorded.
-- [ ] Review actual master locally and conform picture cuts before locking final shot timing.
-- [ ] Keep G2 outstanding full-master inspection / commercial rights documentation open until addressed.
+- [ ] Listen to the verified local master and conform picture cuts before locking final shot timing.
+- [ ] Document the outstanding commercial rights evidence for the G2 handoff.
 
 G4 concept approval is not approval of unrendered images. No mass generation until pilot QC and required identity/continuity assets are approved.

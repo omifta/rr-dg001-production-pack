@@ -12,7 +12,7 @@ G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUD
 
 Status below records the original V0.4 baseline; consult current registry, tracker, render logs and explicit producer decisions for progress after that baseline. This handbook update does not verify new assets or approve any gates.
 
-G0 CONDITIONAL GO. G1 APPROVED (SCRIPT_EN V0.1 unchanged). G2 producer approved / conditional handoff accepted; master WAV absent, rights evidence follow-up. G3 concept APPROVED by producer; masters/anchors not generated. G4 storyboard / shot list READY FOR REVIEW; no bulk render. G5–G9 pending.
+G0 CONDITIONAL GO. G1 APPROVED (SCRIPT_EN V0.1 unchanged). G2 producer approved / conditional handoff accepted. Local master WAV integrity and all 28 cue PCM matches verified during REV_007; semantic listening conform and commercial rights evidence remain pending. G3 concept APPROVED by producer; masters/anchors not generated. G4 storyboard / shot list READY FOR REVIEW; no bulk render. G5–G9 pending.
 
 Narrator RR-N01 Sadaltager locked. Actual cue export 28 cues / 10 scenes / 1154 words / master reported 00:08:55.720. Preserve producer WAV.
 

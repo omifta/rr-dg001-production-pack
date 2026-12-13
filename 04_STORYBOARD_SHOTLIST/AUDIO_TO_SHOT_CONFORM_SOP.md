@@ -39,7 +39,7 @@ CUE_001 audio window 00:00.500–00:16.210 (15.710 s). Head 0.500 s + cue 15.710
 
 ## Gate check
 
-- [ ] Master/selected cue audio actually inspected; cue offsets unchanged.
+- [ ] Listen to the master or selected cue at its locked offset and record the phrase onsets heard.
 - [ ] Frame rate fixed and global picture boundaries shared; no gaps/overlap.
 - [ ] Semantic cuts and continuity reviewed with audio; not merely word-count estimates.
 - [ ] Durations feasible for chosen generator or POST STILL; handles considered.

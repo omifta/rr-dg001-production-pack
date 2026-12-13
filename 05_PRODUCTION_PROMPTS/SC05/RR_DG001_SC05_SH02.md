@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH02 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): at the top of his house.
 - Planned picture slot 00:02:59.445 – 00:03:02.413 (2.968 s); conform using master audio.
@@ -10,7 +10,7 @@
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Closed door with brass lock, upper landing and dusty oak grain, no hand.
 - Action and endpoint: Very slight camera push; door stays shut. Hold final described state; no subsequent action
-- Camera: CU, oblique; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, oblique; Very slight push toward the lock; narration only, silent performance.
 - Continuity: L04-N / LK-D; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O04 approved; L04 approved if used; look anchor L04-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -44,15 +44,15 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. fixed dark oak schoolroom door and single antique brass lock, consistent hinge side and escutcheon
+No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed door with brass lock, upper landing and dusty oak grain, no hand.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Door state is as described; do not introduce extra open doors.
+View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -87,15 +87,15 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. fixed dark oak schoolroom door and single antique brass lock, consistent hinge side and escutcheon
+No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed door with brass lock, upper landing and dusty oak grain, no hand.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Door state is as described; do not introduce extra open doors.
+View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -114,7 +114,7 @@ Closed door with brass lock, upper landing and dusty oak grain, no hand.
 All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Very slight camera push; door stays shut. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
-One continuous shot. One restrained motion or editorial crop as described. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
+One continuous shot. Very slight push toward the lock. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
 
 [CLOSING STATE]
 Hold the final described gaze, position or environmental state without additional motion. Keep all unmentioned objects and figures unchanged. No graphic violence, speech, narration, music, subtitles or text. Quiet ambience only if native audio is generated; mute native audio in edit.

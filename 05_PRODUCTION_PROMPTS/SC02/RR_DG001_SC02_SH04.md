@@ -1,7 +1,7 @@
 # RR_DG001_SC02_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): it asks whether a beautiful life can conceal an ugly one.
 - Planned picture slot 00:00:29.918 – 00:00:34.725 (4.807 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / P01 / DOR-C04.
 - Opening: Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
-- Action and endpoint: A faint smile fades to stillness; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: He holds his composed public expression through a natural blink; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, slight three-quarter; Locked camera; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: A faint smile fades to stillness; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He holds his composed public expression through a natural blink; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH09 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
 - Intended phrase (not word-aligned): Wilde leaves many of the scandals deliberately indistinct.
@@ -9,9 +9,9 @@
 - Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O06 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / no living face / N/A.
-- Opening: One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal.
+- Opening: One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: ECU, tabletop; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: ECU, tabletop; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: O06 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one partly visible youthful adult human hand, no face, no body outside the described crop. two distinctive rings: one oval dark-green stone in gold setting and one plain engraved gold signet, same design throughout; exact fingers fixed at master QC No injury, blood or graphic detail.
-One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal.
+Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
+One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+The dark velvet and sleeve border the youthful hand.
 Horizontal 16:9 animated feature-film frame, ECU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one partly visible youthful adult human hand, no face, no body outside the described crop. two distinctive rings: one oval dark-green stone in gold setting and one plain engraved gold signet, same design throughout; exact fingers fixed at master QC No injury, blood or graphic detail.
-One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal.
+Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
+One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+The dark velvet and sleeve border the youthful hand.
 Horizontal 16:9 animated feature-film frame, ECU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -108,7 +108,7 @@ Compare face and style to master; verify visible count, period costume, props an
 ## GENERATE VIDEO — COPY-PASTE
 ```text
 [OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: One youthful adult hand resting on rich velvet, dark sleeve, two locked ring designs on the fingers; symbolic wealth, no invented scandal.
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
 [ACTION AND CAMERA]
 One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.

@@ -22,7 +22,7 @@ flowchart LR
 | Keadaan berdasarkan [status pack](../00_README_AND_STATUS.md) | Makna operasional |
 |---|---|
 | G0 conditional GO; G1 approved | Pertahankan script V0.1. |
-| G2 approved / conditional handoff | RR-N01 Sadaltager dan selected takes terkunci; pemeriksaan master WAV penuh serta bukti hak komersial masih terbuka. Jangan regenerate. |
+| G2 approved / conditional handoff | RR-N01 Sadaltager dan selected takes terkunci; integritas PCM master dan 28 cue telah diperiksa. Listening conform dan bukti hak komersial masih terbuka. Jangan regenerate. |
 | G3 konsep approved | Itu bukan persetujuan master hasil render. Registry pada baseline menunjukkan aset belum dihasilkan/diverifikasi. |
 | G4 ready for review | Shot list belum disetujui sebagai gate; jangan bulk render. |
 | G4.1 workflow diotorisasi, PR #2 merged | SOP dan tracker ada di main; masing-masing cut masih pending. |
@@ -94,7 +94,7 @@ Closed dark oak schoolroom door with brass lock, no person, shadow across floor.
 All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: A slow, very slight camera advance toward the stationary lock; no door movement. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
-One continuous shot. One restrained motion or editorial crop as described. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
+One continuous shot. Very slow advance toward the lock. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
 
 [CLOSING STATE]
 Hold the final described gaze, position or environmental state without additional motion. Keep all unmentioned objects and figures unchanged. No graphic violence, speech, narration, music, subtitles or text. Quiet ambience only if native audio is generated; mute native audio in edit.
@@ -203,12 +203,12 @@ Jumlah, cue, durasi dan referensi berikut diturunkan dari shot list; **durasi ad
 - **SC02:** title, author, tanggal dan spoiler ditambahkan di editor; pastikan teks sesuai script, bukan tulisan hasil AI. P01/PS-00 dan room/props harus tersedia untuk shot terkait. Cocokkan referensi visual per insert.
 - **SC03:** bangun studio L01-D, P01/P02/P03, PS-00 dan alat artis; perhatikan eyeline studio, costume dan portrait pristine. O12 adalah usulan visual: selesaikan persetujuannya sebelum dipakai.
 - **SC04:** P04 dan P01/P02/P03; bedakan SIB-C01 offstage dan SIB-C02 stage, arah pandang penonton/panggung dan L03-S/B/E. Pertama kali PS-01 muncul; lokasi dan chronology harus sesuai keputusan produser. Perlakukan peristiwa sensitif secara non-grafis.
-- **SC05:** schoolroom, salon dan tahun tersembunyi; jaga Dorian muda, PS-01/PS-02, O03/O04/O06/O07 dan state prop. Relokasi lukisan harus terbaca tanpa tampil di dua ruangan sekaligus; keputusan lokasi/state dalam addendum masih perlu approval.
+- **SC05:** schoolroom, salon dan tahun tersembunyi; jaga Dorian muda, PS-01/PS-02, O03/O04/O06/O07 dan state prop. Relokasi lukisan harus terbaca tanpa tampil di dua ruangan sekaligus; perubahan pertama terjadi di L05 sebelum relokasi ke L04.
 - **SC06:** P01/P02/P06 dan portrait PS-02/PS-03; cek urutan sebelum/sesudah Basil, keputusan lokasi Alan serta kesinambungan pintu, cahaya dan arah pandang. Hindari aksi/kekerasan grafis; catat perbedaan sumber untuk produser.
-- **SC07:** P01/P05, L06-N/L08-D; jaga usia/desain James yang akhirnya disetujui, kabut, lampu dan screen direction. Desain James dalam addendum belum otomatis disetujui.
+- **SC07:** P01/P05, L06-N/L08-D; jaga usia/desain James yang akhirnya disetujui, kabut, lampu dan screen direction. Desain pelaut berusia tampak pertengahan tiga puluhan sudah disahkan. Master aktual menunggu QC.
 - **SC08:** P01/P07, L02/L09/L04 dan PS-04; bedakan kenangan countryside dari schoolroom, pertahankan portrait yang sama dan kondisi hypocrisy, tanpa morph.
-- **SC09:** P01, P08, O04/O06, PS-04 dan PS-00; pintu dan reaksi menyiratkan kejadian non-grafis. P08 dan detail cincin memerlukan keputusan produser; cocokkan cincin awal/akhir dan gunakan PS-00 approved yang sama untuk restorasi.
-- **SC10:** P01/P02/P04, studio/panggung dan insert O11, O02, PS-00/PS-02; beda visual recall dari chronology literal. Tambahkan text dan CTA di editor; O11 menunggu approval bila diperlukan.
+- **SC09:** P01, P08, O04/O06, PS-04 dan PS-00; pintu dan reaksi menyiratkan kejadian non-grafis. Gunakan konsep P08 dan penempatan O06 yang telah disahkan; cocokkan cincin awal/akhir dan gunakan PS-00 approved yang sama untuk restorasi.
+- **SC10:** P01/P02/P04, studio/panggung dan insert O11, O02, PS-00/PS-02; beda visual recall dari chronology literal. Tambahkan text dan CTA di editor; master aktual O11 menunggu QC.
 
 **Checklist untuk masing-masing scene:**
 
@@ -228,7 +228,7 @@ Jumlah, cue, durasi dan referensi berikut diturunkan dari shot list; **durasi ad
 
 1. Tonton film utuh dengan headphone dan speaker, serta layar ponsel. Periksa cerita dan analisis sesuai script, continuity wajah/wardrobe/prop/portrait, eyeline, frame hitam, gap/overlap, teks dan timing. Dengarkan VO hingga akhir untuk intelligibility, clipping, musik berlebihan dan sinkronisasi; producer sign-off tetap terpisah dari QC.
 2. Rekomendasi ekspor RRCH V1.0: **16:9**, **1080p bila sumber mendukung**, fps sumber dominan (pilot sebelumnya 24 fps), container **MP4**, video **H.264**, audio **AAC 48 kHz bila tersedia**, dan subtitle ditambahkan di post-production. Jangan mengklaim footage yang di-upscale memiliki detail native. Ini rekomendasi handbook; pengaturan ekspor final episode tetap memerlukan persetujuan produser. Ekspor salinan review sesuai pengaturan yang dipilih; putar kembali dan verifikasi resolusi, rasio, fps, durasi, audio, frame pertama/akhir dan subtitle. Simpan master/versi dan catatan pengujian aktual.
-3. Periksa [rights ledger](../01_RESEARCH_RIGHTS/SOURCE_RIGHTS_LEDGER.csv): sumber novel/edisi, wilayah, hak suara, akun/model VideoExpress, input referensi, musik/SFX, font dan gambar thumbnail. Simpan bukti lisensi aktual; hak novel tidak otomatis mencakup edisi modern atau adaptasi. Jangan gunakan likeness aktor atau footage adaptasi tanpa hak. Full master WAV dan bukti hak voice/komersial masih perlu verifikasi independen.
+3. Periksa [rights ledger](../01_RESEARCH_RIGHTS/SOURCE_RIGHTS_LEDGER.csv): sumber novel/edisi, wilayah, hak suara, akun/model VideoExpress, input referensi, musik/SFX, font dan gambar thumbnail. Simpan bukti lisensi aktual; hak novel tidak otomatis mencakup edisi modern atau adaptasi. Jangan gunakan likeness aktor atau footage adaptasi tanpa hak. Integritas PCM master telah diperiksa. Listening conform dan bukti hak voice/komersial masih terbuka.
 4. Siapkan thumbnail orisinal dengan aset yang disetujui dan tipografi di editor, judul/deskripsi akurat, spoiler dan kredit yang diperlukan. Review kebijakan YouTube dan disclosure konten sintetis pada saat upload menggunakan tautan ledger; tentukan toggle berdasarkan output akhir. Jangan mengklaim clearance atau kelayakan monetisasi. Upload/publish hanya setelah keputusan produser dan pemeriksaan rilis.
 
 ### G9 Learn — evaluasi setelah rilis

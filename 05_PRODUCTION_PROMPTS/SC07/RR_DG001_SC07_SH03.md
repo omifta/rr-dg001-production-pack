@@ -1,7 +1,7 @@
 # RR_DG001_SC07_SH03 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_018, actual cue audio in/out 00:05:26.670 – 00:05:52.320; full exact cue: One night, while seeking escape in the darker corners of London, he encounters James Vane, Sibyl's brother. James recognises the nickname his sister once gave Dorian and seeks revenge. But Dorian's impossibly youthful appearance convinces him that this cannot be the man who wronged her many years earlier. Only after letting him go does James learn that the apparent young man has not aged normally.
 - Intended phrase (not word-aligned): James recognises the nickname his sister once gave Dorian and seeks revenge.
 - Planned picture slot 00:05:34.207 – 00:05:38.735 (4.528 s); conform using master audio.
@@ -10,7 +10,7 @@
 - RR-S01 V1.2 / L06-N / P05 / JAM-C01.
 - Opening: James's weathered face in same gaslight, gaze right, recognition and anger.
 - Action and endpoint: Expression sharpens, no approach or weapon, locked camera. Hold final described state; no subsequent action
-- Camera: CU, reverse; Locked camera; narration only, silent performance.
+- Camera: CU, tighter same-side single; Locked camera; narration only, silent performance.
 - Continuity: L06-N / LK-E; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P05 approved; L06 approved if used; look anchor L06-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,7 +49,7 @@ James's weathered face in same gaslight, gaze right, recognition and anger.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, East End street. Wet cobbles, brick frontage, fixed gas lamp on left, shadowed doorway behind left position. Opposing singles keep screen axis. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, CU, tighter same-side single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Cool blue-grey fog, amber gas lamp from fixed street-left position, soft falloff, wet cobble highlights.
@@ -92,7 +92,7 @@ James's weathered face in same gaslight, gaze right, recognition and anger.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, East End street. Wet cobbles, brick frontage, fixed gas lamp on left, shadowed doorway behind left position. Opposing singles keep screen axis. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, CU, tighter same-side single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Cool blue-grey fog, amber gas lamp from fixed street-left position, soft falloff, wet cobble highlights.

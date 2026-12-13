@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH14 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): Basil's appeal offers a way out through confession and responsibility.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L04-N / P02 / BAS-C02.
 - Opening: Earlier Basil reaction image, pleading face in same schoolroom; editorial recall.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, eye level; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, eye level; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L04-N / LK-D; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: P02 approved; L04 approved if used; look anchor L04-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,11 +49,11 @@ Exactly one visible living human face: Basil Hallward; long thoughtful face, war
 Earlier Basil reaction image, pleading face in same schoolroom; editorial recall.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, CU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -92,11 +92,11 @@ Exactly one visible living human face: Basil Hallward; long thoughtful face, war
 Earlier Basil reaction image, pleading face in same schoolroom; editorial recall.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, CU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -114,7 +114,7 @@ Use the selected approved opening image as the exact first frame and sole visual
 One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
 
 [CONTINUITY AND RESTRICTIONS]
-This is an editorial recall of the earlier Basil image, not a new story event; preserve his exact expression and pose, with naturally closed lips and no gesture. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+This is an editorial recall of the earlier Basil image, not a new story event; preserve his exact expression and pose, with naturally closed lips and no gesture. Keep Basil silent with lips naturally closed. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

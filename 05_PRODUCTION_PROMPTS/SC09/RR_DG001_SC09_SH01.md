@@ -1,7 +1,7 @@
 # RR_DG001_SC09_SH01 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_024, actual cue audio in/out 00:07:15.970 – 00:07:31.100; full exact cue: Unable to endure the portrait's judgment, Dorian decides to destroy it. He attacks the painting, hoping to destroy the evidence of his past and free himself from its power. A terrible cry breaks the silence.
 - Intended phrase (not word-aligned): Unable to endure the portrait's judgment, Dorian decides to destroy it.
 - Planned picture slot 00:07:15.970 – 00:07:20.287 (4.317 s); conform using master audio.
@@ -48,11 +48,11 @@ Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy h
 Dorian stands right, looking left toward unseen portrait, despair and anger, hands below frame.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -91,11 +91,11 @@ Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy h
 Dorian stands right, looking left toward unseen portrait, despair and anger, hands below frame.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

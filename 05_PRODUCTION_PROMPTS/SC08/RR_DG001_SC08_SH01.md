@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH01 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_021, actual cue audio in/out 00:06:24.740 – 00:06:41.110; full exact cue: Dorian eventually tells Henry that he intends to become better. In the countryside, he has chosen not to continue a romance with a young woman named Hetty Merton. He hopes this act of restraint will begin to undo the portrait's corruption.
 - Intended phrase (not word-aligned): Dorian eventually tells Henry that he intends to become better.
 - Planned picture slot 00:06:24.740 – 00:06:28.778 (4.038 s); conform using master audio.
@@ -9,8 +9,8 @@
 - Ref IDs: P01 / L02; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L02-A / P01 / DOR-C04.
 - Opening: Dorian seated right in salon, looking left toward unseen Henry, earnest but self-conscious.
-- Action and endpoint: Small hopeful smile; locked camera. Hold final described state; no subsequent action
-- Camera: MCU, reverse; Locked camera; narration only, silent performance.
+- Action and endpoint: He raises his gaze slightly toward Henry, holding his self-conscious hope; locked camera. Hold final described state; no subsequent action
+- Camera: MCU, seated single; Locked camera; narration only, silent performance.
 - Continuity: L02-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L02 approved if used; look anchor L02-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,7 +49,7 @@ Dorian seated right in salon, looking left toward unseen Henry, earnest but self
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, MCU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, seated single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm side-window daylight with understated amber fill, refined emerald and antique gold, soft natural shadows.
@@ -92,7 +92,7 @@ Dorian seated right in salon, looking left toward unseen Henry, earnest but self
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, MCU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, seated single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm side-window daylight with understated amber fill, refined emerald and antique gold, soft natural shadows.
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Dorian seated right in salon, looking left toward unseen Henry, earnest but self-conscious.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Small hopeful smile; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He raises his gaze slightly toward Henry, holding his self-conscious hope; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

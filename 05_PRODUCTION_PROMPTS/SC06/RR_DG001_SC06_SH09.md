@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH09 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_016, actual cue audio in/out 00:04:38.880 – 00:04:56.610; full exact cue: But Dorian turns his anger against the artist. He murders Basil, the friend who has finally seen the truth. He then blackmails a former friend, the scientist Alan Campbell, into disposing of the evidence. Another life is drawn into the consequences.
 - Intended phrase (not word-aligned): into disposing of the evidence.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-D / no living face / N/A.
 - Opening: One folded cream letter on polished desk, no legible text, no hands or tools.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, tabletop; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, tabletop; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L05-D / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O05 approved; L05 approved if used; look anchor L05-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one folded cream paper letter, no legible text, no modern stationery
+No visible human face or figure. One folded cream paper letter, no legible text, no modern stationery.
 One folded cream letter on polished desk, no legible text, no hands or tools.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+The folded letter rests on the polished writing desk. Keep the adjacent tabletop clear.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one folded cream paper letter, no legible text, no modern stationery
+No visible human face or figure. One folded cream paper letter, no legible text, no modern stationery.
 One folded cream letter on polished desk, no legible text, no hands or tools.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+The folded letter rests on the polished writing desk. Keep the adjacent tabletop clear.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH17 — ESTABLISHING
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): Nor has it removed the pain his actions inflict on others.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L03-E / no living face / N/A.
 - Opening: Empty theatre curtain, visual callback to loss, not literal chronological revisit.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: WS, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: WS, frontal; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L03-E / LK-B; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: L03 approved; look anchor L03-E approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.

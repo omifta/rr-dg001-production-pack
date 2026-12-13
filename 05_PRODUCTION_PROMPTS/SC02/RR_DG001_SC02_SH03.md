@@ -1,7 +1,7 @@
 # RR_DG001_SC02_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): First published in 1890 and expanded in 1891,
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point. Title, date, notice or end-card text remains an editor-only overlay.
-- Camera: CU, overhead; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, overhead; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O11 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. unlettered period cloth-bound book and cream paper; editorial text added in post
+No visible human face or figure. Unlettered period cloth-bound book and cream paper; editorial text added in post.
 A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Frame the book, cream paper and surrounding walnut desktop. Preserve clear space reserved for the editorial overlay.
 Horizontal 16:9 animated feature-film frame, CU, overhead. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. unlettered period cloth-bound book and cream paper; editorial text added in post
+No visible human face or figure. Unlettered period cloth-bound book and cream paper; editorial text added in post.
 A closed plain period book beside an open unlettered paper on walnut desk, empty space for dates.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
+Frame the book, cream paper and surrounding walnut desktop. Preserve clear space reserved for the editorial overlay.
 Horizontal 16:9 animated feature-film frame, CU, overhead. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

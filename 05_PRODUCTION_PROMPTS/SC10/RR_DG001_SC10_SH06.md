@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH06 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_027, actual cue audio in/out 00:08:22.540 – 00:08:35.640; full exact cue: For modern readers, a carefully managed public image can hide behaviour, but it cannot undo its effects. Dorian wants to change what his life looks like without changing how he lives.
 - Intended phrase (not word-aligned): For modern readers, a carefully managed public image can hide behaviour,
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Elegant mirror reflecting only empty wall, symbolic public image.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, oblique; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, oblique; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: O02 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces
+No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
 Elegant mirror reflecting only empty wall, symbolic public image.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Keep the walnut and gilt mirror edge and its reflection of empty wallpaper within the crop.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces
+No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
 Elegant mirror reflecting only empty wall, symbolic public image.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+Keep the walnut and gilt mirror edge and its reflection of empty wallpaper within the crop.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

@@ -1,7 +1,7 @@
 # RR_DG001_SC01_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser meminta SH03 menjadi I2V dan fokus gambar diperjelas; hasil render dan persetujuan footage masih pending.
 - Cue CUE_001, actual cue audio in/out 00:00:00.500 – 00:00:16.210; full exact cue: Imagine looking into a mirror and seeing the same young face for the rest of your life. Somewhere behind a locked door, a portrait grows older, darker, and more cruel. Would you still want that gift?
 - Intended phrase (not word-aligned): a portrait grows older, darker, and more cruel.
@@ -48,11 +48,11 @@ excessive beauty retouching or flat 2D illustration.
 Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Tight insert of the PS-02 oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -90,11 +90,11 @@ excessive beauty retouching or flat 2D illustration.
 Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Tight insert of the PS-02 oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

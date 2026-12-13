@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH03 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_007, actual cue audio in/out 00:01:39.230 – 00:01:51.750; full exact cue: Dorian soon falls in love with Sibyl Vane, a young actress performing Shakespeare in a modest theatre. Onstage, she embodies all the beauty that art promises Dorian. They become engaged.
 - Intended phrase (not word-aligned): Onstage, she embodies all the beauty that art promises Dorian.
 - Planned picture slot 00:01:45.949 – 00:01:49.653 (3.704 s); conform using master audio.
@@ -52,7 +52,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, audience eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Dim reflected stage spill reaches the seated observer from ahead. Subdue the audience in crimson and muted gold. No direct footlight on the observer’s face.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -95,7 +95,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, audience eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Dim reflected stage spill reaches the seated observer from ahead. Subdue the audience in crimson and muted gold. No direct footlight on the observer’s face.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

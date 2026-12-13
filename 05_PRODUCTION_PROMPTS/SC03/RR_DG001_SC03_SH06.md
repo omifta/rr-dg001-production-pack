@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH06 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_004, actual cue audio in/out 00:00:58.730 – 00:01:12.700; full exact cue: Charming and provocative, Henry makes youth sound like the most precious thing a person can possess. Beauty will fade, he suggests, so pleasure must be pursued before time takes it away.
 - Intended phrase (not word-aligned): Charming and provocative, Henry makes
 - Planned picture slot 00:00:58.730 – 00:01:01.541 (2.811 s); conform using master audio.
@@ -10,7 +10,7 @@
 - RR-S01 V1.2 / L01-D / P03 / HEN-C01.
 - Opening: Henry seated on studio left, looking right, poised and quietly amused.
 - Action and endpoint: A small eyebrow lift and measured gaze; locked camera. Hold final described state; no subsequent action
-- Camera: MCU, reverse angle; Locked camera; narration only, silent performance.
+- Camera: MCU, same-side seated single; Locked camera; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P03 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -44,12 +44,12 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry seated on studio left, looking right, poised and quietly amused.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, MCU, reverse angle. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, same-side seated single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
@@ -87,12 +87,12 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry seated on studio left, looking right, poised and quietly amused.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, MCU, reverse angle. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, same-side seated single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.

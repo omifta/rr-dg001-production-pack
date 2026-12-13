@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH03 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_021, actual cue audio in/out 00:06:24.740 – 00:06:41.110; full exact cue: Dorian eventually tells Henry that he intends to become better. In the countryside, he has chosen not to continue a romance with a young woman named Hetty Merton. He hopes this act of restraint will begin to undo the portrait's corruption.
 - Intended phrase (not word-aligned): a young woman named Hetty Merton.
 - Planned picture slot 00:06:33.254 – 00:06:36.414 (3.160 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P07 / L09; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L09-D / P07 / HET-C01.
 - Opening: Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
-- Action and endpoint: Soft smile fades slightly; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: Her gaze softens slightly while her lips remain closed; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L09-D / LK-F; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P07 approved; L09 approved if used; look anchor L09-D approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Soft smile fades slightly; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Her gaze softens slightly while her lips remain closed; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

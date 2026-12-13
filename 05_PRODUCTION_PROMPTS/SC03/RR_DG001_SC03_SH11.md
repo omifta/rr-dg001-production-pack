@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH11 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_005, actual cue audio in/out 00:01:13.150 – 00:01:30.200; full exact cue: When Dorian sees the finished portrait, admiration turns into fear. He wishes that the picture could grow old instead of him, even if the price were his soul. No supernatural figure appears to accept the bargain. Yet the wish changes everything.
 - Intended phrase (not word-aligned): admiration turns into fear.
 - Planned picture slot 00:01:16.057 – 00:01:18.506 (2.449 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P01 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / P01 / DOR-C01.
 - Opening: Dorian stands on studio right looking left at portrait, face quietly impressed.
-- Action and endpoint: His smile fades into apprehension; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: His brow tightens slightly as admiration gives way to apprehension; locked camera. Hold final described state; no subsequent action
 - Camera: CU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Dorian stands on studio right looking left at portrait, face quietly impressed.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His smile fades into apprehension; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His brow tightens slightly as admiration gives way to apprehension; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

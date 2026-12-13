@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_026, actual cue audio in/out 00:08:00.150 – 00:08:22.090; full exact cue: Wilde’s preface resists reducing art to a moral lesson. This novel is more than a warning against vanity. Beauty itself is not the villain. Basil's art begins in admiration, and Sibyl's art once makes Dorian feel wonder. The danger comes when beauty becomes an excuse to deny the humanity of others.
 - Intended phrase (not word-aligned): and Sibyl's art once makes Dorian feel wonder.
 - Planned picture slot 00:08:12.935 – 00:08:16.803 (3.868 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P04 / L03; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-S / P04 / SIB-C02.
 - Opening: Earlier Sibyl on stage, warm honest eyes; reflective recall.
-- Action and endpoint: Soft smile and stillness; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: Her eyes hold their warmth through a quiet blink; locked camera. Hold final described state; no subsequent action
 - Camera: CU, stage level; Locked camera; narration only, silent performance.
 - Continuity: L03-S / LK-B; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: P04 approved; L03 approved if used; look anchor L03-S approved; actual filename registered
@@ -52,7 +52,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -95,7 +95,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Earlier Sibyl on stage, warm honest eyes; reflective recall.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Soft smile and stillness; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Her eyes hold their warmth through a quiet blink; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

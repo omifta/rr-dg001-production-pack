@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH05 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_015, actual cue audio in/out 00:04:16.960 – 00:04:38.430; full exact cue: On the eve of Dorian's thirty-eighth birthday, Basil confronts him about the disturbing stories circulating in London. Dorian takes him upstairs and reveals the hidden portrait. Basil recognises his own work beneath its terrible corruption. Horrified, he urges Dorian to repent.
 - Intended phrase (not word-aligned): Horrified, he urges Dorian to repent.
 - Planned picture slot 00:04:34.770 – 00:04:38.880 (4.110 s); conform using master audio.
@@ -48,11 +48,11 @@ Exactly one visible living human face: Basil Hallward; long thoughtful face, war
 Basil stands left inside schoolroom, eyes toward portrait right, horrified and pleading.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, CU, three-quarter. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -91,11 +91,11 @@ Exactly one visible living human face: Basil Hallward; long thoughtful face, war
 Basil stands left inside schoolroom, eyes toward portrait right, horrified and pleading.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, CU, three-quarter. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

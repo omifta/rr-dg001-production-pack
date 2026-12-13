@@ -1,15 +1,15 @@
 # RR_DG001_SC03_SH02 — ACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; C / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; C / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): Basil Hallward paints Dorian Gray,
 - Planned picture slot 00:00:42.770 – 00:00:45.650 (2.880 s); conform using master audio.
 - Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P02 / O08; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / P02 / BAS-C01.
-- Opening: Basil beside easel, brush already held at painting height, canvas angled away so its painted face is hidden; brush tip already touches the visible unpainted edge, wrist and support clearly visible, looking screen right.
-- Action and endpoint: He makes one small controlled brush stroke on the visible edge, then holds brush steady at the canvas; camera locked. Hold final described state; no subsequent action
+- Opening: Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
+- Action and endpoint: Basil makes one short brushstroke on the visible front painting surface and pauses with the brush steady; locked camera. Hold final described state; no subsequent action
 - Camera: MS, three-quarter; Locked camera; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P02 approved; O08 approved if used; look anchor L01-D approved; actual filename registered
@@ -45,7 +45,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: deep brown artist’s coat, olive-black waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
-Basil beside easel, brush already held at painting height, canvas angled away so its painted face is hidden; brush tip already touches the visible unpainted edge, wrist and support clearly visible, looking screen right.
+Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -88,7 +88,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: deep brown artist’s coat, olive-black waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
-Basil beside easel, brush already held at painting height, canvas angled away so its painted face is hidden; brush tip already touches the visible unpainted edge, wrist and support clearly visible, looking screen right.
+Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
@@ -110,8 +110,8 @@ Compare face and style to master; verify visible count, period costume, props an
 Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
 
 [SILENT PERFORMANCE AND ACTION]
-Basil beside easel, brush already held at painting height, canvas angled away so its painted face is hidden; brush tip already touches the visible unpainted edge, wrist and support clearly visible, looking screen right.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He makes one small controlled brush stroke on the visible edge, then holds brush steady at the canvas; camera locked. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Basil makes one short brushstroke on the visible front painting surface and pauses with the brush steady; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

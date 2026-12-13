@@ -338,7 +338,7 @@ Warm-neutral studio daylight from the left, soft shadows, restrained highlights.
 No human, hands, visible painted face, extra easel, modern paint tubes or plastic tools, text or watermark.
 ```
 
-**QC — OPERATOR ONLY:** Tools and easel fixed. For SC02 tabletop insert crop tools; for Basil shot use face-free easel/edge crop; never use PS-00 as second reference with Basil.
+**QC — OPERATOR ONLY:** Tools and easel fixed. For SC02 crop to the tools. For SC03_SH02 use O08 for tools and easel geometry. Frame the shot obliquely from the painted side so contact is visible and the sitter’s painted identity stays concealed. Keep the plate face-free.
 
 ---
 

@@ -1,15 +1,15 @@
 # RR_DG001_SC04_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_007, actual cue audio in/out 00:01:39.230 – 00:01:51.750; full exact cue: Dorian soon falls in love with Sibyl Vane, a young actress performing Shakespeare in a modest theatre. Onstage, she embodies all the beauty that art promises Dorian. They become engaged.
 - Intended phrase (not word-aligned): They become engaged.
 - Planned picture slot 00:01:49.653 – 00:01:52.200 (2.547 s); conform using master audio.
 - Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P04 / L03; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-B / P04 / SIB-C01.
-- Opening: Sibyl offstage in modest dress, looking screen left toward unseen Dorian, joyful and sincere.
-- Action and endpoint: She smiles softly, holding eye contact; locked camera. Hold final described state; no subsequent action
+- Opening: Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
+- Action and endpoint: She holds the warm closed-lip smile and keeps her eyes on Dorian offscreen; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, backstage; Locked camera; narration only, silent performance.
 - Continuity: L03-B / LK-B; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P04 approved; L03 approved if used; look anchor L03-B approved; actual filename registered
@@ -45,7 +45,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest dusty rose dress with cream collar and long sleeves, modest offstage updo. No other visible face, no person in reflection.
-Sibyl offstage in modest dress, looking screen left toward unseen Dorian, joyful and sincere.
+Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -88,7 +88,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest dusty rose dress with cream collar and long sleeves, modest offstage updo. No other visible face, no person in reflection.
-Sibyl offstage in modest dress, looking screen left toward unseen Dorian, joyful and sincere.
+Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; follow the stated room layout.
@@ -110,8 +110,8 @@ Compare face and style to master; verify visible count, period costume, props an
 Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
 
 [SILENT PERFORMANCE AND ACTION]
-Sibyl offstage in modest dress, looking screen left toward unseen Dorian, joyful and sincere.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: She smiles softly, holding eye contact; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: She holds the warm closed-lip smile and keeps her eyes on Dorian offscreen; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH13 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_013, actual cue audio in/out 00:03:37.350 – 00:03:59.580; full exact cue: Dorian discovers that people find it hard to believe the worst about someone who looks so innocent. Meanwhile, the painting preserves the evidence that society overlooks. In our reading, the supernatural portrait exposes a very ordinary human temptation: to care more about appearing good than being good.
 - Intended phrase (not word-aligned): In our reading, the supernatural portrait exposes a very ordinary human temptation:
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Ornate mirror showing only reflected empty wallpaper and warm light; no human figure.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, oblique; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, oblique; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O02 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces
+No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
 Ornate mirror showing only reflected empty wallpaper and warm light; no human figure.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Keep the walnut and gilt mirror edge and its reflection of empty wallpaper within the crop.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces
+No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
 Ornate mirror showing only reflected empty wallpaper and warm light; no human figure.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+Keep the walnut and gilt mirror edge and its reflection of empty wallpaper within the crop.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

@@ -1,7 +1,7 @@
 # RR_DG001_SC02_SH02 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): Oscar Wilde's unsettling novel of beauty, influence, and moral escape.
 - Planned picture slot 00:00:21.361 – 00:00:25.904 (4.543 s); conform using master audio.
@@ -44,11 +44,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. artist brush set, paint palette and folded cream rag, no face on canvas in brush shot
+No visible human face or figure. Artist brush set, paint palette and folded cream rag, no face on canvas in brush shot.
 Brushes, pigments and folded cloth resting on artist's table, canvas edge out of focus.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
+The artist’s tabletop fills the crop. Keep the immediate work surface, brush set, palette, folded cream rag and soft canvas edge.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -87,11 +87,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. artist brush set, paint palette and folded cream rag, no face on canvas in brush shot
+No visible human face or figure. Artist brush set, paint palette and folded cream rag, no face on canvas in brush shot.
 Brushes, pigments and folded cloth resting on artist's table, canvas edge out of focus.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
+The artist’s tabletop fills the crop. Keep the immediate work surface, brush set, palette, folded cream rag and soft canvas edge.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

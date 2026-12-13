@@ -1,7 +1,7 @@
 # RR_DG001_SC09_SH09 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_025, actual cue audio in/out 00:07:31.550 – 00:07:58.750; full exact cue: When the servants finally enter, they find the portrait restored to the radiant beauty Basil originally painted. On the floor lies a dead man, withered and scarcely recognisable. Only his rings reveal that he is Dorian Gray. The outward marks of his hidden life return to him. Destroying the image has not destroyed the truth.
 - Intended phrase (not word-aligned): The outward marks of his hidden life return to him.
 - Planned picture slot 00:07:49.774 – 00:07:54.534 (4.760 s); conform using master audio.
@@ -48,7 +48,7 @@ Exactly one visible living human face: house servant; one original adult male se
 Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Door state is as described; do not introduce extra open doors.
+At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, CU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -91,7 +91,7 @@ Exactly one visible living human face: house servant; one original adult male se
 Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Door state is as described; do not introduce extra open doors.
+At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, CU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

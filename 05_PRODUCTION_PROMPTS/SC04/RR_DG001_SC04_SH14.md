@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH14 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_009, actual cue audio in/out 00:02:17.780 – 00:02:33.330; full exact cue: At home, he notices a strange change in the portrait: the mouth now seems cruel. He resolves to make amends. But the next day, Henry brings terrible news. Sibyl has died by suicide.
 - Intended phrase (not word-aligned): But the next day, Henry brings terrible news.
 - Planned picture slot 00:02:27.162 – 00:02:30.635 (3.473 s); conform using master audio.
@@ -44,7 +44,7 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry in home salon in morning light, sober expression, looks right at unseen Dorian.
 
 [ENVIRONMENT AND COMPOSITION]
@@ -87,7 +87,7 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry in home salon in morning light, sober expression, looks right at unseen Dorian.
 
 [ENVIRONMENT AND COMPOSITION]

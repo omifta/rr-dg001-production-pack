@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH05 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): Then Lord Henry Wotton enters Dorian's life.
 - Planned picture slot 00:00:54.901 – 00:00:58.730 (3.829 s); conform using master audio.
@@ -10,7 +10,7 @@
 - RR-S01 V1.2 / L01-D / P03 / HEN-C01.
 - Opening: Henry already inside near doorway on studio left, looking screen right at Dorian, lips closed.
 - Action and endpoint: He inclines his head once with amused curiosity; locked camera. Hold final described state; no subsequent action
-- Camera: MCU, eye level; Locked camera; narration only, silent performance.
+- Camera: MCU, eye level at the doorway; Locked camera; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P03 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -44,12 +44,12 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry already inside near doorway on studio left, looking screen right at Dorian, lips closed.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, eye level at the doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
@@ -87,12 +87,12 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry already inside near doorway on studio left, looking screen right at Dorian, lips closed.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, MCU, eye level at the doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.

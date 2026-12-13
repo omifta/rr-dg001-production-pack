@@ -15,9 +15,11 @@ Props should support narrative clarity and recurring symbolism. They must be con
 | O05 | Alan letter / blackmail letter | consequence and coercion | Medium |
 | O06 | Rings on Dorian's hand | identity reveal in final discovery | High |
 | O07 | Jewels, perfumes, rare fabrics set | decadence montage | Medium |
-| O08 | Easel / studio materials | Basil's studio context | Medium |
+| O08 | Easel, palette, brushes and folded cream rag | Basil's studio context | Medium |
 | O09 | Theatre curtain / script / stage bouquet (optional) | Sibyl and performance context | Medium |
 | O10 | Covered furniture / dust cloths | hidden room atmosphere | Medium |
+| O11 | Unlettered cloth-bound editorial book and cream paper | Title and closing inserts, distinct from O03 | Medium |
+| O12 | One fresh and one wilted rose | SC03 symbolic inserts | Medium |
 
 ## 3. Core prop specifications
 
@@ -46,7 +48,7 @@ Props should support narrative clarity and recurring symbolism. They must be con
 - no need for readable body text unless specifically designed later
 
 ### O06 — Rings
-- distinctive gentleman's rings, especially visible in final reveal
+- Right hand only. Oval dark-green stone in gold on the right ring finger and engraved gold signet on the right little finger. Keep both placements identical on the youthful and aged hands. Never mirror the image.
 - final identification cue; should be consistent across later Dorian shots if visible
 
 ### O07 — Decadence object cluster

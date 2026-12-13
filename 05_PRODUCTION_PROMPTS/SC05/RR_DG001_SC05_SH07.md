@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH07 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
 - Intended phrase (not word-aligned): His face remains youthful, but rumours gather around him.
 - Planned picture slot 00:03:17.397 – 00:03:22.195 (4.798 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / P01 / DOR-C03.
 - Opening: Dorian in luxurious waistcoat, youthful face, upright posture and composed look.
-- Action and endpoint: His smile remains faint as gaze shifts offscreen; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: His gaze shifts offscreen while his expression remains unreadable; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Dorian in luxurious waistcoat, youthful face, upright posture and composed look.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His smile remains faint as gaze shifts offscreen; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His gaze shifts offscreen while his expression remains unreadable; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

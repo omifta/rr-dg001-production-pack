@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH07 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_008, actual cue audio in/out 00:01:52.200 – 00:02:17.330; full exact cue: But when he brings Basil and Henry to see her perform, something has changed. Sibyl is suddenly unconvincing onstage. Having experienced love herself, she no longer finds meaning in pretending to feel it. Dorian does not understand. Ashamed before his friends, he cruelly rejects her. Her humanity has interrupted the fantasy he wanted to possess.
 - Intended phrase (not word-aligned): Having experienced love herself, she no longer finds meaning in pretending to feel it.
 - Planned picture slot 00:02:00.744 – 00:02:06.147 (5.403 s); conform using master audio.
@@ -52,7 +52,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -95,7 +95,7 @@ Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain 
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued. Use stage-side light for actress or dim auditorium spill for seated observer, not identical screen-side lighting.
+Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

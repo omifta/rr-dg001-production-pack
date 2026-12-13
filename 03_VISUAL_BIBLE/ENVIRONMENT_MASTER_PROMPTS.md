@@ -4,77 +4,198 @@ These are reference-building prompts for environment masters or face-free locati
 
 ---
 
-## L01 — BASIL'S STUDIO — ENVIRONMENT MASTER PROMPT
-
+## L01 — environment master / face-free 16:9
 ```text
-[VISUAL STYLE — RR-S01]
-Premium cinematic painterly stylized realism. Sophisticated 3D animated feature-film environment rendering with visible brush-like surface treatment on wood, canvas, plaster, fabric and metal, atmospheric depth, controlled highlights and soft natural shadows. Never live-action or photographic.
-
-[SUBJECT]
-An artist's London studio in the late Victorian period, elegant and cultivated rather than cluttered. Tall windows admitting warm daylight, a large easel and canvas area, tasteful Victorian furnishings, art materials placed naturally, polished wood tones, decorative objects and a lived-in creative atmosphere.
-
-[COMPOSITION]
-Horizontal 16:9 environment master, no visible human figures, angle suitable for later character staging near an easel or studio seating area. The space should feel refined, artistic and narratively important.
-
-[LIGHTING AND COLOR]
-Warm-neutral daylight, soft shadows, painterly amber highlights, cream plaster, walnut wood, muted emerald and burgundy accents.
-
-[RESTRICTIONS]
-No people, no text, no watermark, no modern objects, no photographic realism.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
 ```
 
----
-
-## L03 — MODEST VICTORIAN THEATRE — ENVIRONMENT MASTER PROMPT
-
+## L02 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Late Victorian modest theatre interior, 16:9, no visible people. Romantic but not grand-opera lavish: velvet curtain, gaslight warmth, stage area, footlights, worn but charming backstage atmosphere, handcrafted textures on wood, fabric and plaster. Soft warm theatrical lighting with deeper surrounding shadows. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Warm side-window daylight with understated amber fill, refined emerald and antique gold, soft natural shadows.
 ```
 
----
-
-## L04 — HIDDEN SCHOOLROOM / LOCKED ROOM — ENVIRONMENT MASTER PROMPT
-
+## L03 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. A neglected upper room in a late Victorian house, once a schoolroom, now secretive and dusty. Horizontal 16:9, no visible people. Covered furniture, old wooden floorboards, dim daylight filtering through a small window, one important wall position where a hidden portrait may hang, locked-door atmosphere, muted dust, aged plaster and oppressive stillness. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Warm period stage footlights and dim auditorium, controlled crimson and gold; stage faces readable, audience subdued.
 ```
 
----
-
-## L05 — DORIAN'S MAIN RESIDENCE INTERIOR — ENVIRONMENT MASTER PROMPT
-
+## L04 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Refined upper-class late Victorian residence interior, horizontal 16:9, no visible people. Elegant corridor or salon with polished wood, mirror or framed art, tasteful luxury, subtle wealth, controlled symmetry, soft interior light, ivory and walnut palette with deep green accents. Never live-action, no text, no watermark.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Hidden schoolroom / upper landing. Fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
 ```
 
----
-
-## L06 — FOGGY VICTORIAN LONDON STREET — ENVIRONMENT MASTER PROMPT
-
+## L05 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Late Victorian London street at night, horizontal 16:9, no visible human faces. Gas lamps glowing through fog, wet cobblestones, carriage silhouettes, shadowy shopfronts, atmospheric depth, cool smoky blues and amber gaslight highlights. Uneasy and cinematic, but not horror-gore. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 ```
 
----
-
-## L07 — ALAN CAMPBELL INTERIOR / LETTER SCENE — ENVIRONMENT MASTER PROMPT
-
+## L06 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Respectable late Victorian gentleman's study or professional room, horizontal 16:9, no visible people. Writing desk, letter-ready staging, books or instruments kept orderly, restrained atmosphere, dark wood, cool-neutral interior light with soft shadow. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, East End street. Wet cobbles, brick frontage, fixed gas lamp on left, shadowed doorway behind left position. Opposing singles keep screen axis. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Cool blue-grey fog, amber gas lamp from fixed street-left position, soft falloff, wet cobble highlights.
 ```
 
----
+## L07 — Archived location
 
-## L08 — COUNTRY ESTATE GROUNDS — ENVIRONMENT MASTER PROMPT
+The active Alan letter and confrontation coverage uses L05. No L07 plate is required.
 
+## L08 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Aristocratic English country estate grounds, horizontal 16:9, no visible people. Lawn, trees, distant house architecture, overcast-soft or clear soft daylight, elegant but quiet, suitable for both suspense and reflective aftermath. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Country estate. Stone terrace at edge of lawn, balustrade, woodland beyond. Keep terrace and woodland distinct but related. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Soft overcast daylight, sage and grey-green grounds, subdued stone and natural shadows.
 ```
 
----
-
-## L09 — COUNTRYSIDE MEMORY WITH HETTY — ENVIRONMENT MASTER PROMPT
-
+## L09 — environment master / face-free 16:9
 ```text
-Premium cinematic painterly stylized realism. Gentle English countryside lane or meadow-edge setting, horizontal 16:9, no visible people. Soft daylight, hedges, grasses, muted flowers, modest rural atmosphere, emotionally lighter than the London interiors, natural freshness and simplicity. No text, no watermark, never live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Late Victorian England, Countryside memory. Quiet hedge-lined lane with open field beyond; no grand house in frame. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Soft open-air daylight, cream, sage and muted earth colors, natural contrast.
 ```

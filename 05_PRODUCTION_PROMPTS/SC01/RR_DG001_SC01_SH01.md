@@ -1,7 +1,7 @@
 # RR_DG001_SC01_SH01 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_001, actual cue audio in/out 00:00:00.500 – 00:00:16.210; full exact cue: Imagine looking into a mirror and seeing the same young face for the rest of your life. Somewhere behind a locked door, a portrait grows older, darker, and more cruel. Would you still want that gift?
 - Intended phrase (not word-aligned): Imagine looking into a mirror and seeing the same young face for the rest of your life.
 - Planned picture slot 00:00:00.000 – 00:00:06.348 (6.348 s); conform using master audio.

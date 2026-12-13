@@ -1,15 +1,15 @@
 # RR_DG001_SC04_SH13 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_009, actual cue audio in/out 00:02:17.780 – 00:02:33.330; full exact cue: At home, he notices a strange change in the portrait: the mouth now seems cruel. He resolves to make amends. But the next day, Henry brings terrible news. Sibyl has died by suicide.
 - Intended phrase (not word-aligned): He resolves to make amends.
 - Planned picture slot 00:02:24.466 – 00:02:27.162 (2.696 s); conform using master audio.
 - Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / P01 / DOR-C02.
-- Opening: Dorian seated at writing desk, folded cream letter rests on desk, troubled yet resolved, hands outside crop.
-- Action and endpoint: He looks down at the letter and holds; locked camera. Hold final described state; no subsequent action
+- Opening: Dorian sits at his writing desk, troubled yet resolved. An ordinary unfolded sheet of cream writing paper lies on the desk without readable writing or a seal. His hands are outside the crop.
+- Action and endpoint: He looks down at the plain writing sheet and holds; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, seated; Locked camera; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
@@ -45,7 +45,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black evening coat, deep green waistcoat, ivory shirt and dark tie. No other visible face, no person in reflection.
-Dorian seated at writing desk, folded cream letter rests on desk, troubled yet resolved, hands outside crop.
+Dorian sits at his writing desk, troubled yet resolved. An ordinary unfolded sheet of cream writing paper lies on the desk without readable writing or a seal. His hands are outside the crop.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -88,7 +88,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black evening coat, deep green waistcoat, ivory shirt and dark tie. No other visible face, no person in reflection.
-Dorian seated at writing desk, folded cream letter rests on desk, troubled yet resolved, hands outside crop.
+Dorian sits at his writing desk, troubled yet resolved. An ordinary unfolded sheet of cream writing paper lies on the desk without readable writing or a seal. His hands are outside the crop.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
@@ -110,8 +110,8 @@ Compare face and style to master; verify visible count, period costume, props an
 Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
 
 [SILENT PERFORMANCE AND ACTION]
-Dorian seated at writing desk, folded cream letter rests on desk, troubled yet resolved, hands outside crop.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He looks down at the letter and holds; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+Dorian sits at his writing desk, troubled yet resolved. An ordinary unfolded sheet of cream writing paper lies on the desk without readable writing or a seal. His hands are outside the crop.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He looks down at the plain writing sheet and holds; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

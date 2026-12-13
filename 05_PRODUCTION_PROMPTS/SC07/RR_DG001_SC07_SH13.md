@@ -1,7 +1,7 @@
 # RR_DG001_SC07_SH13 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_020, actual cue audio in/out 00:06:09.790 – 00:06:23.340; full exact cue: But that relief reveals how little he has changed. He still measures justice by whether it reaches him. Even when the threat of public exposure disappears, Dorian must live with the person he has become.
 - Intended phrase (not word-aligned): Even when the threat of public exposure disappears, Dorian must live with the person he has become.
 - Planned picture slot 00:06:17.688 – 00:06:24.740 (7.052 s); conform using master audio.

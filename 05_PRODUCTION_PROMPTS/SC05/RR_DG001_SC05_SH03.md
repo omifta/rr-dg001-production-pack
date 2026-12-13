@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): Henry sends him a strange yellow book,
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 - Action and endpoint: A very slow, slight lateral camera slide; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, tabletop; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, tabletop; Very slow, slight lateral camera slide; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O03 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one small mustard-yellow cloth-bound book, plain cover without printed text
+No visible human face or figure. One small mustard-yellow cloth-bound book, plain cover without printed text.
 A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+The polished walnut desktop fills the background behind the single closed yellow book.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one small mustard-yellow cloth-bound book, plain cover without printed text
+No visible human face or figure. One small mustard-yellow cloth-bound book, plain cover without printed text.
 A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+The polished walnut desktop fills the background behind the single closed yellow book.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

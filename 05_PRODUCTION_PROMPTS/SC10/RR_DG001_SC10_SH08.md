@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH08 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_027, actual cue audio in/out 00:08:22.540 – 00:08:35.640; full exact cue: For modern readers, a carefully managed public image can hide behaviour, but it cannot undo its effects. Dorian wants to change what his life looks like without changing how he lives.
 - Intended phrase (not word-aligned): Dorian wants to change what his life looks like without changing how he lives.
 - Planned picture slot 00:08:30.421 – 00:08:36.090 (5.669 s); conform using master audio.

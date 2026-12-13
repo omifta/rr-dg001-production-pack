@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH15 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_006, actual cue audio in/out 00:01:30.650 – 00:01:37.830; full exact cue: The first danger is not magic. It is the belief that growing older makes a life less valuable.
 - Intended phrase (not word-aligned): The first danger is not magic.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, oblique; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, oblique; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: O12 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action
+No visible human face or figure. One fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action.
 Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
+The two roses rest side by side on the studio tabletop. Keep their stems, petals and arrangement fixed.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action
+No visible human face or figure. One fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action.
 Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
+The two roses rest side by side on the studio tabletop. Keep their stems, petals and arrangement fixed.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

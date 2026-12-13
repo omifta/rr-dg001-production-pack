@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH11 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_013, actual cue audio in/out 00:03:37.350 – 00:03:59.580; full exact cue: Dorian discovers that people find it hard to believe the worst about someone who looks so innocent. Meanwhile, the painting preserves the evidence that society overlooks. In our reading, the supernatural portrait exposes a very ordinary human temptation: to care more about appearing good than being good.
 - Intended phrase (not word-aligned): Dorian discovers that people find it hard to believe the worst about someone who looks so innocent.
 - Planned picture slot 00:03:37.350 – 00:03:44.273 (6.923 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P01 / L02; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L02-A / P01 / DOR-C03.
 - Opening: Dorian in polished drawing room, composed, innocent public expression.
-- Action and endpoint: A small courteous smile settles; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: He holds his composed, courteous expression through a natural blink; locked camera. Hold final described state; no subsequent action
 - Camera: MCU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L02-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L02 approved if used; look anchor L02-A approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Dorian in polished drawing room, composed, innocent public expression.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: A small courteous smile settles; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He holds his composed, courteous expression through a natural blink; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

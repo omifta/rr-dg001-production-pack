@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH01 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): Dorian hides the painting in an old schoolroom
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Portrait already installed in hidden schoolroom against fixed rear wall, partial purple drape beside frame, no people.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: MS, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: MS, frontal; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L04-N / LK-D; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-01 approved; L04 approved if used; look anchor L04-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,11 +49,11 @@ Exactly one inanimate painted figure, same youthful oil portrait with subtle cru
 Portrait already installed in hidden schoolroom against fixed rear wall, partial purple drape beside frame, no people.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -92,11 +92,11 @@ Exactly one inanimate painted figure, same youthful oil portrait with subtle cru
 Portrait already installed in hidden schoolroom against fixed rear wall, partial purple drape beside frame, no people.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

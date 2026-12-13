@@ -29,10 +29,10 @@ Locations must support narration-led storytelling, Victorian specificity and eff
 - **Story use:** CUE_011, 014, 021–022, 024–025, 027
 - **Narrative role:** concealment, secrecy, confrontation with conscience
 - **Mood:** neglected, dusty, increasingly oppressive
-- **Visual anchors:** locked door, staircase or attic corridor, covered furniture, dust, old schoolroom atmosphere
+- **Visual anchors:** landing and closed oak door with brass lock outside. Inside, covered furniture runs along the right wall and the portrait position is left of the small window.
 
 ### L05 — Dorian's Main Residence Interior
-- **Story use:** society, luxury montage, reflective beats
+- **Story use:** society, luxury montage, first alteration before relocation, split singles for Alan in CUE_016
 - **Narrative role:** public elegance vs private corruption
 - **Mood:** luxurious, composed, deceptive
 - **Visual anchors:** polished floors, mirrors, elegant hallways, decorative objects
@@ -43,8 +43,8 @@ Locations must support narration-led storytelling, Victorian specificity and eff
 - **Mood:** fog, gaslight, unease
 - **Visual anchors:** cobblestones, gas lamps, wet pavement, carriage silhouettes, shadowed alleys
 
-### L07 — Alan Campbell's Formal Interior / Letter Scene
-- **Story use:** CUE_016
+### L07 — Archived Alan interior concept
+- **Story use:** Superseded for CUE_016 by L05. No active shot uses L07.
 - **Narrative role:** coercion and consequence
 - **Mood:** tense, restrained, professional
 - **Visual anchors:** desk, letter, scientific respectability without sensational lab clutter
@@ -69,3 +69,5 @@ Locations must support narration-led storytelling, Victorian specificity and eff
 ## 4. Location continuity rule
 
 Each location should receive one approved environment master and, where useful, one face-free room plate or angle variant. Do not overbuild angles before the shot list is approved.
+
+Fixed geometry and per-location lighting follow the environment entries and look anchors in [the controlled addendum](../04_STORYBOARD_SHOTLIST/G3_CONTROLLED_ASSET_ADDENDUM.md).

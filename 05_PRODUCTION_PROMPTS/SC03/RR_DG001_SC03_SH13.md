@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH13 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_005, actual cue audio in/out 00:01:13.150 – 00:01:30.200; full exact cue: When Dorian sees the finished portrait, admiration turns into fear. He wishes that the picture could grow old instead of him, even if the price were his soul. No supernatural figure appears to accept the bargain. Yet the wish changes everything.
 - Intended phrase (not word-aligned): No supernatural figure appears to accept the bargain.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: ECU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: ECU, frontal; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-00 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,7 +49,7 @@ Exactly one inanimate painted figure, original youthful painted Dorian, serene e
 Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -92,7 +92,7 @@ Exactly one inanimate painted figure, original youthful painted Dorian, serene e
 Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
+Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -101,6 +101,8 @@ Warm-neutral daylight from tall left window, soft shadows, gentle highlights, iv
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
+
+**Operator:** Gunakan crop karya PS-00 asli yang disetujui. Untuk shot ruang, siapkan plate tanpa wajah bila diperlukan lalu kompositkan PS-00 di editor. Periksa pose, kostum, frame dan identitas lukisan sebelum I2V. Jika gerak mendistorsi karya, gunakan still approved.
 
 ## IMAGE QC — OPERATOR ONLY
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.

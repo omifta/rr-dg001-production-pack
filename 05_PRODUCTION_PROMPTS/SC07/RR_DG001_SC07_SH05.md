@@ -1,7 +1,7 @@
 # RR_DG001_SC07_SH05 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_018, actual cue audio in/out 00:05:26.670 – 00:05:52.320; full exact cue: One night, while seeking escape in the darker corners of London, he encounters James Vane, Sibyl's brother. James recognises the nickname his sister once gave Dorian and seeks revenge. But Dorian's impossibly youthful appearance convinces him that this cannot be the man who wronged her many years earlier. Only after letting him go does James learn that the apparent young man has not aged normally.
 - Intended phrase (not word-aligned): this cannot be the man who wronged her many years earlier.
 - Planned picture slot 00:05:42.395 – 00:05:46.707 (4.312 s); conform using master audio.

@@ -1,7 +1,7 @@
 # RR_DG001_SC09_SH04 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_024, actual cue audio in/out 00:07:15.970 – 00:07:31.100; full exact cue: Unable to endure the portrait's judgment, Dorian decides to destroy it. He attacks the painting, hoping to destroy the evidence of his past and free himself from its power. A terrible cry breaks the silence.
 - Intended phrase (not word-aligned): A terrible cry breaks the silence.
 - Planned picture slot 00:07:27.971 – 00:07:31.550 (3.579 s); conform using master audio.
@@ -44,15 +44,15 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. fixed dark oak schoolroom door and single antique brass lock, consistent hinge side and escutcheon
+No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Brass lock on closed door, still and dark.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Door state is as described; do not introduce extra open doors.
+View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, exterior door. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -87,15 +87,15 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. fixed dark oak schoolroom door and single antique brass lock, consistent hinge side and escutcheon
+No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Brass lock on closed door, still and dark.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Door state is as described; do not introduce extra open doors.
+View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, exterior door. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.

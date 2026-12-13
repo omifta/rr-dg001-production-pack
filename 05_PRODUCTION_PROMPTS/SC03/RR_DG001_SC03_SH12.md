@@ -1,7 +1,7 @@
 # RR_DG001_SC03_SH12 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_005, actual cue audio in/out 00:01:13.150 – 00:01:30.200; full exact cue: When Dorian sees the finished portrait, admiration turns into fear. He wishes that the picture could grow old instead of him, even if the price were his soul. No supernatural figure appears to accept the bargain. Yet the wish changes everything.
 - Intended phrase (not word-aligned): He wishes that the picture could grow old instead of him, even if the price were his soul.
 - Planned picture slot 00:01:18.506 – 00:01:24.158 (5.652 s); conform using master audio.

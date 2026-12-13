@@ -1,7 +1,7 @@
 # RR_DG001_SC07_SH12 — ESTABLISHING
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_020, actual cue audio in/out 00:06:09.790 – 00:06:23.340; full exact cue: But that relief reveals how little he has changed. He still measures justice by whether it reaches him. Even when the threat of public exposure disappears, Dorian must live with the person he has become.
 - Intended phrase (not word-aligned): He still measures justice by whether it reaches him.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L08-D / no living face / N/A.
 - Opening: Estate lawn receding into distant trees, beautiful but deserted, symbolic solitude.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: WS, eye level; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: WS, eye level; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L08-D / LK-F; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: L08 approved; look anchor L08-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.

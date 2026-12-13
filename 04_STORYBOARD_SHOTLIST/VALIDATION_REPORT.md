@@ -13,3 +13,7 @@
 - CUE_005: 17.050 s, expected 17.050 s, 24000 Hz / 1 channel / 16 bit
 
 - Master WAV missing; no independent whole-episode audio or word-level alignment. No images, footage or account features tested.
+
+## REV_007 · 13 December 2026
+
+Active routing covers 125 I2V candidates with editorial still fallbacks. Planned coverage totals 535.720 s. Thirty slots exceed 5 s and eight exceed 6 s. The local mono 24 kHz, 16-bit master contains 12,857,280 PCM frames. All 28 cue WAV payloads match the master at their cue-sheet offsets. Phrase onset, frame-grid cuts and rendered alignment remain UNVERIFIED. The results above are the original V0.4 validation.

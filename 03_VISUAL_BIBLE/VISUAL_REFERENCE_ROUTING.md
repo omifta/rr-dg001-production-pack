@@ -42,7 +42,7 @@ This document defines how references should be routed in later production, based
 4. P04 Sibyl master
 5. P05 James master
 6. P06 Alan master
-7. P07 Hetty master
+7. P07 Hetty master and the separate P08 servant master for SC09
 
 ### Phase 2 — narrative symbol lock
 8. PS-00 portrait
@@ -50,7 +50,7 @@ This document defines how references should be routed in later production, based
 10. PS-02 portrait
 11. PS-03 portrait
 12. PS-04 portrait
-13. PS-00R portrait
+13. PS-00R uses the exact approved PS-00 artwork, cropped or composited in the editor
 
 ### Phase 3 — environment lock
 14. L01 Basil studio
@@ -60,7 +60,7 @@ This document defines how references should be routed in later production, based
 18. L06 foggy London street
 19. L08 country estate
 20. L09 countryside memory
-21. optional L07 Alan interior
+21. L02 drawing room. Use L05 for the Alan confrontation.
 
 ## 5. Continuity cautions
 

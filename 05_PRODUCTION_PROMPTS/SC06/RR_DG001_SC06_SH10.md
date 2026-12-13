@@ -1,7 +1,7 @@
 # RR_DG001_SC06_SH10 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_016, actual cue audio in/out 00:04:38.880 – 00:04:56.610; full exact cue: But Dorian turns his anger against the artist. He murders Basil, the friend who has finally seen the truth. He then blackmails a former friend, the scientist Alan Campbell, into disposing of the evidence. Another life is drawn into the consequences.
 - Intended phrase (not word-aligned): Another life is drawn into the consequences.
 - Planned picture slot 00:04:53.349 – 00:04:57.060 (3.711 s); conform using master audio.
@@ -10,7 +10,7 @@
 - RR-S01 V1.2 / L05-D / P06 / ALA-C01.
 - Opening: Alan seated left, face held in quiet dread, eyes lowered.
 - Action and endpoint: He takes a shallow breath and closes eyes briefly; locked camera. Hold final described state; no subsequent action
-- Camera: CU, reverse; Locked camera; narration only, silent performance.
+- Camera: CU, same-side seated reaction; Locked camera; narration only, silent performance.
 - Continuity: L05-D / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P06 approved; L05 approved if used; look anchor L05-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,7 +49,7 @@ Alan seated left, face held in quiet dread, eyes lowered.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, CU, same-side seated reaction. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
@@ -92,7 +92,7 @@ Alan seated left, face held in quiet dread, eyes lowered.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
+Horizontal 16:9 animated feature-film frame, CU, same-side seated reaction. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.

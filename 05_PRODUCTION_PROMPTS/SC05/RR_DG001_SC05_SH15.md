@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH15 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_014, actual cue audio in/out 00:04:00.030 – 00:04:15.560; full exact cue: Dorian is not simply a prisoner of Henry's philosophy. Henry may provide the language of pleasure, but Dorian repeatedly decides what to do with it. Instead of changing when the portrait first warns him, he locks the warning away.
 - Intended phrase (not word-aligned): Dorian is not simply a prisoner of Henry's philosophy. Henry may provide the language of pleasure,
 - Planned picture slot 00:04:00.030 – 00:04:05.281 (5.251 s); conform using master audio.
@@ -44,7 +44,7 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
 Henry in elegant salon, gaze right, assured, no other face.
 
 [ENVIRONMENT AND COMPOSITION]
@@ -87,7 +87,7 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, refined moustache design to be fixed at master approval. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
 Henry in elegant salon, gaze right, assured, no other face.
 
 [ENVIRONMENT AND COMPOSITION]

@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH10 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_028, actual cue audio in/out 00:08:36.090 – 00:08:54.220; full exact cue: If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel. And tell us: what would your own portrait reveal? For more great books, told through cinematic stories, subscribe to RecapsReads.
 - Intended phrase (not word-aligned): And tell us: what would your own portrait reveal?
@@ -11,10 +11,11 @@
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: Youthful painted face, clear negative space for question overlay.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point. Title, date, notice or end-card text remains an editor-only overlay.
-- Camera: CU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, frontal; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-00 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
+- QC overlay: uji ruang teks pada awal, tengah dan akhir gerak. Jika margin menyempit, gunakan opening still approved di editor.
 - Fallback: Bila I2V gagal, lakukan satu targeted retry. Jika tetap gagal, gunakan approved opening still dengan crop konservatif setelah review; jangan ubah state atau menambah aksi.
 
 ## CREATE IMAGE — COPY-PASTE
@@ -49,7 +50,7 @@ Exactly one inanimate painted figure, original youthful painted Dorian, serene e
 Youthful painted face, clear negative space for question overlay.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Leave clear negative space beside the youthful painted face for the question overlay.
 Horizontal 16:9 animated feature-film frame, CU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -92,7 +93,7 @@ Exactly one inanimate painted figure, original youthful painted Dorian, serene e
 Youthful painted face, clear negative space for question overlay.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
+Leave clear negative space beside the youthful painted face for the question overlay.
 Horizontal 16:9 animated feature-film frame, CU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -101,6 +102,8 @@ Warm-neutral daylight from tall left window, soft shadows, gentle highlights, iv
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
+
+**Operator:** Gunakan crop karya PS-00 asli yang disetujui. Untuk shot ruang, siapkan plate tanpa wajah bila diperlukan lalu kompositkan PS-00 di editor. Periksa pose, kostum, frame dan identitas lukisan sebelum I2V. Jika gerak mendistorsi karya, gunakan still approved.
 
 ## IMAGE QC — OPERATOR ONLY
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.

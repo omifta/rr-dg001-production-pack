@@ -1,7 +1,7 @@
 # RR_DG001_SC05_SH06 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
 - Intended phrase (not word-aligned): He collects jewels, perfumes, and rare fabrics.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Jewelled case, one perfume bottle and folded embroidered fabric arranged neatly on walnut tabletop.
 - Action and endpoint: A very slow, slight lateral camera slide; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, tabletop; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: CU, tabletop; Very slow, slight lateral camera slide; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: O07 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -45,11 +45,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one jewel case, one glass perfume bottle and folded embroidered velvet fabric on walnut tray
+No visible human face or figure. One jewel case, one glass perfume bottle and folded embroidered velvet fabric on walnut tray.
 Jewelled case, one perfume bottle and folded embroidered fabric arranged neatly on walnut tabletop.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Frame the walnut tray and tabletop under the arranged objects.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -88,11 +88,11 @@ doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
-No visible human face or figure. one jewel case, one glass perfume bottle and folded embroidered velvet fabric on walnut tray
+No visible human face or figure. One jewel case, one glass perfume bottle and folded embroidered velvet fabric on walnut tray.
 Jewelled case, one perfume bottle and folded embroidered fabric arranged neatly on walnut tabletop.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+Frame the walnut tray and tabletop under the arranged objects.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

@@ -1,7 +1,7 @@
 # RR_DG001_SC10_SH03 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_026, actual cue audio in/out 00:08:00.150 – 00:08:22.090; full exact cue: Wilde’s preface resists reducing art to a moral lesson. This novel is more than a warning against vanity. Beauty itself is not the villain. Basil's art begins in admiration, and Sibyl's art once makes Dorian feel wonder. The danger comes when beauty becomes an excuse to deny the humanity of others.
 - Intended phrase (not word-aligned): Beauty itself is not the villain. Basil's art begins in admiration,
 - Planned picture slot 00:08:08.358 – 00:08:12.935 (4.577 s); conform using master audio.
@@ -9,7 +9,7 @@
 - Ref IDs: P02 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / P02 / BAS-C01.
 - Opening: Earlier Basil in studio, gentle sincere expression looking right; reflective recall.
-- Action and endpoint: Natural blink and quiet smile; locked camera. Hold final described state; no subsequent action
+- Action and endpoint: A single natural blink preserves the gentle expression; locked camera. Hold final described state; no subsequent action
 - Camera: CU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
 - Dependencies: P02 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
@@ -111,7 +111,7 @@ Use the selected approved image as the exact opening frame and sole visual autho
 
 [SILENT PERFORMANCE AND ACTION]
 Earlier Basil in studio, gentle sincere expression looking right; reflective recall.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Natural blink and quiet smile; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: A single natural blink preserves the gentle expression; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

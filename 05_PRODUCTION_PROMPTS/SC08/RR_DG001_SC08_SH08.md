@@ -1,7 +1,7 @@
 # RR_DG001_SC08_SH08 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_022, actual cue audio in/out 00:06:41.560 – 00:06:59.710; full exact cue: When he returns to the locked room, he finds no restoration. Instead, the painted face seems to have acquired a new expression of hypocrisy. Dorian wonders whether his apparent kindness was motivated by vanity, curiosity, or the desire to feel virtuous.
 - Intended phrase (not word-aligned): or the desire to feel virtuous.
@@ -9,9 +9,9 @@
 - Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-04 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
-- Opening: Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it.
+- Opening: The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
 - Action and endpoint: A very slow, slight camera pull back; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: MS, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: MS, frontal; Very slow, slight camera pull back; narration only, silent performance.
 - Continuity: L04-N / LK-D; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-04 approved; L04 approved if used; look anchor L04-N approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -46,14 +46,14 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
-Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it.
+The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; approved plate overrides proposed layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -89,14 +89,14 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
-Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it.
+The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Show only angle-appropriate elements; follow the stated room layout. Portrait stays on fixed rear wall; close crops may exclude room.
+Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
-Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
 [RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
@@ -108,7 +108,7 @@ Compare face and style to master; verify visible count, period costume, props an
 ## GENERATE VIDEO — COPY-PASTE
 ```text
 [OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Approved PS-04 artwork, cropped if required in its fixed frame, purple drape beside it.
+Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
 
 [ACTION AND CAMERA]
 One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight camera pull back while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.

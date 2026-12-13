@@ -1,15 +1,15 @@
 # RR_DG001_SC08_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_021, actual cue audio in/out 00:06:24.740 – 00:06:41.110; full exact cue: Dorian eventually tells Henry that he intends to become better. In the countryside, he has chosen not to continue a romance with a young woman named Hetty Merton. He hopes this act of restraint will begin to undo the portrait's corruption.
 - Intended phrase (not word-aligned): He hopes this act of restraint will begin to undo the portrait's corruption.
 - Planned picture slot 00:06:36.414 – 00:06:41.560 (5.146 s); conform using master audio.
 - Generator: Longer verified mode if available; otherwise 5 s + motivated stable hold or split after audio conform. Actual usable duration: NOT RENDERED.
 - Ref IDs: P01 / L02; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L02-A / P01 / DOR-C04.
-- Opening: Back to Dorian seated right, looks left, hopeful and pleased with himself.
-- Action and endpoint: His smile settles with subtle vanity; locked camera. Hold final described state; no subsequent action
+- Opening: Dorian sits on the right in the salon, looking left with quiet self-satisfaction at his own supposed reform.
+- Action and endpoint: He holds the leftward gaze with quiet self-satisfaction; locked camera. Hold final described state; no subsequent action
 - Camera: CU, eye level; Locked camera; narration only, silent performance.
 - Continuity: L02-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: P01 approved; L02 approved if used; look anchor L02-A approved; actual filename registered
@@ -45,7 +45,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
-Back to Dorian seated right, looks left, hopeful and pleased with himself.
+Dorian sits on the right in the salon, looking left with quiet self-satisfaction at his own supposed reform.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -88,7 +88,7 @@ excessive beauty retouching or flat 2D illustration.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
-Back to Dorian seated right, looks left, hopeful and pleased with himself.
+Dorian sits on the right in the salon, looking left with quiet self-satisfaction at his own supposed reform.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; follow the stated room layout.
@@ -110,8 +110,8 @@ Compare face and style to master; verify visible count, period costume, props an
 Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
 
 [SILENT PERFORMANCE AND ACTION]
-Back to Dorian seated right, looks left, hopeful and pleased with himself.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His smile settles with subtle vanity; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
+Dorian sits on the right in the salon, looking left with quiet self-satisfaction at his own supposed reform.
+All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He holds the leftward gaze with quiet self-satisfaction; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
 
 [CAMERA AND CONTINUITY]
 One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.

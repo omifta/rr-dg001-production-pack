@@ -1,7 +1,7 @@
 # RR_DG001_SC04_SH12 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Handbook RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_009, actual cue audio in/out 00:02:17.780 – 00:02:33.330; full exact cue: At home, he notices a strange change in the portrait: the mouth now seems cruel. He resolves to make amends. But the next day, Henry brings terrible news. Sibyl has died by suicide.
 - Intended phrase (not word-aligned): the mouth now seems cruel.
@@ -11,7 +11,7 @@
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Painted mouth with the first faint cruel curl, portrait still young.
 - Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: ECU, frontal; One restrained motion or editorial crop as described; narration only, silent performance.
+- Camera: ECU, frontal; Very slow, slight forward camera push; narration only, silent performance.
 - Continuity: L05-A / LK-C; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
 - Dependencies: PS-01 approved; L05 approved if used; look anchor L05-A approved; actual filename registered
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
@@ -49,7 +49,7 @@ Exactly one inanimate painted figure, same youthful oil portrait with subtle cru
 Painted mouth with the first faint cruel curl, portrait still young.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
+Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]
@@ -92,7 +92,7 @@ Exactly one inanimate painted figure, same youthful oil portrait with subtle cru
 Painted mouth with the first faint cruel curl, portrait still young.
 
 [ENVIRONMENT AND COMPOSITION]
-Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
+Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 [LIGHT AND COLOR]

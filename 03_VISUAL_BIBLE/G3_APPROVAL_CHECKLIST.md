@@ -1,6 +1,6 @@
 # RR_DG001 — G3 APPROVAL CHECKLIST
 
-Use this checklist before formally closing G3.
+REV_007A · 13 December 2026. The producer approved the concepts enumerated in the controlled addendum. Actual character, artwork, prop and room masters and look anchors require separate QC and sign-off.
 
 ## Style and look
 - [ ] RR-S01 Style D remains unchanged and correctly extended for this book.
@@ -36,14 +36,14 @@ Use this checklist before formally closing G3.
 
 ## Prop and portrait system
 - [ ] Portrait frame and base composition approved.
-- [ ] PS-00 approved concept.
+- [x] Full-length PS-00 concept approved.
 - [ ] PS-01 approved concept.
 - [ ] PS-02 approved concept.
 - [ ] PS-03 approved concept.
 - [ ] PS-04 approved concept.
-- [ ] PS-00R approved concept.
+- [x] Exact PS-00 reuse approved for restoration.
 - [ ] Yellow book identity approved.
-- [ ] Ring identity / final reveal logic approved.
+- [x] O06 wearing map and non-graphic reveal concept approved.
 
 ## Production readiness
 - [ ] Visual reference routing approved.

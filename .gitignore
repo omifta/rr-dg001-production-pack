@@ -57,6 +57,7 @@ credentials.json
 # ── Large render / export artifacts ──────────────────────
 # Source markdown, CSV, JSON and approved master images stay tracked.
 # Ignore only transient/intermediate render outputs.
+/02_EDITORIAL/AUDIO/**/*.wav
 render_tmp/
 render_cache/
 exports/tmp/

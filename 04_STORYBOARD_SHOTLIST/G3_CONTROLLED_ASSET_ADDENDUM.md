@@ -1,6 +1,6 @@
-# G4 controlled asset addendum — proposed design refinements
+# G4 controlled asset addendum — approved concept refinements · REV_007A
 
-OPERATOR ONLY: G3 concept approved by producer. Actual masters still missing. Approve this addendum and render the P01 / PS-00 pilot first. The 1891 source describes a full-length portrait (chapter I); G3 originally specified chest-up. Recommended correction: full-length artwork with close face crops for inserts; no alteration to approved narration. If producer retains the chest-up interpretation, reframe all whole-art shots accordingly.
+Producer concept decision, 13 December 2026. Use the designs and look anchors below. Register actual masters only after image QC and producer review. The full-length PS-00 master permits close crops for inserts.
 
 ## P08 — generic house servant (one face, 9:16)
 ```text
@@ -119,7 +119,7 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-Late Victorian England, Hidden schoolroom / upper landing. Proposed fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
+Late Victorian England, Hidden schoolroom / upper landing. Fixed geometry: oak door opens from landing into room, covered furniture along right wall, reserved portrait wall position left of small window; room camera angles respect layout. Purple hanging only beside/over portrait as explicitly called for. Horizontal 16:9 environment reference, clear geometry, eye-level wide view, period-correct materials. No human, portrait with human face, reflection of a person, text, watermark or modern object. Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
 ```
 
 ## L05 — environment master / face-free 16:9
@@ -335,7 +335,7 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-Exactly the following period-appropriate prop arrangement: two distinctive rings: one oval dark-green stone in gold setting and one plain engraved gold signet, same design throughout; exact fingers fixed at master QC. Horizontal 16:9 clean reference, close enough to read shape, material and scale, neutral-warm soft light, plain unobtrusive surface. No human or reflected face, no extra duplicate objects, no text or watermark.
+Exactly the following period-appropriate prop arrangement: two distinctive rings: one oval dark-green stone in gold setting and one plain engraved gold signet, identical designs for both hand inserts. Horizontal 16:9 clean reference, close enough to read shape, material and scale, neutral-warm soft light, plain unobtrusive surface. No human or reflected face, no extra duplicate objects, no text or watermark.
 ```
 
 ## O07 — face-free prop master
@@ -434,7 +434,7 @@ excessive beauty retouching or flat 2D illustration.
 Exactly the following period-appropriate prop arrangement: one fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action. Horizontal 16:9 clean reference, close enough to read shape, material and scale, neutral-warm soft light, plain unobtrusive surface. No human or reflected face, no extra duplicate objects, no text or watermark.
 ```
 
-## PS-00 — recommended source-faithful base (pending producer approval of change)
+## PS-00 — approved full-length artwork concept
 ```text
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -571,12 +571,13 @@ Reuse PS-00 artwork exactly in the restored room insert. Do not generate another
 - L08-D (LK-F): Soft overcast daylight, sage and grey-green grounds, subdued stone and natural shadows. Approve actual room/shot image and register filename.
 - L09-D (LK-F): Soft open-air daylight, cream, sage and muted earth colors, natural contrast. Approve actual room/shot image and register filename.
 
-## Continuity decisions requiring sign-off
+## Approved continuity concepts · REV_007A
 - PS-01 first alteration in L05 salon (before relocation in CUE_011), PS-02 before Basil’s death, PS-03 after. Source chronology corrects V0.3 cue map.
 - Alan confrontation staged as separate single in Dorian residence L05 (chapter XIV), not an invented Alan location.
-- James late-story design should look mature (roughly mid-thirties as an art-direction choice), not 22–28 in G3; approve revision before rendering.
-- O11, O12, P08 and fixed room layouts are newly proposed visual aids, not book facts. Rings are design proposals; exact finger placement and ring shapes must be locked before any visible ring shot. Seed the two rings on a youthful hand in CUE_012 and repeat identically on the aged hand in CUE_025.
-- CUE_025 hand insert is non-graphic; if producer rejects depiction, use identical ring design in a symbolic macro and servant reaction.
+- Late-story James is a weathered sailor in his apparent mid-thirties (art direction).
+- REV_007 producer clarification: O08 is Basil’s artist tools and O12 is the fresh/wilted rose pair for SC03. Keep the existing master IDs and shot references.
+- P08, O11 and the fixed room layouts are production designs. Right hand only. Oval dark-green stone in gold on the right ring finger and engraved gold signet on the right little finger. Keep both placements identical on the youthful and aged hands. Never mirror the image.
+- Retain the non-graphic CUE_025 hand insert and servant reactions.
 
 ## External verification
-Project Gutenberg eBook #174, 1891 novel, chapter I (full-length portrait), chapters VIII–X (first alteration and relocation), XIII–XIV (Basil then Alan), XX (restoration and rings): https://www.gutenberg.org/files/174/174-h/174-h.htm. Verified specific passages on 8 Dec 2026. Other visual details are proposals, not asserted as textual descriptions.
+Project Gutenberg eBook #174, 1891 novel, chapter I (full-length portrait), chapters VIII–X (first alteration and relocation), XIII–XIV (Basil then Alan), XX (restoration and rings): https://www.gutenberg.org/files/174/174-h/174-h.htm. Verified specific passages on 8 Dec 2026. Visual designs are episode art direction.

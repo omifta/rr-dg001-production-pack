@@ -1,7 +1,7 @@
 # RR_DG001 — MASTER PROP PROMPT PACK V1.0
 **Supplement Production Pack V0.4 | RRCH V1.0 | 8 Desember 2026**
 
-OPERATOR ONLY: G4 registry and `G3_CONTROLLED_ASSET_ADDENDUM.md` already contain prompts O02–O08, O11–O12. This supplement consolidates and expands those nine prompts; O09/O10 are optional new prompt entries from the G3 Prop Bible. O01 is governed by PS-00–PS-04 and PS-00R in the existing addendum, not duplicated here. All master images are NOT VERIFIED in this handoff; no image has been generated or approved by this document. Design specifics added here are proposals, not novel facts. Existing approved assets override new design proposals; do not regenerate them merely to match this document.
+OPERATOR ONLY: G4 registry and `G3_CONTROLLED_ASSET_ADDENDUM.md` already contain prompts O02–O08, O11–O12. This supplement consolidates and expands those nine prompts; O09/O10 are optional new prompt entries from the G3 Prop Bible. O01 is governed by PS-00–PS-04 and PS-00R in the existing addendum, not duplicated here. All master images are NOT VERIFIED in this handoff; no image has been generated or approved by this document. Approved episode concepts are recorded in the controlled addendum. Additional design details require actual master QC. Existing approved assets override new design proposals; do not regenerate them merely to match this document.
 
 ## Cara pakai
 - Save this document under `03_VISUAL_BIBLE/PROP_MASTER_PROMPTS.md` alongside PROP_BIBLE.md; original pack V0.4 is unchanged.
@@ -248,7 +248,7 @@ Soft warm-neutral light, controlled metallic highlights, rich velvet texture.
 No hands, human figures, extra rings, gemstones on the signet, lettering, logo, watermark or photographic product rendering.
 ```
 
-**QC — OPERATOR ONLY:** Exactly two rings. Proposed wearing map: Dorian right ring finger = oval green stone; right little finger = gold signet. Keep same hand, fingers and rings in SC05 and SC09; never mirror/flip. Verify hand staging separately.
+**QC — OPERATOR ONLY:** Exactly two rings. Approved wearing map: Dorian right ring finger = oval green stone; right little finger = gold signet. Keep same hand, fingers and rings in SC05 and SC09; never mirror/flip. Verify hand staging separately.
 
 ---
 

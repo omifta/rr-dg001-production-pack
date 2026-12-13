@@ -15,7 +15,7 @@ This project uses **original fictional visual interpretations** of Wilde's chara
 | P05 | James Vane | vengeance, delayed consequence | Medium | Yes |
 | P06 | Alan Campbell | coerced accomplice | Medium | Yes |
 | P07 | Hetty Merton | false redemption test | Medium | Yes |
-| P08 | House servants (generic) | discovery / service / atmosphere | Low | Optional group / not yet |
+| P08 | House servant | SC09 discovery and reaction | Supporting | One master |
 | P09 | Theatre audience / party guests (generic) | crowd implication only | Low | No dedicated master unless later required |
 
 ## 3. Principal character identity specifications
@@ -67,7 +67,7 @@ This project uses **original fictional visual interpretations** of Wilde's chara
 - **Identity role:** should feel fragile but not weak or ornamental only
 
 ### P05 — James Vane
-- **Apparent age:** 22–28
+- **Apparent age:** mid-thirties for his late-story appearance, a mature, weathered sailor
 - **Face:** stronger jaw, earnest, weathered compared with Dorian
 - **Hair:** dark brown or black, practical and less polished
 - **Build:** stronger, broader shoulders
@@ -86,6 +86,10 @@ This project uses **original fictional visual interpretations** of Wilde's chara
 - **Hair:** medium brown or dark blonde, modest styling
 - **Build:** slender, natural, unpretentious
 - **Core impression:** innocence, possibility, uncomplicated sincerity
+
+### P08 — House servant
+
+One adult English man of about 45 with neat short brown hair. Plain black house-service livery, white shirt and dark tie. Keep his closed-lip reaction restrained.
 
 ## 4. Emotional baseline by character
 

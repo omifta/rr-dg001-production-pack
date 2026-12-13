@@ -14,38 +14,126 @@ Use this shared logic for all portrait states:
 
 ---
 
-## PS-00 — ORIGINAL PORTRAIT
-
+## PS-00 — approved full-length artwork concept
 ```text
-Premium cinematic painterly stylized realism. Create a late Victorian oil portrait shown within a richly crafted gilded frame. The portrait depicts Dorian Gray as a strikingly beautiful young English aristocratic man in his early twenties, with soft wavy golden-blond hair, clear blue-grey eyes, fair luminous skin and refined youthful features. He wears elegant dark late Victorian attire with a white shirt and dark cravat. The painted pose is chest-up, dignified and calm, slightly turned but facing the viewer clearly. The painting should look like a masterful oil portrait within an animated feature-film world: visible brushwork, rich canvas texture, subtle craquelure-free surface, and handcrafted artistic detail. His expression is serene, noble and innocent. Horizontal framing suitable for a portrait insert or a room reveal. No extra figures, no text, no watermark, no live-action.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Reference 1 is the approved P01 Dorian Gray master, sole authority for the painted subject’s face and hairstyle. Create one framed late Victorian full-length oil portrait of the same young man, standing gracefully, wearing dark tailored coat, charcoal waistcoat, ivory shirt, dark cravat and dark trousers, one hand resting naturally at his side. Tall rectangular canvas, fixed ornate antique-gold wooden frame with modest carved corners, dark muted green painted background. Straight-on view, entire frame inside vertical 9:16 image, neutral light, handcrafted oil brushwork and canvas texture. Only a painted figure; no living person, reflection, text or watermark.
 ```
 
-## PS-01 — FIRST CRUELTY
-
+## PS-01 — separate anchored portrait state
 ```text
-Create the same framed late Victorian oil portrait of Dorian Gray, preserving the same subject identity, same costume family, same pose, same frame and same portrait style. The only meaningful change is the first moral alteration: the mouth seems slightly harder and crueler, the eyes less innocent, the expression faintly corrupted. This should be subtle but unmistakable. The painting remains youthful and beautiful overall. Visible brushwork and canvas texture. No gore, no extreme aging, no extra figures, no text, no watermark.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Reference 1 is the approved PS-00 framed artwork, sole authority for canvas, frame, pose, costume, composition and painted identity. Preserve those details. Change only the painted facial condition: same youthful oil portrait with subtle cruelty in mouth, no aged skin. Use the preceding approved state as a second reference only if it preserves the identical frame and pose; no living-face master from altered portrait. Straight-on same vertical composition, oil-painted figure only. No gore, blood, frame change, extra people, text or watermark.
 ```
 
-## PS-02 — HIDDEN YEARS / AGED CORRUPTION
-
+## PS-02 — separate anchored portrait state
 ```text
-Create the same framed late Victorian oil portrait of Dorian Gray, preserving the same portrait identity, pose, costume family, and frame. Now the painted subject appears significantly corrupted by age and moral decay: older, harsher, spiritually degraded, with sallow skin tones, a more predatory expression, and an uglier facial quality. Keep it painterly and psychologically disturbing rather than graphic. The painting should still feel like a fine oil portrait inside the animated Victorian world. No blood, no gore, no body-horror exaggeration, no text, no watermark.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Reference 1 is the approved PS-00 framed artwork, sole authority for canvas, frame, pose, costume, composition and painted identity. Preserve those details. Change only the painted facial condition: same painted Dorian, aged face, sallow tones and moral decay before Basil’s death. Use the preceding approved state as a second reference only if it preserves the identical frame and pose; no living-face master from altered portrait. Straight-on same vertical composition, oil-painted figure only. No gore, blood, frame change, extra people, text or watermark.
 ```
 
-## PS-03 — AFTER BASIL
-
+## PS-03 — separate anchored portrait state
 ```text
-Create the same framed late Victorian oil portrait of Dorian Gray, keeping the same identity, same pose, same costume family and same frame. This version reflects intensified moral horror after Dorian's crime against Basil. The painted face is more terrible, severe and spiritually corrupted, with deeper ugliness, harder shadows in the expression and a profoundly disturbing sense of guilt and violence. Maintain elegant oil-painting craftsmanship and strong continuity with earlier states. Avoid explicit gore or splattered blood. No extra figures, no text, no watermark.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Reference 1 is the approved PS-00 framed artwork, sole authority for canvas, frame, pose, costume, composition and painted identity. Preserve those details. Change only the painted facial condition: same painted Dorian after Basil’s death, intensified non-graphic corruption. Use the preceding approved state as a second reference only if it preserves the identical frame and pose; no living-face master from altered portrait. Straight-on same vertical composition, oil-painted figure only. No gore, blood, frame change, extra people, text or watermark.
 ```
 
-## PS-04 — HYPOCRISY STATE
-
+## PS-04 — separate anchored portrait state
 ```text
-Create the same framed late Victorian oil portrait of Dorian Gray, preserving the same portrait identity, pose, costume family and frame. The face remains corrupt and morally degraded, but now the expression carries a new quality of hypocrisy and self-satisfied false virtue. He should look spiritually tainted, older and insincere, as if proud of a goodness he has not truly earned. Keep the effect psychological and painterly rather than graphic. No extra figures, no text, no watermark.
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Reference 1 is the approved PS-00 framed artwork, sole authority for canvas, frame, pose, costume, composition and painted identity. Preserve those details. Change only the painted facial condition: same aged painted Dorian with cunning eyes and hypocritical mouth. Use the preceding approved state as a second reference only if it preserves the identical frame and pose; no living-face master from altered portrait. Straight-on same vertical composition, oil-painted figure only. No gore, blood, frame change, extra people, text or watermark.
 ```
 
-## PS-00R — RESTORED PORTRAIT
+## PS-00R — Restoration
 
-```text
-Create the same framed late Victorian oil portrait of Dorian Gray fully restored to its original youthful beauty. Preserve the same frame, pose, costume family and oil-painting style as the original portrait. The subject is once again handsome, radiant, serene and innocent-looking, with no visible corruption. The restoration should provide a clear visual contrast to the corrupted states. No extra figures, no text, no watermark.
-```
+Use the approved PS-00 artwork directly. Crop or composite it into the approved room plate in the editor. Preserve the original painted pixels.

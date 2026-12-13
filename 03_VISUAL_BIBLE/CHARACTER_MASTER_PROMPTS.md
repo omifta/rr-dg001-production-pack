@@ -107,7 +107,7 @@ No theatrical costume in the master portrait, no extra character, no text, no wa
 Premium cinematic painterly stylized realism, sophisticated 3D animated character rendering, tactile materials, visible artistic surface textures, natural anatomy, never live-action.
 
 [CHARACTER IDENTITY]
-Exactly one fictional young Victorian English man, apparent age 22 to 28. JAMES VANE. Stronger jawline than Dorian, darker brown eyes, dark brown or black practical hair, fair-to-medium complexion, sturdier working-class build, protective and serious expression, moral directness, slightly weathered by harder circumstances.
+Exactly one fictional mature, weathered Victorian English sailor in his apparent mid-thirties. JAMES VANE. Stronger jawline than Dorian, darker brown eyes, dark brown or black practical hair, fair-to-medium complexion, sturdier working-class build, protective and serious expression, moral directness, slightly weathered by harder circumstances.
 
 [WARDROBE]
 Modest late Victorian working-class jacket or pea coat, simple shirt, darker practical palette.
@@ -168,4 +168,28 @@ Soft natural daylight feeling, warm and gentle.
 
 [RESTRICTIONS]
 No extra character, no text, no watermark, no over-stylized glamour.
+```
+
+## P08 — generic house servant (one face, 9:16)
+```text
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+Exactly one original fictional adult male late Victorian English house servant, apparent age 45, neat short brown hair, restrained expression, plain black house-service livery, white shirt, dark tie. Vertical 9:16 casting portrait, head to mid-torso, both eyes visible, near-frontal, closed lips, warm-gray studio background, soft broad key. No prop, extra person, text or watermark.
 ```

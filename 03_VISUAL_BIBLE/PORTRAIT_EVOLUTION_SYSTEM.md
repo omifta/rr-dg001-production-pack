@@ -8,7 +8,7 @@ The portrait evolution system is the core visual continuity challenge of this pr
 
 The portrait must remain recognisably the **same artwork** in every state:
 - same subject identity
-- same pose and general head angle
+- same full-length standing pose, head angle and painted background
 - same costume family
 - same frame
 - same canvas orientation
@@ -22,10 +22,10 @@ Only the painted face, skin condition, expression, moral atmosphere and selected
 |---|---|---|
 | PS-00 | CUE_003–005, 025 | original portrait, youthful beauty, serene expression |
 | PS-01 | CUE_009 | first visible cruelty, mouth and eyes subtly hardened |
-| PS-02 | CUE_012–014 | aged, degraded, more grotesque and spiritually stained |
-| PS-03 | CUE_015–017 | post-Basil state; intensified corruption and moral horror |
+| PS-02 | CUE_012–015 before Basil’s death | aged, degraded, more grotesque and spiritually stained |
+| PS-03 | after Basil’s death in SC06 | post-Basil state; intensified corruption and moral horror |
 | PS-04 | CUE_021–023 | hypocrisy state; not merely older, but smugly self-deceptive |
-| PS-00R | CUE_025 | restored original beauty after Dorian's death; same as PS-00 or extremely close |
+| PS-00R | CUE_025 | restored original beauty after Dorian's death; reuse the approved PS-00 image exactly |
 
 ## 4. Visual progression logic
 
@@ -34,7 +34,7 @@ Only the painted face, skin condition, expression, moral atmosphere and selected
 - luminous skin, noble composure, clean gaze
 - painterly elegance and harmonious colour
 
-### PS-01 — First cruelty
+### PS-01 — First cruelty in L05 before relocation
 - slight curl or tension in the mouth
 - colder gaze
 - small but undeniable ethical distortion

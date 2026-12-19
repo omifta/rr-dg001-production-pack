@@ -1,6 +1,7 @@
 # RR_DG001_SC01_SH03 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Bandingkan dengan PS-02. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser meminta SH03 menjadi I2V dan fokus gambar diperjelas; hasil render dan persetujuan footage masih pending.
 - Cue CUE_001, actual cue audio in/out 00:00:00.500 – 00:00:16.210; full exact cue: Imagine looking into a mirror and seeing the same young face for the rest of your life. Somewhere behind a locked door, a portrait grows older, darker, and more cruel. Would you still want that gift?
@@ -105,14 +106,7 @@ Bandingkan wajah, ekspresi, tekstur dan geometri dengan PS-02 yang benar-benar d
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its PS-02 painted identity, aged appearance, fixed expression, facial proportions, canvas weave, brushwork, artwork geometry, composition and cool-neutral light with restrained amber spill. Preserve the approved cinematic painterly stylized realism throughout.
-
-[ACTION AND CAMERA]
-One continuous frontal shot. Early: hold the exact opening image briefly. Middle: make one very slow, slight forward camera push toward the painted face, keeping both eyes and mouth clearly readable. The painting and every painted feature remain completely still and unchanged. Final: gently settle the camera and hold the resulting composition as a clean edit point.
-
-[CONTINUITY AND RESTRICTIONS]
-No living figure, blinking, breathing, speaking, facial movement, aging, morphing or change of expression. No pan, tilt, orbit, cut, abrupt zoom, flicker, relighting, warping, added objects or text. No speech, narration, music or subtitles; mute any native audio in editing.
+Start on the exact approved image. One continuous shot. Hold briefly, then make one very slow, slight forward camera push toward the painted face, keeping both eyes and mouth clearly readable. The painting and every painted feature remain completely still and unchanged. No living figure, blinking, breathing, speaking, facial movement, aging, morphing or change of expression. No pan, tilt, orbit, cut, abrupt zoom, flicker, relighting, warping, added objects or text. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

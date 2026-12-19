@@ -1,6 +1,7 @@
 # RR_DG001_SC03_SH13 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Cocokkan geometri mata dengan PS-00 pada SH10. Tolak kedipan. Uji SC03 memakai portrait.jpg. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_005, actual cue audio in/out 00:01:13.150 – 00:01:30.200; full exact cue: When Dorian sees the finished portrait, admiration turns into fear. He wishes that the picture could grow old instead of him, even if the price were his soul. No supernatural figure appears to accept the bargain. Yet the wish changes everything.
@@ -109,14 +110,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Pristine painted eyes and mouth, visible brushwork, ordinary unmoving artwork.
-
-[ACTION AND CAMERA]
-One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
-
-[CONTINUITY AND RESTRICTIONS]
-The portrait is inanimate: painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+Use the selected image as the exact opening frame. One continuous shot. A tiny slow forward camera push eases to a stop. Every painted feature remains inert. Preserve the original gaze, color and brushwork. No blinking or transformation. No people enter. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

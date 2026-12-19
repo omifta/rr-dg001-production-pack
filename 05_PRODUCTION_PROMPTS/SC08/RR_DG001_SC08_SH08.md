@@ -1,6 +1,7 @@
 # RR_DG001_SC08_SH08 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Bandingkan dengan PS-04. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_022, actual cue audio in/out 00:06:41.560 – 00:06:59.710; full exact cue: When he returns to the locked room, he finds no restoration. Instead, the painted face seems to have acquired a new expression of hypocrisy. Dorian wonders whether his apparent kindness was motivated by vanity, curiosity, or the desire to feel virtuous.
@@ -107,14 +108,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
-
-[ACTION AND CAMERA]
-One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight camera pull back while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
-
-[CONTINUITY AND RESTRICTIONS]
-The portrait is inanimate: painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. The portrait, frame and any visible drape remain fixed; no carrying, uncovering or fabric movement. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight camera pull back while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. The portrait, frame and any visible drape remain fixed; no carrying, uncovering or fabric movement. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

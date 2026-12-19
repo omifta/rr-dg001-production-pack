@@ -1,6 +1,7 @@
 # RR_DG001_SC02_SH04 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Cek awal P01 terhadap DOR-C04 dan L05-A. Bandingkan arah mata serta mulut dengan frame keluar. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): it asks whether a beautiful life can conceal an ugly one.
@@ -106,18 +107,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
-
-[SILENT PERFORMANCE AND ACTION]
-Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: He holds his composed public expression through a natural blink; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
-
-[CAMERA AND CONTINUITY]
-One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
-
-[CLOSING STATE]
-Hold the final described gaze, position or environmental state without additional motion. Keep all unmentioned objects and figures unchanged. No graphic violence, speech, narration, music, subtitles or text. Quiet ambience only if native audio is generated; mute native audio in edit.
+Begin on the exact approved image. One continuous shot. Keep lips closed and posture stable. He holds his composed public expression through a natural blink; locked camera. Hold the resulting state without a second action. Preserve identity, painterly texture, light and background. No new figures, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

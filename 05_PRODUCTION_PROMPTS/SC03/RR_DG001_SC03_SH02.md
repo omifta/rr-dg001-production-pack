@@ -1,6 +1,7 @@
 # RR_DG001_SC03_SH02 — ACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Pastikan ujung kuas menyentuh sisi depan. Uji memakai frame 41–85 yang diperlambat. Periksa kontak pada kecepatan normal. Uji SC03 memakai new2.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; C / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): Basil Hallward paints Dorian Gray,
@@ -106,18 +107,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
-
-[SILENT PERFORMANCE AND ACTION]
-Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: Basil makes one short brushstroke on the visible front painting surface and pauses with the brush steady; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
-
-[CAMERA AND CONTINUITY]
-One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
-
-[CLOSING STATE]
-Hold the final described gaze, position or environmental state without additional motion. Keep all unmentioned objects and figures unchanged. No graphic violence, speech, narration, music, subtitles or text. Quiet ambience only if native audio is generated; mute native audio in edit.
+Use the selected image as the exact opening frame. One continuous shot. Locked camera. Keep his gaze right. With the bristles already touching the painted front, he makes one short stroke and stops in contact. The grip, wrist, easel and canvas stay connected and stable. Keep the sitter concealed. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

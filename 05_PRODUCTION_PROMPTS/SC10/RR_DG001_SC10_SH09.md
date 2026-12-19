@@ -1,6 +1,7 @@
 # RR_DG001_SC10_SH09 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Sisakan ruang grafis. Tambahkan teks hanya di editor. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_028, actual cue audio in/out 00:08:36.090 – 00:08:54.220; full exact cue: If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel. And tell us: what would your own portrait reveal? For more great books, told through cinematic stories, subscribe to RecapsReads.
@@ -108,14 +109,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Plain period book and blank desk area for editorial recommendation text.
-
-[ACTION AND CAMERA]
-One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
-
-[CONTINUITY AND RESTRICTIONS]
-Preserve the existing clear negative space throughout the move. Do not generate lettering; add the planned title, dates, notice or end-card text in the editor where applicable. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Preserve the existing clear negative space throughout the move. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

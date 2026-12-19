@@ -1,6 +1,7 @@
 # RR_DG001_SC05_SH10 — INSERT
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Bandingkan dengan PS-02. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
@@ -107,14 +108,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved opening image as the exact first frame and sole visual authority. Preserve its cinematic painterly stylized realism, subject identity, composition, proportions, materials, object geometry, lighting and background. Opening state: Aged corrupt portrait in same frame, dim schoolroom, clearly painted not living.
-
-[ACTION AND CAMERA]
-One continuous shot. Early: hold the exact opening image briefly. Middle: make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Final: gently settle and hold the resulting composition for a clean edit point. No other action.
-
-[CONTINUITY AND RESTRICTIONS]
-The portrait is inanimate: painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. No new figures, props, cuts, abrupt zoom, orbit, flicker, relighting, warping, identity drift or style change. No speech, narration, music, subtitles or generated text. Mute any native audio in editing.
+Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

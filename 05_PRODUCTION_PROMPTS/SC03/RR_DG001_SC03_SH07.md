@@ -1,6 +1,7 @@
 # RR_DG001_SC03_SH07 — CHARACTER / REACTION
 
 ## OPERATOR ONLY — JANGAN DICOPAS
+- I2V v4.0 · Cocokkan posisi kursi SH03. Uji kembali ke take yang sama setelah Henry. Uji SC03 memakai new3.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
 - Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_004, actual cue audio in/out 00:00:58.730 – 00:01:12.700; full exact cue: Charming and provocative, Henry makes youth sound like the most precious thing a person can possess. Beauty will fade, he suggests, so pleasure must be pursued before time takes it away.
 - Intended phrase (not word-aligned): youth sound like the most precious thing a person can possess.
@@ -106,18 +107,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-[OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
-Use the selected approved image as the exact opening frame and sole visual authority. Preserve the approved cinematic painterly 3D rendering, facial identity if present, body and head proportions, hair, costume, materials, object geometry, room, perspective and lighting. Never convert this scene to live-action.
-
-[SILENT PERFORMANCE AND ACTION]
-Dorian seated on studio right, eyes left, initially absorbed.
-All visible people remain silent, with naturally closed lips. If no human is visible, no human enters. Early: establish the exact opening state. Middle: His eyes widen very subtly; locked camera. Final: settle in the resulting state and hold a clean edit point. Do not initiate another action.
-
-[CAMERA AND CONTINUITY]
-One continuous shot. Locked camera. Preserve the established framing and axis; keep the subject readable and any required physical contact visible. Maintain the original source light, exposure, white balance, contrast, saturation, shadow softness and painterly textures. No new angle, cut, orbit, abrupt zoom, relighting, flicker, warp, identity drift, object duplication or body morph.
-
-[CLOSING STATE]
-Hold the final described gaze, position or environmental state without additional motion. Keep all unmentioned objects and figures unchanged. No graphic violence, speech, narration, music, subtitles or text. Quiet ambience only if native audio is generated; mute native audio in edit.
+Use the selected image as the exact opening frame. One continuous shot. Locked camera. His eyes open a fraction wider and hold on the same point to the left. His head stays still. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

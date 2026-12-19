@@ -1,5 +1,18 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## V1.2 — 20 December 2026
+
+**Task:** RR_DG001_REV_HANDBOOK_V1_2 · Image First and production workflow refinement.
+**Status:** proposed for producer review; V1.2 becomes active only after producer approval and merge. V1.1 remains active until then. No asset, footage, cut, gate or release approval is implied.
+
+**Evidence:** producer-reported SC03 production experiment and Experiment G, external I2V Guide V4.0 chapters 41–42, template V4.0 and supplied SC03 notes/mapping. Footage and audio were not independently inspected for this revision. See [case study](CASE_STUDIES/SC03_I2V_V4_VALIDATION.md).
+
+**Change:** Image First and motion-focused I2V; shared-source editorial shots and Frame Relay; emotional and physical continuity, editorial motion, source mapping and frame rounding; VideoExpress checks, failure diagnosis, boundary/scene QC and future shot template. AGENTS and README now describe conditional activation. Version numbering remains independent.
+
+**Preserved:** V1.0 and V1.1 archives, RR-S01 core, narration/VO, timing, shot IDs, routing, assets, rights requirements, gates and existing episode records; no mass migration. Future source-mapping tracker and protected episode documentation synchronization require separate authorization.
+
+**Validation:** static scope, archive, section, link, fence and consistency checks; no new generation, footage review, listening conform, live platform or rights verification. Producer approval and merge remain pending.
+
 ## V1.1 — 10 December 2026
 
 **Task:** RR_DG001_REV_003 · Workflow Refinement & Visual Narrative Alignment Update.

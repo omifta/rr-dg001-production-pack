@@ -4,9 +4,11 @@
 
 ## Handbook and workflow
 
-Active handbook after producer approval and merge of the V1.1 activation PR: [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md). [RRCH V1.0 archive](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) is unchanged; [changelog](00_HANDBOOK/CHANGELOG.md). [AGENTS.md](AGENTS.md) defines repository operator instructions. Earlier pack/prompt version labels are provenance, not a requirement to regenerate assets or change decisions.
+Authoritative production handbook: [RRCH V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) upon producer approval and merge of PR #13 into `main`; until both conditions are satisfied, [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) remains authoritative. Following activation, V1.2 governs new production work and future episode development, and [RRCH V1.0](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) and [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) remain preserved as historical archives. Existing episode-specific approved decisions, production locks and historical records remain valid unless explicitly superseded by an authorized revision. [Changelog](00_HANDBOOK/CHANGELOG.md). [AGENTS.md](AGENTS.md) defines repository operator instructions. Earlier pack/prompt version labels are provenance, not a requirement to regenerate assets or change decisions.
 
-G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md) and [tracker](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv). Review cuts per scene with actual audio; no approval inferred from tracker existence. [Production tutorial](07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md) is an operator aid; handbook V1.1 and current approvals govern if tutorial snapshot differs.
+[RRCH V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) refines Image First, motion-focused I2V, shared-source editing and continuity using reported SC03 experiment evidence ([case study](00_HANDBOOK/CASE_STUDIES/SC03_I2V_V4_VALIDATION.md)). Producer approval and merge of PR #13 into `main` are required for activation; experiment acceptance does not approve individual assets, cuts, gates or release.
+
+G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md) and [tracker](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv). Review cuts per scene with actual audio; no approval inferred from tracker existence. [Production tutorial](07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md) is an operator aid; the active handbook and current approvals govern if the tutorial snapshot differs.
 
 ## Episode baseline and gate status
 

@@ -5,7 +5,7 @@
 **Production engine:** VideoExpress.ai<br>
 **Signature style:** RR-S01 — Cinematic Painterly Stylized Realism (Style D)<br>
 **Metode editorial:** HCBS — Hybrid Cinematic Book Summary<br>
-**Status:** revisi workflow untuk persetujuan produser; berlaku setelah persetujuan dan merge PR aktivasi. Style D tetap dipilih; validasi produksi lintas-shot masih berjalan. Tidak mengesahkan aset, cut, atau gate episode secara otomatis.
+**Status:** revisi workflow yang menjadi handbook aktif kanal setelah persetujuan produser dan merge PR #13 ke `main`; sebelum itu RRCH V1.1 tetap berlaku. Style D tetap dipilih; validasi produksi lintas-shot masih berjalan. Tidak mengesahkan aset, cut, atau gate episode secara otomatis.
 
 > Great Books. Cinematic Stories. In Minutes.
 
@@ -30,7 +30,7 @@ Handbook ini adalah acuan umum untuk menyusun **Production Pack setiap buku**, b
 
 Semua instruksi berlabel **OPERATOR ONLY** adalah catatan manusia dan tidak dimasukkan ke prompt generator. Semua template berisi `[PLACEHOLDER]` wajib diselesaikan sebelum disalin; Production Pack wajib memuat prompt final lengkap, bukan meminta operator menyusun potongan prompt sendiri.
 
-**Versi dan cakupan:** V1.2 memperluas workflow, bukan mengganti keputusan kreatif. V1.0 dan V1.1 disimpan utuh sebagai arsip. V1.2 berlaku setelah persetujuan produser dan merge revisi aktivasi; sampai itu V1.1 tetap baseline aktif. RRCH V1.2, AI Film Production I2V Guide V4.0, Production Pack Template V4.0 dan versi pack episode memiliki penomoran independen. Guide dan template adalah referensi teknis; handbook aktif tetap otoritas kanal. Versi aktif ditetapkan melalui persetujuan produser; di repo episode, `AGENTS.md` dan `00_README_AND_STATUS.md` menunjuk file aktif. File episode lama yang mencantumkan V1.0 tetap merupakan provenance; jangan mengubah prompt, shot ID, timing baseline, approved take, atau status gate secara massal karena perubahan handbook. Bila workflow baru tidak cocok dengan keputusan episode yang sudah locked, laporkan konflik dan minta keputusan produser.
+**Versi dan cakupan:** V1.2 memperluas workflow, bukan mengganti keputusan kreatif. V1.2 menjadi handbook aktif kanal setelah persetujuan produser dan merge PR #13 ke `main`; sebelum kedua syarat terpenuhi, RRCH V1.1 tetap berlaku sebagai baseline. Setelah aktivasi, V1.2 menjadi acuan untuk pekerjaan produksi baru dan pengembangan episode berikutnya, sedangkan V1.0 dan V1.1 disimpan utuh sebagai arsip historis. Keputusan approved, production lock dan catatan historis spesifik episode yang sudah ada tetap berlaku kecuali secara eksplisit digantikan oleh revisi yang diotorisasi. RRCH V1.2, AI Film Production I2V Guide V4.0, Production Pack Template V4.0 dan versi pack episode memiliki penomoran independen. Guide dan template adalah referensi teknis; handbook aktif tetap otoritas kanal. Versi aktif ditetapkan melalui persetujuan produser; di repo episode, `AGENTS.md` dan `00_README_AND_STATUS.md` menunjuk file aktif. File episode lama yang mencantumkan V1.0 tetap merupakan provenance; jangan mengubah prompt, shot ID, timing baseline, approved take, atau status gate secara massal karena perubahan handbook. Bila workflow baru tidak cocok dengan keputusan episode yang sudah locked, laporkan konflik dan minta keputusan produser.
 
 ## 01. Identitas kanal dan kontrak editorial
 
@@ -901,7 +901,7 @@ Untuk episode yang memakai GitHub, `main` adalah baseline resmi dokumentasi sete
 
 Jalankan R&D secara terbatas, bukan menghambat pilot. RR-S01 sudah dipilih secara artistik, namun efektivitasnya lintas shot, karakter dan judul belum terbukti. Satu klip tidak mengesahkan semua template.
 
-## 13. Source notes dan batas V1.0–V1.1
+## 13. Source notes dan batas V1.0–V1.2
 
 1. **MDF002 Production Handbook V35.2**, 4 Desember 2026, hlm. 2–12 (routing A/B/C, reference, identity, look, prompt, camera, speaker, QC), 18–29 (actual state, drift, stop rule, fallback, naming dan handoff). Diadaptasi secara selektif; bukan sumber narasi atau aturan wajib RecapsReads. Metode D/R tetap ditunda sebagai baseline konservatif. Temuan MDF002 dilaporkan untuk setup tersebut.
 2. **Keputusan RecapsReads dalam diskusi produser:** kanal summary buku terkenal/bestseller, VideoExpress.ai, target 8–10 menit, preferensi Style D, master Eleanor REF-05 dikunci. HCBS, English, struktur 9 menit dan target analytics adalah baseline yang diusulkan dalam diskusi, bukan data performa terukur.

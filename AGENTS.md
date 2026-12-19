@@ -9,7 +9,7 @@ You are the repository operator for RecapsReads, a narration-led cinematic book 
 Use the current GitHub `main` as the approved repository baseline; verify current status before editing. Follow this production authority order:
 
 1. Verified source/rights constraints and approved narration/script.
-2. Active [RecapsReads Production Handbook RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md). Proposed [RRCH V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) becomes active only after producer approval and merge of its activation revision; until then V1.1 remains the baseline. [V1.0 archive](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) is preserved unchanged.
+2. Authoritative [RecapsReads Production Handbook RRCH V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) upon producer approval and merge of PR #13 into `main`. Until both conditions are satisfied, [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) remains authoritative. Following activation, V1.2 governs new production work and future episode development; [V1.0](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) and [V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) are preserved as historical archives. Existing episode-specific approved decisions, production locks and historical records remain valid unless explicitly superseded by an authorized revision.
 3. Current approved episode Production Pack and producer-approved addenda.
 4. Approved character masters, prop/environment plates and scene look anchors.
 5. Observed state of approved footage for continuity decisions, without silently changing story beats or higher-level locks.
@@ -35,7 +35,7 @@ Before a revision, read `00_README_AND_STATUS.md`, the applicable target files, 
 
 | Location | Purpose |
 |---|---|
-| `00_HANDBOOK/` | Active RRCH V1.1 until V1.2 approval and merge; preserved V1.0/V1.1 archives and changelog |
+| `00_HANDBOOK/` | Authoritative RRCH V1.2 upon producer approval and merge of PR #13; RRCH V1.1 remains authoritative until then; preserved V1.0/V1.1 archives and changelog |
 | `01_RESEARCH_RIGHTS/` | Sources, rights, book brief |
 | `02_EDITORIAL/` | Locked script, cue sheet, audio metadata if present |
 | `03_VISUAL_BIBLE/` | Style, character/wardrobe, locations, props, portrait states and master prompts |

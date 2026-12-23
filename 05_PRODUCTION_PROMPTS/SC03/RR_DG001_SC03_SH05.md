@@ -1,8 +1,29 @@
 # RR_DG001_SC03_SH05 — CHARACTER / REACTION
 
+## VideoExpress v4.2 · Single tokoh
+
+**CUE_003 · 00:00:54.901 – 00:00:58.730 · 3.829 dtk rencana · L01-D · HEN-C01**
+
+> Then Lord Henry Wotton enters Dorian's life.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = P03. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Henry di kiri dekat pintu, melihat kanan. Tampilkan saat namanya terdengar. Hindari H1 yang terlambat memperkenalkannya.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH05_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P03 saja.
+
+**Sambungan** · Dari SC03_SH04 · Potong setelah reaksi menetap. Cocokkan garis pandang bila saling menatap, tanpa crossfade. Ke SC03_SH06 · Bandingkan pose akhir dan ukuran bidang. Hindari lompatan posisi atau aksi yang mulai lagi.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Tunggu anggukan selesai. Periksa dinding dekat pintu untuk benda modern. Uji SC03 memakai new5.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): Then Lord Henry Wotton enters Dorian's life.
 - Planned picture slot 00:00:54.901 – 00:00:58.730 (3.829 s); conform using master audio.
@@ -43,6 +64,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
@@ -87,6 +111,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry already inside near doorway on studio left, looking screen right at Dorian, lips closed.
@@ -107,7 +134,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Use the selected image as the exact opening frame. One continuous shot. Locked camera. He inclines his head once in amused curiosity and settles, eyes still directed right. He remains by the doorway. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. He inclines his head once in amused curiosity and settles, eyes still directed right. He remains by the doorway. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

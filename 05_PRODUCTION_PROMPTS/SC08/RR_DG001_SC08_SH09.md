@@ -1,8 +1,29 @@
 # RR_DG001_SC08_SH09 — INSERT
 
+## VideoExpress v4.2 · Insert benda
+
+**CUE_023 · 00:07:00.160 – 00:07:04.963 · 4.803 dtk rencana · L05-A · Tanpa kostum**
+
+> Here the novel distinguishes moral change from a performance of goodness.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = O02. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L05-A dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Pastikan pantulan tetap kosong.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC08_SH09_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O02 saja.
+
+**Sambungan** · Dari SC08_SH08 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph. Ke SC08_SH10 · Potong pada jeda. Muat L04-N untuk cahaya baru. Jangan morph.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Pastikan pantulan tetap kosong. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_023, actual cue audio in/out 00:07:00.160 – 00:07:14.570; full exact cue: Here the novel distinguishes moral change from a performance of goodness. One respectable decision cannot erase an entire history of harm, especially when its purpose is to make the person feel innocent again.
 - Intended phrase (not word-aligned): Here the novel distinguishes moral change from a performance of goodness.
@@ -44,6 +65,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
@@ -88,6 +112,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Ornate walnut mirror with restrained gilt edging, reflective plane angled away from human faces.
 Mirror with empty wallpaper reflection, polished surface; symbolic only.
@@ -108,7 +135,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The mirror reflection remains empty and stable; no person, face or moving reflection appears. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
+Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The mirror reflection remains empty and stable; no person, face or moving reflection appears. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

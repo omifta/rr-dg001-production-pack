@@ -9,7 +9,7 @@ You are the repository operator for RecapsReads, a narration-led cinematic book 
 Use the current GitHub `main` as the approved repository baseline; verify current status before editing. Follow this production authority order:
 
 1. Verified source/rights constraints and approved narration/script.
-2. Authoritative [RecapsReads Production Handbook RRCH V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) upon producer approval and merge of PR #13 into `main`. Until both conditions are satisfied, [RRCH V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) remains authoritative. Following activation, V1.2 governs new production work and future episode development; [V1.0](00_HANDBOOK/RecapsReads_Production_Handbook_V1.0.md) and [V1.1](00_HANDBOOK/RecapsReads_Production_Handbook_V1.1.md) are preserved as historical archives. Existing episode-specific approved decisions, production locks and historical records remain valid unless explicitly superseded by an authorized revision.
+2. [RRCH V1.3](00_HANDBOOK/RecapsReads_Production_Handbook_V1.3.md) governs after producer approval and merge of this revision. Until then [V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) governs. Preserve historical versions and episode locks.
 3. Current approved episode Production Pack and producer-approved addenda.
 4. Approved character masters, prop/environment plates and scene look anchors.
 5. Observed state of approved footage for continuity decisions, without silently changing story beats or higher-level locks.
@@ -35,7 +35,7 @@ Before a revision, read `00_README_AND_STATUS.md`, the applicable target files, 
 
 | Location | Purpose |
 |---|---|
-| `00_HANDBOOK/` | Authoritative RRCH V1.2 upon producer approval and merge of PR #13; RRCH V1.1 remains authoritative until then; preserved V1.0/V1.1 archives and changelog |
+| `00_HANDBOOK/` | RRCH V1.3 candidate, V1.2 baseline, archives and changelog |
 | `01_RESEARCH_RIGHTS/` | Sources, rights, book brief |
 | `02_EDITORIAL/` | Locked script, cue sheet, audio metadata if present |
 | `03_VISUAL_BIBLE/` | Style, character/wardrobe, locations, props, portrait states and master prompts |
@@ -57,8 +57,10 @@ For a shot revision, read its prompt, shot-list row, relevant cue, asset/wardrob
 - Minimum Effective Prompt (RRCH §07.6): Create Image sets appearance, expression and composition; I2V animates the exact approved opening. Preserve expression unless a motivated change is required. Avoid unnecessary emotion instructions, but retain required identity/style, action, camera, contact, speaker and endpoint constraints. Compare actual footage, not prompt length; record producer-reported versus independently observed evidence.
 - POST STILL: create/use approved still; no I2V. Add gentle movement, titles and author text in editor as specified. Do not turn still slots into motion slots without approval.
 - PRIMARY is the normal route. FALLBACK SINGLE REFERENCE is optional when primary fails; not a mandatory additional render. Keep fallback prompt consistent with the actual single reference used. Stop rule: one candidate plus one targeted retry per failing approach, then change coverage/method with appropriate approval.
-- When V1.2 is active, apply Image First and motion-focused I2V; evaluate accepted source reuse before rendering and distinguish a continuous generation take/source from editorial shots. Use controlled Frame Relay only for verified direct continuity; check emotional state and active image selection. Respect approved still fallbacks, review cut boundaries, preserve source traceability and avoid unnecessary regeneration. Experimental evidence and automated checks are not visual or producer approval.
+- Under V1.2 and V1.3, apply Image First and motion-focused I2V; evaluate accepted source reuse before rendering and distinguish a continuous generation take/source from editorial shots. Use controlled Frame Relay only for verified direct continuity; check emotional state and active image selection. Respect approved still fallbacks, review cut boundaries, preserve source traceability and avoid unnecessary regeneration. Experimental evidence and automated checks are not visual or producer approval.
 - Portrait states are narrative continuity assets, not live Dorian aging. Preserve the approved state sequence and artwork geometry; use exact pristine master for restoration if approved. No in-shot portrait morph or unapproved adaptation likeness. Verify proposed state/design corrections against the addendum and approvals.
+
+- Apply RRCH V1.3 §§07.8–07.9 to the v4.2 pilot. Preserve exact style DNA. A shared take never erases shot IDs or authorizes a new cut.
 
 ## 5. Audio-to-Shot Conform (G4.1 and G7)
 

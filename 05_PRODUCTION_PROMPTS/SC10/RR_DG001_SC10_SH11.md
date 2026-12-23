@@ -1,8 +1,29 @@
 # RR_DG001_SC10_SH11 — ESTABLISHING
 
+## VideoExpress v4.2 · Ruang
+
+**CUE_028 · 00:08:48.274 – 00:08:55.720 · 7.446 dtk rencana · L01-D · Tanpa kostum**
+
+> For more great books, told through cinematic stories, subscribe to RecapsReads.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = L01. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan L01 dengan master. Cek detail sebelum dan sesudah gerak kamera.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 8 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC10_SH11_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika sumber salah, perbaiki pilihan aset sebelum render.
+
+**Sambungan** · Dari SC10_SH10 · Tinggalkan kanvas saat diam. Kembalikan ekspresi tokoh sesuai frasa tanpa animasi transformasi. Tahan penutup hingga VO berakhir. Jangan potong napas akhir.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Bandingkan L01 dengan master. Cek detail sebelum dan sesudah gerak kamera. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_028, actual cue audio in/out 00:08:36.090 – 00:08:54.220; full exact cue: If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel. And tell us: what would your own portrait reveal? For more great books, told through cinematic stories, subscribe to RecapsReads.
 - Intended phrase (not word-aligned): For more great books, told through cinematic stories, subscribe to RecapsReads.
@@ -46,6 +67,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Empty studio with tall window and unoccupied easel area, atmospheric clean negative space for end card.
@@ -66,7 +90,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Preserve the existing clear negative space throughout the move. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
+Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Preserve the existing clear negative space throughout the move. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

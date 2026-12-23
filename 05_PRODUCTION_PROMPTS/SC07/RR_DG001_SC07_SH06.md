@@ -1,8 +1,29 @@
 # RR_DG001_SC07_SH06 — CHARACTER / REACTION
 
+## VideoExpress v4.2 · Single tokoh
+
+**CUE_018 · 00:05:46.707 – 00:05:52.770 · 6.063 dtk rencana · L06-N · JAM-C01**
+
+> Only after letting him go does James learn that the apparent young man has not aged normally.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = P05. Reference Photo 2 = L06 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L06-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P05 terhadap JAM-C01 dan L06-N. Bandingkan arah mata serta mulut dengan frame keluar.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 7 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC07_SH06_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P05 saja.
+
+**Sambungan** · Dari SC07_SH05 · Bandingkan pose akhir dan ukuran bidang. Hindari lompatan posisi atau aksi yang mulai lagi. Ke SC07_SH07 · Potong pada jeda. Muat L08-D untuk cahaya baru. Jangan morph.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Cek awal P05 terhadap JAM-C01 dan L06-N. Bandingkan arah mata serta mulut dengan frame keluar. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_018, actual cue audio in/out 00:05:26.670 – 00:05:52.320; full exact cue: One night, while seeking escape in the darker corners of London, he encounters James Vane, Sibyl's brother. James recognises the nickname his sister once gave Dorian and seeks revenge. But Dorian's impossibly youthful appearance convinces him that this cannot be the man who wronged her many years earlier. Only after letting him go does James learn that the apparent young man has not aged normally.
 - Intended phrase (not word-aligned): Only after letting him go does James learn that the apparent young man has not aged normally.
 - Planned picture slot 00:05:46.707 – 00:05:52.770 (6.063 s); conform using master audio.
@@ -43,6 +64,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: James Vane; strong jaw, dark practical hair, broad shoulders, mature weathered face for late-story appearance. Costume: dark navy practical coat, brown waistcoat, charcoal shirt. No other visible face, no person in reflection.
@@ -87,6 +111,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: James Vane; strong jaw, dark practical hair, broad shoulders, mature weathered face for late-story appearance. Costume: dark navy practical coat, brown waistcoat, charcoal shirt. No other visible face, no person in reflection.
 James alone beneath lamp, looking toward an empty offscreen street, realization dawning.
@@ -107,7 +134,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Begin on the exact approved image. One continuous shot. Keep lips closed and posture stable. His gaze lifts suddenly but subtly, then holds; locked camera. Hold the resulting state without a second action. Preserve identity, painterly texture, light and background. No new figures, cuts, speech, music or text.
+Begin on the exact approved image. One continuous painterly 3D animated shot. Keep lips closed and posture stable. His gaze lifts suddenly but subtly, then holds; locked camera. Hold the resulting state without a second action. Preserve identity, painterly texture, light and background. No new figures, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

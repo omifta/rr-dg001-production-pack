@@ -1,8 +1,29 @@
 # RR_DG001_SC03_SH12 — CHARACTER / REACTION
 
+## VideoExpress v4.2 · Lanjut SH11
+
+**CUE_005 · 00:01:18.506 – 00:01:24.158 · 5.652 dtk rencana · L01-D · DOR-C01**
+
+> He wishes that the picture could grow old instead of him, even if the price were his soul.
+
+Cek klip SH11 dulu. Bila memakai MS-A dan take lolos, LEWATI Create Image dan Create Video. Lanjutkan dari frame berikutnya pada frasa ini. Catat rentang kedua untuk ID ini. Jaga cemas dan tatapan kiri. Jika terpisah, gunakan single di bawah dan cocokkan frame sebelumnya.
+
+### Single cadangan
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = P01. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Mulai dari rasa cemas SH11. Jangan memulai senyum lagi. Tatapan turun sedikit. Sambung ke kanvas pada titik diam.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 7 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH12_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P01 saja.
+
+**Sambungan** · Dari SC03_SH11 · Jika memakai take bersama, lanjutkan waktu sumber tanpa overlap atau pengulangan. Ke SC03_SH13 · Potong ke PS-00 saat perhatian beralih. Pertahankan arah cahaya dan bingkai.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · G berlanjut pada frame 59–193 bidang penuh. Hindari mengulang senyum. Untuk render terpisah cek alis dan arah mata. Uji SC03 memakai G/G-source.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_005, actual cue audio in/out 00:01:13.150 – 00:01:30.200; full exact cue: When Dorian sees the finished portrait, admiration turns into fear. He wishes that the picture could grow old instead of him, even if the price were his soul. No supernatural figure appears to accept the bargain. Yet the wish changes everything.
 - Intended phrase (not word-aligned): He wishes that the picture could grow old instead of him, even if the price were his soul.
 - Planned picture slot 00:01:18.506 – 00:01:24.158 (5.652 s); conform using master audio.
@@ -17,7 +38,7 @@
 - Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
 - Fallback: If motion fails, retain the approved opening still with a subtle editorial crop or hold where the narration supports it; otherwise generate a clean alternate single/insert from the same approved anchors. One targeted retry, then reroute.
 
-## CREATE IMAGE — COPY-PASTE
+## CREATE IMAGE — COPY-PASTE · SINGLE CADANGAN
 ```text
 [REFERENCE AUTHORITY — HIGHEST PRIORITY]
 Reference 1: approved P01 master, sole authority for Dorian Gray facial identity and rendering style. Reference 2: approved face-free L01 plate, for object or spatial and lighting cues only.
@@ -44,9 +65,12 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
-Dorian still standing, hands below crop, looking toward portrait screen left.
+Dorian remains standing on studio right, hands below crop. Match the preceding worried expression, closed mouth without a smile, slightly tense inner brows and gaze toward the portrait offscreen left.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -87,9 +111,12 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
-Dorian still standing, hands below crop, looking toward portrait screen left.
+Dorian remains standing on studio right, hands below crop. Match the preceding worried expression, closed mouth without a smile, slightly tense inner brows and gaze toward the portrait offscreen left.
 
 [ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
@@ -105,9 +132,9 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## IMAGE QC — OPERATOR ONLY
 Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
 
-## GENERATE VIDEO — COPY-PASTE
+## GENERATE VIDEO — COPY-PASTE · SINGLE CADANGAN
 ```text
-Use the selected image as the exact opening frame. One continuous shot. Locked camera. He holds the worried expression for a breath. Only his gaze lowers slightly along the same leftward line and settles. Keep the chin level and brow tension unchanged. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. He holds the worried expression for a breath. Only his gaze lowers slightly along the same leftward line and settles. Keep the chin level and brow tension unchanged. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

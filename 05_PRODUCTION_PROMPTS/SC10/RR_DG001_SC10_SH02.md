@@ -1,8 +1,29 @@
 # RR_DG001_SC10_SH02 — INSERT
 
+## VideoExpress v4.2 · Insert kanvas
+
+**CUE_026 · 00:08:04.254 – 00:08:08.358 · 4.104 dtk rencana · L01-D · Tanpa kostum**
+
+> This novel is more than a warning against vanity.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = PS-00. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan dengan PS-00. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC10_SH02_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan PS-00 saja.
+
+**Sambungan** · Dari SC10_SH01 · Potong ke PS-00 saat perhatian beralih. Pertahankan arah cahaya dan bingkai. Ke SC10_SH03 · Tinggalkan kanvas saat diam. Kembalikan ekspresi tokoh sesuai frasa tanpa animasi transformasi.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Bandingkan dengan PS-00. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_026, actual cue audio in/out 00:08:00.150 – 00:08:22.090; full exact cue: Wilde’s preface resists reducing art to a moral lesson. This novel is more than a warning against vanity. Beauty itself is not the villain. Basil's art begins in admiration, and Sibyl's art once makes Dorian feel wonder. The danger comes when beauty becomes an excuse to deny the humanity of others.
 - Intended phrase (not word-aligned): This novel is more than a warning against vanity.
@@ -44,6 +65,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, original youthful painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
@@ -88,6 +112,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, original youthful painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
 Pristine painted face, original studio look, memory/symbolic recall.
@@ -110,7 +137,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
+Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

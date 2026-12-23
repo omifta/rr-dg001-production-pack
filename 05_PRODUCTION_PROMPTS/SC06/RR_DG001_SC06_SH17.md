@@ -1,8 +1,29 @@
 # RR_DG001_SC06_SH17 — ESTABLISHING
 
+## VideoExpress v4.2 · Ruang
+
+**CUE_017 · 00:05:20.659 – 00:05:26.670 · 6.011 dtk rencana · L03-E · Tanpa kostum**
+
+> Nor has it removed the pain his actions inflict on others.
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = L03. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L03-E dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan L03 dengan master. Cek detail sebelum dan sesudah gerak kamera.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 7 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC06_SH17_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika sumber salah, perbaiki pilihan aset sebelum render.
+
+**Sambungan** · Dari SC06_SH16 · Potong pada jeda. Muat L03-E untuk cahaya baru. Jangan morph. Ke SC07_SH01 · Ganti scene dengan cut di batas VO. Pilih anchor baru, tanpa relay.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Bandingkan L03 dengan master. Cek detail sebelum dan sesudah gerak kamera. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): Nor has it removed the pain his actions inflict on others.
@@ -45,6 +66,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Empty theatre curtain, visual callback to loss, not literal chronological revisit.
@@ -65,7 +89,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Start on the exact approved image. One continuous shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Keep all objects, materials and visible environmental details stationary and unchanged; do not introduce a new action. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
+Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. Keep all objects, materials and visible environmental details stationary and unchanged; do not introduce a new action. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

@@ -1,8 +1,29 @@
 # RR_DG001_SC03_SH16 — CHARACTER / REACTION
 
+## VideoExpress v4.2 · Single tokoh
+
+**CUE_006 · 00:01:33.582 – 00:01:39.230 · 5.648 dtk rencana · L01-D · DOR-C01**
+
+> It is the belief that growing older makes a life less valuable.
+
+Cek sisa take SH14 dahulu. Pakai hanya bila tatapan sudah rendah dan panjang cukup. Jangan putar ulang aksi. Jika kurang, jalankan single ini.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = P01. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek sisa take SH14 dahulu. Pakai hanya bila tatapan sudah rendah dan panjang cukup. Jangan putar ulang aksi. Jika kurang, jalankan single ini.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 7 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH16_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P01 saja.
+
+**Sambungan** · Dari SC03_SH15 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC04_SH01 · Ganti scene dengan cut di batas VO. Pilih anchor baru, tanpa relay.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Uji melanjutkan take SH14 sesudah insert. Bandingkan tinggi dagu, titik tatapan dan kerah. Uji SC03 memakai new14b.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_006, actual cue audio in/out 00:01:30.650 – 00:01:37.830; full exact cue: The first danger is not magic. It is the belief that growing older makes a life less valuable.
 - Intended phrase (not word-aligned): It is the belief that growing older makes a life less valuable.
 - Planned picture slot 00:01:33.582 – 00:01:39.230 (5.648 s); conform using master audio.
@@ -43,6 +64,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
@@ -87,6 +111,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
 Dorian in studio right with soft window light, looking down in contemplation.
@@ -107,7 +134,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Use the selected image as the exact opening frame. One continuous shot. Locked camera. He takes a quiet breath and blinks naturally once. His eyes reopen to the same lowered point and settle. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. He takes a quiet breath and blinks naturally once. His eyes reopen to the same lowered point and settle. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

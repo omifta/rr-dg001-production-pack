@@ -1,5 +1,11 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## V1.3 — 23 December 2026 · RR_DG001_PAINTERLY_42
+
+Candidate pending producer approval and merge. SC03 revealed mixed rendering styles and unreliable native cuts. Add §§07.8–07.9, scene routes, 125 operator cards, painterly image and motion guidance and a shared-take pilot. Static review only for revised prompts. Preserve V1.2, all gates, cue times and source approvals.
+
+Review correction: the handoff reports 193 source frames against a 194-frame planned allocation, while the preserved SC03 case study records source ranges [0,59) and [59,194). Flag the discrepancy for source and conform review rather than treating either as a new measurement. Replace the unregistered still identifier with a requirement to verify the actual still and its approval. Static checks only; footage, audio and producer approval remain pending.
+
 ## V1.2 — 20 December 2026
 
 **Task:** RR_DG001_REV_HANDBOOK_V1_2 · Image First and production workflow refinement; RR_DG001_REV_HANDBOOK_V1_2_MINOR_FIX · chapter 13 title and activation clarity.

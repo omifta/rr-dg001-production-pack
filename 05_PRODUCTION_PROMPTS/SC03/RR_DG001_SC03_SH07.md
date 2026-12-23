@@ -1,8 +1,29 @@
 # RR_DG001_SC03_SH07 — CHARACTER / REACTION
 
+## VideoExpress v4.2 · Single tokoh
+
+**CUE_004 · 00:01:01.541 – 00:01:05.839 · 4.298 dtk rencana · L01-D · DOR-C01**
+
+> youth sound like the most precious thing a person can possess.
+
+Kembali ke posisi SH03. Bila ada bagian take SH03 yang belum dipakai dan arah tatap serta framing cocok, ambil bagian itu. Bila tidak, buat CU baru.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = P01. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Kembali ke posisi SH03. Bila ada bagian take SH03 yang belum dipakai dan arah tatap serta framing cocok, ambil bagian itu. Bila tidak, buat CU baru.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH07_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P01 saja.
+
+**Sambungan** · Dari SC03_SH06 · Potong setelah reaksi menetap. Cocokkan garis pandang bila saling menatap, tanpa crossfade. Ke SC03_SH08 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Cocokkan posisi kursi SH03. Uji kembali ke take yang sama setelah Henry. Uji SC03 memakai new3.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_004, actual cue audio in/out 00:00:58.730 – 00:01:12.700; full exact cue: Charming and provocative, Henry makes youth sound like the most precious thing a person can possess. Beauty will fade, he suggests, so pleasure must be pursued before time takes it away.
 - Intended phrase (not word-aligned): youth sound like the most precious thing a person can possess.
 - Planned picture slot 00:01:01.541 – 00:01:05.839 (4.298 s); conform using master audio.
@@ -43,6 +64,9 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
+
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
 
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
@@ -87,6 +111,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
 Dorian seated on studio right, eyes left, initially absorbed.
@@ -107,7 +134,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Use the selected image as the exact opening frame. One continuous shot. Locked camera. His eyes open a fraction wider and hold on the same point to the left. His head stays still. Keep lips closed and shoulders steady. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. His eyes open a fraction wider and hold on the same point to the left. His head stays still. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

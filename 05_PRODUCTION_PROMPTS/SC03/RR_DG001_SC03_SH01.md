@@ -1,8 +1,29 @@
 # RR_DG001_SC03_SH01 — ESTABLISHING
 
+## VideoExpress v4.2 · Ruang
+
+**CUE_003 · 00:00:40.140 – 00:00:42.770 · 2.630 dtk rencana · L01-D · Tanpa kostum**
+
+> In a London studio,
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = L01. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Pastikan belakang kanvas menghadap kamera. Tolak L01 dengan figur pada kanvas. Kursi kosong kanan.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH01_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika sumber salah, perbaiki pilihan aset sebelum render.
+
+**Sambungan** · Dari SC02_SH05 · Ganti scene dengan cut di batas VO. Pilih anchor baru, tanpa relay. Ke SC03_SH02 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Periksa belakang kanvas dan kursi kanan. Jangan gunakan L01 mentah bila wajah lukisan masih terlihat. Uji SC03 memakai new1.mp4. Jalur uji dicatat terpisah dari rencana utama. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): In a London studio,
 - Planned picture slot 00:00:40.140 – 00:00:42.770 (2.630 s); conform using master audio.
@@ -44,6 +65,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people.
@@ -64,7 +88,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Use the selected image as the exact opening frame. One continuous shot. Locked camera. Only the curtain edge stirs gently once, then settles. The empty chair, easel and canvas back remain fixed. Nobody enters. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. Only the curtain edge stirs gently once, then settles. The empty chair, easel and canvas back remain fixed. Nobody enters. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

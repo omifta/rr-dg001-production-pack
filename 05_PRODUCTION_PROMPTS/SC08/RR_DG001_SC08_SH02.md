@@ -1,8 +1,29 @@
 # RR_DG001_SC08_SH02 — ESTABLISHING
 
+## VideoExpress v4.2 · Ruang
+
+**CUE_021 · 00:06:28.778 – 00:06:33.254 · 4.476 dtk rencana · L09-D · Tanpa kostum**
+
+> In the countryside, he has chosen not to continue a romance with
+
+Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+
+### Langkah single
+
+1. Cek My Media → Recap Reads dan registry. Reference Photo = L09. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
+2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
+3. Bandingkan dengan L09-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
+4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
+5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC08_SH02_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
+
+Jika sumber salah, perbaiki pilihan aset sebelum render.
+
+**Sambungan** · Dari SC08_SH01 · Potong pada jeda. Muat L09-D untuk cahaya baru. Jangan morph. Ke SC08_SH03 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
+
+[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+
 ## OPERATOR ONLY — JANGAN DICOPAS
-- I2V v4.0 · Periksa posisi benda, cahaya dan batas ruang kosong. Periksa thumbnail aktif dan matikan pengayaan otomatis serta galeri publik.
-- Tata kelola aktif RRCH V1.1. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
+- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_021, actual cue audio in/out 00:06:24.740 – 00:06:41.110; full exact cue: Dorian eventually tells Henry that he intends to become better. In the countryside, he has chosen not to continue a romance with a young woman named Hetty Merton. He hopes this act of restraint will begin to undo the portrait's corruption.
 - Intended phrase (not word-aligned): In the countryside, he has chosen not to continue a romance with
 - Planned picture slot 00:06:28.778 – 00:06:33.254 (4.476 s); conform using master audio.
@@ -44,6 +65,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
+[PAINTERLY 3D FINISH]
+Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
+
 [VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Quiet rural lane with hedge and gentle daylight, no people, memory transition.
@@ -64,7 +88,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Begin on the exact approved image. One continuous shot. Keep all existing props in place. No one enters. Grass tips move softly in breeze; locked camera. Hold the resulting state without a second action. Preserve identity, painterly texture, light and background. No new figures, cuts, speech, music or text.
+Begin on the exact approved image. One continuous painterly 3D animated shot. Keep all existing props in place. No one enters. Grass tips move softly in breeze; locked camera. Hold the resulting state without a second action. Preserve identity, painterly texture, light and background. No new figures, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

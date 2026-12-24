@@ -10,8 +10,7 @@ Jadikan still SH11 yang lolos pembanding tekstur untuk seluruh scene. L01-D, jen
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC03_SH01.md) | SH01 | CUE_003 | SS | L01 / kosong | 3 | — | — |
 | [CL002](RR_DG001_SC03_SH02.md) | SH02 | CUE_003 | SS | P02 / O08 | 4 | — | — |
-| [CL003](RR_DG001_SC03_SH03.md) | SH03 | CUE_003 | SS | P01 / L01 | 4 | — | — |
-| [CL004](RR_DG001_SC03_SH04.md) | SH04 | CUE_003 | SS | P02 / L01 | 6 | — | — |
+| [CL003](RR_DG001_SC03_CL003.md) | SH03 + SH04 | CUE_003 | MS-2 | P01 / P02 | 10 | 3628 ms | — |
 | [CL005](RR_DG001_SC03_SH05.md) | SH05 | CUE_003 | SS | P03 / L01 | 5 | — | SC03-HY01 |
 | [CL006](RR_DG001_SC03_SH06.md) | SH06 | CUE_004 | SS | P03 / L01 | 4 | — | SC03-HY01 |
 | [CL007](RR_DG001_SC03_SH07.md) | SH07 | CUE_004 | SS | P01 / L01 | 5 | — | SC03-HY01 |
@@ -23,3 +22,5 @@ Jadikan still SH11 yang lolos pembanding tekstur untuk seluruh scene. L01-D, jen
 | [CL013](RR_DG001_SC03_SH14.md) | SH14 | CUE_005 | SS | P01 / L01 | 4 | — | — |
 | [CL014](RR_DG001_SC03_SH15.md) | SH15 | CUE_006 | SS | O12 / L01 | 4 | — | — |
 | [CL015](RR_DG001_SC03_SH16.md) | SH16 | CUE_006 | SS | P01 / L01 | 6 | — | — |
+
+[Opsi 03_SH06 + SH07](REVIEW_SC03_SH06.md) · Review saja. Ganti single Henry hanya bila dua wajah duduk disetujui. Pertahankan elipsis dari pintu.

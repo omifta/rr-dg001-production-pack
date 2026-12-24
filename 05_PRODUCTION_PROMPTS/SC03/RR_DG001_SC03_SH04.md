@@ -1,6 +1,6 @@
 # RR_DG001_SC03_SH04 — CHARACTER / REACTION
 
-**RR_DG001_SC03_CL004 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
+**FALLBACK ONLY · RR_DG001_SC03_SH04_SS** · [Primer RR_DG001_SC03_CL003](RR_DG001_SC03_CL003.md) · bidang 2/2. Gunakan SS ini hanya jika HY pengganti aktif.
 
 CUE_003 · 00:00:49.278 → 00:00:54.901 · minta **6 dtk** · target bersih 5623 ms · cadangan trim 377 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
 
@@ -14,7 +14,7 @@ CU, three-quarter · Basil beside canvas, face turned screen right with quiet ad
 
 **QC dan conform** · Cocokkan opening dengan L01-D · BAS-C01 · P02 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC03_SH05 · Henry already inside near doorway on studio left, looking screen right at Dorian, lips closed.
 
-**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
+**SS cadangan** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.

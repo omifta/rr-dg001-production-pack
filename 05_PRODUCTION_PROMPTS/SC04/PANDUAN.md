@@ -31,3 +31,7 @@ Pisahkan lampu panggung, koridor dan salon. SH06–07 memakai cut dari MCU ke CU
 | [CL017](RR_DG001_SC04_SH18.md) | SH18 | CUE_010 | SS | PS-01 / L05 | 5 | — | — |
 | [CL018](RR_DG001_SC04_SH19.md) | SH19 | CUE_010 | SS | P04 / L03 | 5 | — | — |
 | [CL019](RR_DG001_SC04_SH20.md) | SH20 | CUE_010 | SS | P01 / L05 | 6 | — | — |
+
+[Opsi 04_SH09 + SH10](REVIEW_SC04_SH09.md) · Review saja. Review kemunculan Sibyl sebelum reaksi. Jangan turunkan mata lebih awal.
+
+[Opsi 04_SH16 + SH17](REVIEW_SC04_SH16.md) · Review saja. Review apakah Henry boleh terlihat selama duka Dorian. Jangan beri reaksi Henry sebelum cut.

@@ -11,8 +11,7 @@ Kunci lampu gas di kiri dan arah pandang berlawanan. SH02–03 memakai cut pada 
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC07_SH01.md) | SH01 | CUE_018 | SS | L06 / kosong | 5 | — | — |
 | [CL002](RR_DG001_SC07_CL002.md) | SH02 + SH03 | CUE_018 | MS-1 | P05 / L06 | 9 | 3226 ms | — |
-| [CL003](RR_DG001_SC07_SH04.md) | SH04 | CUE_018 | SS | P01 / L06 | 4 | — | SC07-HY01 |
-| [CL004](RR_DG001_SC07_SH05.md) | SH05 | CUE_018 | SS | P05 / L06 | 5 | — | SC07-HY01 |
+| [CL003](RR_DG001_SC07_CL003.md) | SH04 + SH05 | CUE_018 | MS-2 | P01 / P05 | 9 | 3660 ms | SC07-HY01 |
 | [CL005](RR_DG001_SC07_SH06.md) | SH06 | CUE_018 | SS | P05 / L06 | 7 | — | SC07-HY01 |
 | [CL006](RR_DG001_SC07_SH07.md) | SH07 | CUE_019 | SS | P01 / L08 | 6 | — | — |
 | [CL007](RR_DG001_SC07_SH08.md) | SH08 | CUE_019 | SS | L08 / kosong | 5 | — | — |

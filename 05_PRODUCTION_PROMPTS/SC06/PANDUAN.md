@@ -27,3 +27,5 @@ Basil kiri melihat kanan, Dorian kanan melihat kiri. Putus ke pintu tertutup unt
 | [CL014](RR_DG001_SC06_SH15.md) | SH15 | CUE_017 | SS | O04 / L04 | 4 | — | — |
 | [CL015](RR_DG001_SC06_SH16.md) | SH16 | CUE_017 | SS | PS-03 / L04 | 5 | — | — |
 | [CL016](RR_DG001_SC06_SH17.md) | SH17 | CUE_017 | SS | L03 / kosong | 7 | — | — |
+
+[Uji E04 dan alternatif OTS](SC06_E04.md) · di luar primer, perlu review.

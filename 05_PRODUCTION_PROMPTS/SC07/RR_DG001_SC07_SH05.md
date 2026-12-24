@@ -1,6 +1,6 @@
 # RR_DG001_SC07_SH05 — CHARACTER / REACTION
 
-**RR_DG001_SC07_CL004 · SS · sedang · SC07-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
+**FALLBACK ONLY · RR_DG001_SC07_SH05_SS** · [Primer RR_DG001_SC07_CL003](RR_DG001_SC07_CL003.md) · bidang 2/2. Gunakan SS ini hanya jika HY pengganti aktif.
 
 CUE_018 · 00:05:42.395 → 00:05:46.707 · minta **5 dtk** · target bersih 4312 ms · cadangan trim 688 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
 
@@ -14,7 +14,7 @@ CU, eye level · James left, looking right, suspicion yielding to confusion. His
 
 **QC dan conform** · Cocokkan opening dengan L06-N · JAM-C01 · P05 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC07_SH06 · James alone beneath lamp, looking toward an empty offscreen street, realization dawning.
 
-**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
+**SS cadangan** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
 - Cue CUE_018, actual cue audio in/out 00:05:26.670 – 00:05:52.320; full exact cue: One night, while seeking escape in the darker corners of London, he encounters James Vane, Sibyl's brother. James recognises the nickname his sister once gave Dorian and seeks revenge. But Dorian's impossibly youthful appearance convinces him that this cannot be the man who wronged her many years earlier. Only after letting him go does James learn that the apparent young man has not aged normally.

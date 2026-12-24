@@ -1,42 +1,13 @@
 # RR_DG001_SC04_SH06 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh · opsi MS-A
-
-**CUE_008 · 00:01:56.849 – 00:02:00.744 · 3.895 dtk rencana · L03-S · SIB-C02**
+**FALLBACK ONLY · RR_DG001_SC04_SH06_SS** · [Primer RR_DG001_SC04_CL006](RR_DG001_SC04_CL006.md) · bidang 1, bagian 1/2. Lewati jika primer lolos. Jika HY aktif, buat SS 5 dtk untuk 3895 ms. Ref 1 / 2 · P04 / L03. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
 
 > something has changed. Sibyl is suddenly unconvincing onstage.
 
-Opsi pilot setelah review framing. Jalur standar tetap dua single. Varian MS-A · Sibyl → SH07. Jika satu bidang kontinu diterima, gunakan satu opening dan satu video 10 detik untuk dua frasa. Frasa lanjutan “Having experienced love herself, she no longer finds meaning in pretending to feel it.” Untuk take bersama pakai GAMBAR kartu pertama dan ganti GERAK single dengan GERAK MS-A. Ikuti durasi MS-A. Bila wajib ganti ukuran shot atau durasi kurang, pakai single per kartu.
-
-### GERAK MS-A · 10 detik
-
-```text
-One continuous painterly 3D animated performance. Match the supplied first frame, stage position, footlight, costume and brushwork. Locked camera.
-[ACTION 0-4s] Her distracted gaze falls and her shoulders settle slightly.
-[ACTION 4-9s] Without resetting her pose, a quiet doubt deepens in her eyes.
-[ACTION 9-10s] Hold that thoughtful stillness. Lips closed. No dialogue, music, text or cut.
-```
-
-### Langkah single
-
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P04. Reference Photo 2 = L03 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L03-S dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P04 terhadap SIB-C02 dan L03-S. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH06_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P04 saja.
-
-**Sambungan** · Dari SC04_SH05 · Potong setelah reaksi menetap. Cocokkan garis pandang bila saling menatap, tanpa crossfade. Ke SC04_SH07 · Jika memakai take bersama, lanjutkan waktu sumber tanpa overlap atau pengulangan.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
-
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_008, actual cue audio in/out 00:01:52.200 – 00:02:17.330; full exact cue: But when he brings Basil and Henry to see her perform, something has changed. Sibyl is suddenly unconvincing onstage. Having experienced love herself, she no longer finds meaning in pretending to feel it. Dorian does not understand. Ashamed before his friends, he cruelly rejects her. Her humanity has interrupted the fantasy he wanted to possess.
 - Intended phrase (not word-aligned): something has changed. Sibyl is suddenly unconvincing onstage.
 - Planned picture slot 00:01:56.849 – 00:02:00.744 (3.895 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P04 / L03; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-S / P04 / SIB-C02.
 - Opening: Sibyl stands center stage, same costume and light, expression distracted and uncertain.
@@ -49,11 +20,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P04 master, sole authority for Sibyl Vane facial identity and rendering style. Reference 2: approved face-free L03 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -74,32 +43,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest cream romantic heroine stage gown with faded gold trim and soft red sash, same face, styled chestnut hair. No other visible face, no person in reflection.
 Sibyl stands center stage, same costume and light, expression distracted and uncertain.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P04 master, sole authority for Sibyl Vane facial identity and rendering style.
+Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -120,21 +82,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest cream romantic heroine stage gown with faded gold trim and soft red sash, same face, styled chestnut hair. No other visible face, no person in reflection.
 Sibyl stands center stage, same costume and light, expression distracted and uncertain.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm period footlights from low in front of the stage illuminate Sibyl’s face. Keep the background subdued in crimson and muted gold.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

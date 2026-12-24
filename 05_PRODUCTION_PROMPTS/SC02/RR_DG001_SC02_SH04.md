@@ -1,33 +1,25 @@
 # RR_DG001_SC02_SH04 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC02_CL004 · SS · sedang · SC02-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_002 · 00:00:29.918 – 00:00:34.725 · 4.807 dtk rencana · L05-A · DOR-C04**
+CUE_002 · 00:00:29.918 → 00:00:34.725 · minta **6 dtk** · target bersih 4807 ms · cadangan trim 1193 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P01 / L05 · L05-A · DOR-C04 · P01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC02_SH04 · 0–4807 ms · opening**
 
 > it asks whether a beautiful life can conceal an ugly one.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MCU, slight three-quarter · Youthful Dorian, formal dark coat, elegant interior behind him, composed expression. He holds his composed public expression through a natural blink; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L05-A · DOR-C04 · P01 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC02_SH05 · Dark closed door at end of upper corridor, empty composition.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P01. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L05-A dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P01 terhadap DOR-C04 dan L05-A. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC02_SH04_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P01 saja.
-
-**Sambungan** · Dari SC02_SH03 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph. Ke SC02_SH05 · Potong pada jeda. Muat L04-N untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_002, actual cue audio in/out 00:00:17.610 – 00:00:38.740; full exact cue: This is The Picture of Dorian Gray, Oscar Wilde's unsettling novel of beauty, influence, and moral escape. First published in 1890 and expanded in 1891, it asks whether a beautiful life can conceal an ugly one. Our story contains spoilers, including its haunting ending.
 - Intended phrase (not word-aligned): it asks whether a beautiful life can conceal an ugly one.
 - Planned picture slot 00:00:29.918 – 00:00:34.725 (4.807 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / P01 / DOR-C04.
 - Opening: Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P01 master, sole authority for Dorian Gray facial identity and rendering style. Reference 2: approved face-free L05 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
 Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, slight three-quarter. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P01 master, sole authority for Dorian Gray facial identity and rendering style.
+Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
 Youthful Dorian, formal dark coat, elegant interior behind him, composed expression.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, slight three-quarter. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

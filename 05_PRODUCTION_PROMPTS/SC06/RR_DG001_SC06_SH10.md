@@ -1,33 +1,25 @@
 # RR_DG001_SC06_SH10 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC06_CL009 · SS · sedang · SC06-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_016 · 00:04:53.349 – 00:04:57.060 · 3.711 dtk rencana · L05-D · ALA-C01**
+CUE_016 · 00:04:53.349 → 00:04:57.060 · minta **5 dtk** · target bersih 3711 ms · cadangan trim 1289 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P06 / L05 · L05-D · ALA-C01 · P06. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC06_SH10 · 0–3711 ms · opening**
 
 > Another life is drawn into the consequences.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, same-side seated reaction · Alan seated left, face held in quiet dread, eyes lowered. He takes a shallow breath and closes eyes briefly; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L05-D · ALA-C01 · P06 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC06_SH11 · Post-crime corrupt portrait in its fixed frame; deterioration non-graphic, painted face only.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P06. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L05-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P06 terhadap ALA-C01 dan L05-D. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC06_SH10_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P06 saja.
-
-**Sambungan** · Dari SC06_SH09 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC06_SH11 · Potong pada jeda. Muat L04-N untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_016, actual cue audio in/out 00:04:38.880 – 00:04:56.610; full exact cue: But Dorian turns his anger against the artist. He murders Basil, the friend who has finally seen the truth. He then blackmails a former friend, the scientist Alan Campbell, into disposing of the evidence. Another life is drawn into the consequences.
 - Intended phrase (not word-aligned): Another life is drawn into the consequences.
 - Planned picture slot 00:04:53.349 – 00:04:57.060 (3.711 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P06 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-D / P06 / ALA-C01.
 - Opening: Alan seated left, face held in quiet dread, eyes lowered.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P06 master, sole authority for Alan Campbell facial identity and rendering style. Reference 2: approved face-free L05 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Alan Campbell facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Alan Campbell; reserved intelligent face, neat dark hair, pale complexion. Costume: black restrained formal coat, charcoal waistcoat, ivory shirt, understated tie. No other visible face, no person in reflection.
 Alan seated left, face held in quiet dread, eyes lowered.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, CU, same-side seated reaction. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P06 master, sole authority for Alan Campbell facial identity and rendering style.
+Reference 1: approved master, sole authority for Alan Campbell facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Alan Campbell; reserved intelligent face, neat dark hair, pale complexion. Costume: black restrained formal coat, charcoal waistcoat, ivory shirt, understated tie. No other visible face, no person in reflection.
 Alan seated left, face held in quiet dread, eyes lowered.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, CU, same-side seated reaction. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

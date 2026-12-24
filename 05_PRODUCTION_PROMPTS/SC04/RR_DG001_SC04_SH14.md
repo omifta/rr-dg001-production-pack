@@ -1,33 +1,25 @@
 # RR_DG001_SC04_SH14 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC04_CL013 · SS · sedang · SC04-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_009 · 00:02:27.162 – 00:02:30.635 · 3.473 dtk rencana · L05-D · HEN-C01**
+CUE_009 · 00:02:27.162 → 00:02:30.635 · minta **4 dtk** · target bersih 3473 ms · cadangan trim 527 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P03 / L05 · L05-D · HEN-C01 · P03. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC04_SH14 · 0–3473 ms · opening**
 
 > But the next day, Henry brings terrible news.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MCU, eye level · Henry in home salon in morning light, sober expression, looks right at unseen Dorian. His gaze settles gravely, mouth closed; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L05-D · HEN-C01 · P03 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC04_SH15 · Empty theatre stage after performance, closed curtain, no human figure.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P03. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L05-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P03 terhadap HEN-C01 dan L05-D. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH14_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P03 saja.
-
-**Sambungan** · Dari SC04_SH13 · Potong pada jeda. Muat L05-D untuk cahaya baru. Jangan morph. Ke SC04_SH15 · Potong pada jeda. Muat L03-E untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_009, actual cue audio in/out 00:02:17.780 – 00:02:33.330; full exact cue: At home, he notices a strange change in the portrait: the mouth now seems cruel. He resolves to make amends. But the next day, Henry brings terrible news. Sibyl has died by suicide.
 - Intended phrase (not word-aligned): But the next day, Henry brings terrible news.
 - Planned picture slot 00:02:27.162 – 00:02:30.635 (3.473 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P03 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-D / P03 / HEN-C01.
 - Opening: Henry in home salon in morning light, sober expression, looks right at unseen Dorian.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P03 master, sole authority for Lord Henry Wotton facial identity and rendering style. Reference 2: approved face-free L05 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Lord Henry Wotton facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry in home salon in morning light, sober expression, looks right at unseen Dorian.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P03 master, sole authority for Lord Henry Wotton facial identity and rendering style.
+Reference 1: approved master, sole authority for Lord Henry Wotton facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved P03 master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie. No other visible face, no person in reflection.
 Henry in home salon in morning light, sober expression, looks right at unseen Dorian.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

@@ -1,34 +1,26 @@
 # RR_DG001_SC04_SH15 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC04_CL014 · SS · sedang · SC04-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_009 · 00:02:30.635 – 00:02:33.780 · 3.145 dtk rencana · L03-E · Tanpa kostum**
+CUE_009 · 00:02:30.635 → 00:02:33.780 · minta **4 dtk** · target bersih 3145 ms · cadangan trim 855 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L03 / kosong · L03-E · tanpa kostum hidup · L03. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC04_SH15 · 0–3145 ms · opening**
 
 > Sibyl has died by suicide.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, frontal · Empty theatre stage after performance, closed curtain, no human figure. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L03-E · tanpa kostum hidup · L03 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC04_SH16 · Dorian seated facing left toward unseen Henry, conflicted and still.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L03. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L03-E dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan L03 dengan master. Cek detail sebelum dan sesudah gerak kamera.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH15_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC04_SH14 · Potong pada jeda. Muat L03-E untuk cahaya baru. Jangan morph. Ke SC04_SH16 · Potong pada jeda. Muat L05-D untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_009, actual cue audio in/out 00:02:17.780 – 00:02:33.330; full exact cue: At home, he notices a strange change in the portrait: the mouth now seems cruel. He resolves to make amends. But the next day, Henry brings terrible news. Sibyl has died by suicide.
 - Intended phrase (not word-aligned): Sibyl has died by suicide.
 - Planned picture slot 00:02:30.635 – 00:02:33.780 (3.145 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: L03 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-E / no living face / N/A.
 - Opening: Empty theatre stage after performance, closed curtain, no human figure.
@@ -41,11 +33,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L03 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,21 +56,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Empty theatre stage after performance, closed curtain, no human figure.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, WS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Empty stage, subdued residual warm light, curtain closed, no new spotlight.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

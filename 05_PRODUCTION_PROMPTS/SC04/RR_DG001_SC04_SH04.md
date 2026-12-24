@@ -1,33 +1,25 @@
 # RR_DG001_SC04_SH04 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC04_CL004 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_007 · 00:01:49.653 – 00:01:52.200 · 2.547 dtk rencana · L03-B · SIB-C01**
+CUE_007 · 00:01:49.653 → 00:01:52.200 · minta **3 dtk** · target bersih 2547 ms · cadangan trim 453 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P04 / L03 · L03-B · SIB-C01 · P04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC04_SH04 · 0–2547 ms · opening**
 
 > They become engaged.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MCU, backstage · Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile. She holds the warm closed-lip smile and keeps her eyes on Dorian offscreen; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L03-B · SIB-C01 · P04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC04_SH05 · Basil seated in audience looking toward stage, blurred seat edge, concern beginning; Henry and Dorian are off crop.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P04. Reference Photo 2 = L03 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L03-B dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P04 terhadap SIB-C01 dan L03-B. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH04_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P04 saja.
-
-**Sambungan** · Dari SC04_SH03 · Potong pada jeda. Muat L03-B untuk cahaya baru. Jangan morph. Ke SC04_SH05 · Potong pada jeda. Muat L03-S untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_007, actual cue audio in/out 00:01:39.230 – 00:01:51.750; full exact cue: Dorian soon falls in love with Sibyl Vane, a young actress performing Shakespeare in a modest theatre. Onstage, she embodies all the beauty that art promises Dorian. They become engaged.
 - Intended phrase (not word-aligned): They become engaged.
 - Planned picture slot 00:01:49.653 – 00:01:52.200 (2.547 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P04 / L03; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-B / P04 / SIB-C01.
 - Opening: Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P04 master, sole authority for Sibyl Vane facial identity and rendering style. Reference 2: approved face-free L03 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest dusty rose dress with cream collar and long sleeves, modest offstage updo. No other visible face, no person in reflection.
 Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, backstage. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm side light from stage spill, dim backstage corridor, subdued crimson and wood; preserve costume and natural skin readability.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P04 master, sole authority for Sibyl Vane facial identity and rendering style.
+Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest dusty rose dress with cream collar and long sleeves, modest offstage updo. No other visible face, no person in reflection.
 Sibyl stands backstage in her modest dress, looking screen left toward unseen Dorian with a joyful, sincere closed-lip smile.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, backstage. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm side light from stage spill, dim backstage corridor, subdued crimson and wood; preserve costume and natural skin readability.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

@@ -1,34 +1,26 @@
 # RR_DG001_SC05_SH03 — INSERT
 
-## VideoExpress v4.2 · Insert benda
+**RR_DG001_SC05_CL003 · SS · sedang · SC05-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_011 · 00:03:02.413 – 00:03:05.609 · 3.196 dtk rencana · L05-A · Tanpa kostum**
+CUE_011 · 00:03:02.413 → 00:03:05.609 · minta **4 dtk** · target bersih 3196 ms · cadangan trim 804 ms. Isolasi detail dan posisi benda untuk cut VO.
+
+**Opening** · O03 / L05 · L05-A · tanpa kostum hidup · O03. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC05_SH03 · 0–3196 ms · opening**
 
 > Henry sends him a strange yellow book,
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, tabletop · A single mustard-yellow bound book on polished walnut desk, no readable lettering. A very slow, slight lateral camera slide; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L05-A · tanpa kostum hidup · O03 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC05_SH04 · Dorian seated at desk looking down toward an already open yellow book below crop, absorbed.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = O03. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L05-A dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan O03 dengan master. Cek detail sebelum dan sesudah gerak kamera.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC05_SH03_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O03 saja.
-
-**Sambungan** · Dari SC05_SH02 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph. Ke SC05_SH04 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): Henry sends him a strange yellow book,
 - Planned picture slot 00:03:02.413 – 00:03:05.609 (3.196 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O03 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: A single mustard-yellow bound book on polished walnut desk, no readable lettering.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O03 prop or environment plate, for geometry, material and style. Reference 2: approved face-free L05 plate.
+Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,32 +56,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. One small mustard-yellow cloth-bound book, plain cover without printed text.
 A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 
-[ENVIRONMENT AND COMPOSITION]
 The polished walnut desktop fills the background behind the single closed yellow book.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O03 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -112,21 +95,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. One small mustard-yellow cloth-bound book, plain cover without printed text.
 A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 
-[ENVIRONMENT AND COMPOSITION]
 The polished walnut desktop fills the background behind the single closed yellow book.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

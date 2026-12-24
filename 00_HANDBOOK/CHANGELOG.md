@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## V1.4 · 24 Desember 2026 · RR_DG001_REV_I2V_NATIVE_MULTISHOT_V4_3
+
+Kandidat menunggu approval dan merge aktivasi. Produser membuka aturan native cut untuk penyusunan kandidat. Laporan E01–E08 dan koreksi G/MS-A mendasari §07.10, kartu V4.3, manifest, QC dan [audit efisiensi](../04_STORYBOARD_SHOTLIST/AUDIT_V43.md). Validasi statis melalui validate_v43.py. Render, listening conform dan keputusan gate tetap terpisah.
+
 ## V1.3 — 23 December 2026 · RR_DG001_PAINTERLY_42
 
 Candidate pending producer approval and merge. SC03 revealed mixed rendering styles and unreliable native cuts. Add §§07.8–07.9, scene routes, 125 operator cards, painterly image and motion guidance and a shared-take pilot. Static review only for revised prompts. Preserve V1.2, all gates, cue times and source approvals.

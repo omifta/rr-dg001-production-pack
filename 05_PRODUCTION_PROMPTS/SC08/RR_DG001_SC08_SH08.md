@@ -1,34 +1,26 @@
 # RR_DG001_SC08_SH08 — INSERT
 
-## VideoExpress v4.2 · Insert kanvas
+**RR_DG001_SC08_CL008 · SS · tinggi · SC08-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_022 · 00:06:56.207 – 00:07:00.160 · 3.953 dtk rencana · L04-N · Tanpa kostum**
+CUE_022 · 00:06:56.207 → 00:07:00.160 · minta **5 dtk** · target bersih 3953 ms · cadangan trim 1047 ms. Kunci detail lukisan dan titik reveal.
+
+**Opening** · PS-04 / L04 · L04-N · tanpa kostum hidup · PS-04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC08_SH08 · 0–3953 ms · opening**
 
 > or the desire to feel virtuous.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MS, frontal · The approved PS-04 artwork stands in its fixed frame with the purple drape beside it. A very slow, slight camera pull back; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-N · tanpa kostum hidup · PS-04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC08_SH09 · Mirror with empty wallpaper reflection, polished surface; symbolic only.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = PS-04. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan dengan PS-04. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC08_SH08_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan PS-04 saja.
-
-**Sambungan** · Dari SC08_SH07 · Potong ke PS-04 saat perhatian beralih. Pertahankan arah cahaya dan bingkai. Ke SC08_SH09 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_022, actual cue audio in/out 00:06:41.560 – 00:06:59.710; full exact cue: When he returns to the locked room, he finds no restoration. Instead, the painted face seems to have acquired a new expression of hypocrisy. Dorian wonders whether his apparent kindness was motivated by vanity, curiosity, or the desire to feel virtuous.
 - Intended phrase (not word-aligned): or the desire to feel virtuous.
 - Planned picture slot 00:06:56.207 – 00:07:00.160 (3.953 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-04 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-04 artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free L04 environment plate. Preserve painting as an inanimate object.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free environment plate. Preserve painting as an inanimate object.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,32 +56,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
-The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
+The approved artwork stands in its fixed frame with the purple drape beside it.
 
-[ENVIRONMENT AND COMPOSITION]
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-04 artwork, sole authority for painted identity, pose, frame and canvas.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -112,21 +95,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
-The approved PS-04 artwork stands in its fixed frame with the purple drape beside it.
+The approved artwork stands in its fixed frame with the purple drape beside it.
 
-[ENVIRONMENT AND COMPOSITION]
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

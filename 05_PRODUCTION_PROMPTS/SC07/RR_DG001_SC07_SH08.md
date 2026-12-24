@@ -1,33 +1,25 @@
 # RR_DG001_SC07_SH08 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC07_CL007 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_019 · 00:05:58.323 – 00:06:02.140 · 3.817 dtk rencana · L08-D · Tanpa kostum**
+CUE_019 · 00:05:58.323 → 00:06:02.140 · minta **5 dtk** · target bersih 3817 ms · cadangan trim 1183 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L08 / kosong · L08-D · tanpa kostum hidup · L08. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC07_SH08 · 0–3817 ms · opening**
 
 > During a shooting party, a man is accidentally killed.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, eye level · Quiet wooded estate edge and distant lawn, no humans or weapons. Leaves stir lightly, no gunfire visuals; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L08-D · tanpa kostum hidup · L08 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC07_SH09 · Dorian looks down at unseen offscreen aftermath, stunned recognition, hands off crop.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L08. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L08-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC07_SH08_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC07_SH07 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC07_SH09 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_019, actual cue audio in/out 00:05:52.770 – 00:06:09.340; full exact cue: Dorian is terrified when he later believes he has seen James watching him at his country estate. During a shooting party, a man is accidentally killed. Dorian discovers that the dead man is James. His pursuer is gone, and he feels relieved.
 - Intended phrase (not word-aligned): During a shooting party, a man is accidentally killed.
 - Planned picture slot 00:05:58.323 – 00:06:02.140 (3.817 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: L08 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L08-D / no living face / N/A.
 - Opening: Quiet wooded estate edge and distant lawn, no humans or weapons.
@@ -40,11 +32,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L08 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,21 +55,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Quiet wooded estate edge and distant lawn, no humans or weapons.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Country estate. Stone terrace at edge of lawn, balustrade, woodland beyond. Keep terrace and woodland distinct but related. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, WS, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Soft overcast daylight, sage and grey-green grounds, subdued stone and natural shadows.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

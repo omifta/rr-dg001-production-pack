@@ -1,33 +1,25 @@
 # RR_DG001_SC06_SH03 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC06_CL002 · SS · sedang · SC06-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_015 · 00:04:25.721 – 00:04:30.245 · 4.524 dtk rencana · L04-N · Tanpa kostum**
+CUE_015 · 00:04:25.721 → 00:04:30.245 · minta **5 dtk** · target bersih 4524 ms · cadangan trim 476 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L04 / kosong · L04-N · tanpa kostum hidup · L04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC06_SH03 · 0–4524 ms · opening**
 
 > Dorian takes him upstairs and reveals the hidden portrait.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, upper landing · Upper landing and closed door, empty hallway; transition upstairs implied. Slow camera push toward doorway; no people appear.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-N · tanpa kostum hidup · L04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC06_SH04 · Aged portrait unveiled in fixed location, same PS-02 state; no post-crime damage.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L04. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC06_SH03_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC06_SH02 · Potong pada jeda. Muat L04-N untuk cahaya baru. Jangan morph. Ke SC06_SH04 · Potong ke PS-02 saat perhatian beralih. Pertahankan arah cahaya dan bingkai.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_015, actual cue audio in/out 00:04:16.960 – 00:04:38.430; full exact cue: On the eve of Dorian's thirty-eighth birthday, Basil confronts him about the disturbing stories circulating in London. Dorian takes him upstairs and reveals the hidden portrait. Basil recognises his own work beneath its terrible corruption. Horrified, he urges Dorian to repent.
 - Intended phrase (not word-aligned): Dorian takes him upstairs and reveals the hidden portrait.
 - Planned picture slot 00:04:25.721 – 00:04:30.245 (4.524 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: L04 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Upper landing and closed door, empty hallway; transition upstairs implied.
@@ -40,11 +32,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L04 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,21 +55,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Upper landing and closed door, empty hallway; transition upstairs implied.
 
-[ENVIRONMENT AND COMPOSITION]
 View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, WS, upper landing. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

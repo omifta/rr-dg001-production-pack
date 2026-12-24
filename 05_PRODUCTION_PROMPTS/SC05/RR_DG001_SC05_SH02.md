@@ -1,33 +1,25 @@
 # RR_DG001_SC05_SH02 — INSERT
 
-## VideoExpress v4.2 · Insert benda
+**RR_DG001_SC05_CL002 · SS · tinggi · SC05-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_011 · 00:02:59.445 – 00:03:02.413 · 2.968 dtk rencana · L04-N · Tanpa kostum**
+CUE_011 · 00:02:59.445 → 00:03:02.413 · minta **4 dtk** · target bersih 2968 ms · cadangan trim 1032 ms. Isolasi detail dan posisi benda untuk cut VO.
+
+**Opening** · O04 / L04 · L04-N · tanpa kostum hidup · O04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC05_SH02 · 0–2968 ms · opening**
 
 > at the top of his house.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, oblique · Closed door with brass lock, upper landing and dusty oak grain, no hand. Very slight camera push; door stays shut.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-N · tanpa kostum hidup · O04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC05_SH03 · A single mustard-yellow bound book on polished walnut desk, no readable lettering.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = O04. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC05_SH02_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O04 saja.
-
-**Sambungan** · Dari SC05_SH01 · Tinggalkan kanvas saat diam. Kembalikan ekspresi tokoh sesuai frasa tanpa animasi transformasi. Ke SC05_SH03 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_011, actual cue audio in/out 00:02:56.020 – 00:03:10.180; full exact cue: Dorian hides the painting in an old schoolroom at the top of his house. Henry sends him a strange yellow book, and its fascination with sensation and decadence helps shape the life Dorian chooses.
 - Intended phrase (not word-aligned): at the top of his house.
 - Planned picture slot 00:02:59.445 – 00:03:02.413 (2.968 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: O04 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Closed door with brass lock, upper landing and dusty oak grain, no hand.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O04 prop or environment plate, for geometry, material and style. Reference 2: approved face-free L04 plate.
+Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed door with brass lock, upper landing and dusty oak grain, no hand.
 
-[ENVIRONMENT AND COMPOSITION]
 View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O04 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed door with brass lock, upper landing and dusty oak grain, no hand.
 
-[ENVIRONMENT AND COMPOSITION]
 View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

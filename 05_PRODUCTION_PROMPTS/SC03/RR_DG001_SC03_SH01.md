@@ -1,33 +1,25 @@
 # RR_DG001_SC03_SH01 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC03_CL001 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_003 · 00:00:40.140 – 00:00:42.770 · 2.630 dtk rencana · L01-D · Tanpa kostum**
+CUE_003 · 00:00:40.140 → 00:00:42.770 · minta **3 dtk** · target bersih 2630 ms · cadangan trim 370 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L01 / kosong · L01-D · tanpa kostum hidup · L01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC03_SH01 · 0–2630 ms · opening**
 
 > In a London studio,
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, eye level · Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people. Light curtain moves gently; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L01-D · tanpa kostum hidup · L01 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC03_SH02 · Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L01. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Pastikan belakang kanvas menghadap kamera. Tolak L01 dengan figur pada kanvas. Kursi kosong kanan.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC03_SH01_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC02_SH05 · Ganti scene dengan cut di batas VO. Pilih anchor baru, tanpa relay. Ke SC03_SH02 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.1; B / MAIN / PRIMARY.
 - Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
 - Intended phrase (not word-aligned): In a London studio,
 - Planned picture slot 00:00:40.140 – 00:00:42.770 (2.630 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: L01 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people.
@@ -40,11 +32,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L01 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,21 +55,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, WS, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

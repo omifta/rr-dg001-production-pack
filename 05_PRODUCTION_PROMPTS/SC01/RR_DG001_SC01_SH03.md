@@ -1,34 +1,26 @@
 # RR_DG001_SC01_SH03 — INSERT
 
-## VideoExpress v4.2 · Insert kanvas
+**RR_DG001_SC01_CL003 · SS · tinggi · SC01-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_001 · 00:00:09.315 – 00:00:13.003 · 3.688 dtk rencana · L04-N · Tanpa kostum**
+CUE_001 · 00:00:09.315 → 00:00:13.003 · minta **4 dtk** · target bersih 3688 ms · cadangan trim 312 ms. Kunci detail lukisan dan titik reveal.
+
+**Opening** · PS-02 / L04 · L04-N · tanpa kostum hidup · PS-02. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC01_SH03 · 0–3688 ms · opening**
 
 > a portrait grows older, darker, and more cruel.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+ECU, frontal · Frontal ECU of the inanimate PS-02 painted face. Both eyes and mouth are readable, with canvas texture and a small framing margin. Move very slowly toward the stationary PS-02 face, preserving both painted eyes and mouth.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-N · tanpa kostum hidup · PS-02 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC01_SH04 · Dorian's clear youthful eyes and composed face, looking just off lens, no mirror in crop.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = PS-02. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan dengan PS-02. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC01_SH03_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan PS-02 saja.
-
-**Sambungan** · Dari SC01_SH02 · Potong ke PS-02 saat perhatian beralih. Pertahankan arah cahaya dan bingkai. Ke SC01_SH04 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser meminta SH03 menjadi I2V dan fokus gambar diperjelas; hasil render dan persetujuan footage masih pending.
 - Cue CUE_001, actual cue audio in/out 00:00:00.500 – 00:00:16.210; full exact cue: Imagine looking into a mirror and seeing the same young face for the rest of your life. Somewhere behind a locked door, a portrait grows older, darker, and more cruel. Would you still want that gift?
 - Intended phrase (not word-aligned): a portrait grows older, darker, and more cruel.
 - Planned picture slot 00:00:09.315 – 00:00:13.003 (3.688 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Slot 3.688 s masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-02 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Crop frontal ketat pada wajah lukisan PS-02; kedua mata dan mulut terbaca jelas, tekstur kanvas terlihat, dengan ruang kecil untuk push. Tidak ada wajah hidup.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-02 artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free L04 environment plate. Preserve painting as an inanimate object.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free environment plate. Preserve painting as an inanimate object.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,31 +56,24 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
-Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
-[ENVIRONMENT AND COMPOSITION]
-Tight insert of the PS-02 oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
+Tight insert of the oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-02 artwork, sole authority for painted identity, pose, frame and canvas.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,20 +94,15 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
-Exactly one inanimate painted figure: the same painted Dorian in the approved PS-02 state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
-[ENVIRONMENT AND COMPOSITION]
-Tight insert of the PS-02 oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
+Tight insert of the oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

@@ -1,33 +1,25 @@
 # RR_DG001_SC05_SH08 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC05_CL008 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_012 · 00:03:22.195 – 00:03:27.934 · 5.739 dtk rencana · L02-A · Tanpa kostum**
+CUE_012 · 00:03:22.195 → 00:03:27.934 · minta **7 dtk** · target bersih 5739 ms · cadangan trim 1261 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L02 / kosong · L02-A · tanpa kostum hidup · L02. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC05_SH08 · 0–5739 ms · opening**
 
 > Friendships end. Reputations collapse. People begin to associate his company with ruin.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, eye level · Empty aristocratic salon, two chairs separated by distance, one unoccupied place setting, no people. Slow camera push toward empty chairs; symbolic, no new event.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L02-A · tanpa kostum hidup · L02 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC05_SH09 · One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L02. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L02-A dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 7 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC05_SH08_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC05_SH07 · Potong pada jeda. Muat L02-A untuk cahaya baru. Jangan morph. Ke SC05_SH09 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_012, actual cue audio in/out 00:03:10.630 – 00:03:36.900; full exact cue: Years pass. He collects jewels, perfumes, and rare fabrics. His face remains youthful, but rumours gather around him. Friendships end. Reputations collapse. People begin to associate his company with ruin. Wilde leaves many of the scandals deliberately indistinct. The portrait, however, becomes increasingly aged and grotesque.
 - Intended phrase (not word-aligned): Friendships end. Reputations collapse. People begin to associate his company with ruin.
 - Planned picture slot 00:03:22.195 – 00:03:27.934 (5.739 s); conform using master audio.
-- Generator: Longer verified mode if available; otherwise 5 s + motivated stable hold or split after audio conform. Actual usable duration: NOT RENDERED.
 - Ref IDs: L02 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L02-A / no living face / N/A.
 - Opening: Empty aristocratic salon, two chairs separated by distance, one unoccupied place setting, no people.
@@ -40,11 +32,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L02 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,21 +55,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Empty aristocratic salon, two chairs separated by distance, one unoccupied place setting, no people.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, WS, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm side-window daylight with understated amber fill, refined emerald and antique gold, soft natural shadows.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

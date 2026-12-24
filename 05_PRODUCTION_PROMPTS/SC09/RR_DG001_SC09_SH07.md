@@ -1,34 +1,26 @@
 # RR_DG001_SC09_SH07 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC09_CL007 · SS · sedang · SC09-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_025 · 00:07:40.254 – 00:07:45.286 · 5.032 dtk rencana · L04-F · Tanpa kostum**
+CUE_025 · 00:07:40.254 → 00:07:45.286 · minta **6 dtk** · target bersih 5032 ms · cadangan trim 968 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L04 / kosong · L04-F · tanpa kostum hidup · L04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC09_SH07 · 0–5032 ms · opening**
 
 > On the floor lies a dead man, withered and scarcely recognisable.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, floor level · Empty strip of oak floor, chair leg and edge of dark cloth, unseen body outside crop, no injury. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-F · tanpa kostum hidup · L04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC09_SH08 · One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L04. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-F dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan L04 dengan master. Cek detail sebelum dan sesudah gerak kamera.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC09_SH07_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC09_SH06 · Tinggalkan kanvas saat diam. Kembalikan ekspresi tokoh sesuai frasa tanpa animasi transformasi. Ke SC09_SH08 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_025, actual cue audio in/out 00:07:31.550 – 00:07:58.750; full exact cue: When the servants finally enter, they find the portrait restored to the radiant beauty Basil originally painted. On the floor lies a dead man, withered and scarcely recognisable. Only his rings reveal that he is Dorian Gray. The outward marks of his hidden life return to him. Destroying the image has not destroyed the truth.
 - Intended phrase (not word-aligned): On the floor lies a dead man, withered and scarcely recognisable.
 - Planned picture slot 00:07:40.254 – 00:07:45.286 (5.032 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: L04 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-F / no living face / N/A.
 - Opening: Empty strip of oak floor, chair leg and edge of dark cloth, unseen body outside crop, no injury.
@@ -41,11 +33,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L04 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,21 +56,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Empty strip of oak floor, chair leg and edge of dark cloth, unseen body outside crop, no injury.
 
-[ENVIRONMENT AND COMPOSITION]
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, CU, floor level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

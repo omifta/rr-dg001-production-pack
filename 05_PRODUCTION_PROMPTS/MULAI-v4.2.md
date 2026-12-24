@@ -1,5 +1,7 @@
 # RR_DG001 · Operator VideoExpress v4.2
 
+Arsip. Untuk kartu saat ini buka [V4.3](MULAI-v4.3.md).
+
 **Jalur latihan, 23 Desember 2026.** Gunakan handbook V1.3 kandidat bersama baseline V1.2. Periksa registry sebelum menganggap aset resmi. Slot dan frasa di sini masih rencana. Kunci VO bahasa Inggris, 28 cue, 535,720 detik. Status latihan berbeda dari persetujuan produksi.
 
 ## Mulai praktik

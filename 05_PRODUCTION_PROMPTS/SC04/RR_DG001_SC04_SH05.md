@@ -1,33 +1,25 @@
 # RR_DG001_SC04_SH05 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC04_CL005 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_008 · 00:01:52.200 – 00:01:56.849 · 4.649 dtk rencana · L03-S · BAS-C01**
+CUE_008 · 00:01:52.200 → 00:01:56.849 · minta **5 dtk** · target bersih 4649 ms · cadangan trim 351 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P02 / L03 · L03-S · BAS-C01 · P02. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC04_SH05 · 0–4649 ms · opening**
 
 > But when he brings Basil and Henry to see her perform,
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MCU, audience · Basil seated in audience looking toward stage, blurred seat edge, concern beginning; Henry and Dorian are off crop. He glances toward the stage and holds; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L03-S · BAS-C01 · P02 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC04_SH06 · Sibyl stands center stage, same costume and light, expression distracted and uncertain.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P02. Reference Photo 2 = L03 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L03-S dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P02 terhadap BAS-C01 dan L03-S. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH05_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P02 saja.
-
-**Sambungan** · Dari SC04_SH04 · Potong pada jeda. Muat L03-S untuk cahaya baru. Jangan morph. Ke SC04_SH06 · Potong setelah reaksi menetap. Cocokkan garis pandang bila saling menatap, tanpa crossfade.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_008, actual cue audio in/out 00:01:52.200 – 00:02:17.330; full exact cue: But when he brings Basil and Henry to see her perform, something has changed. Sibyl is suddenly unconvincing onstage. Having experienced love herself, she no longer finds meaning in pretending to feel it. Dorian does not understand. Ashamed before his friends, he cruelly rejects her. Her humanity has interrupted the fantasy he wanted to possess.
 - Intended phrase (not word-aligned): But when he brings Basil and Henry to see her perform,
 - Planned picture slot 00:01:52.200 – 00:01:56.849 (4.649 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P02 / L03; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-S / P02 / BAS-C01.
 - Opening: Basil seated in audience looking toward stage, blurred seat edge, concern beginning; Henry and Dorian are off crop.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P02 master, sole authority for Basil Hallward facial identity and rendering style. Reference 2: approved face-free L03 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: deep brown artist’s coat, olive-black waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
 Basil seated in audience looking toward stage, blurred seat edge, concern beginning; Henry and Dorian are off crop.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, audience. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Dim reflected stage spill reaches the seated observer from ahead. Subdue the audience in crimson and muted gold. No direct footlight on the observer’s face.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P02 master, sole authority for Basil Hallward facial identity and rendering style.
+Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: deep brown artist’s coat, olive-black waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
 Basil seated in audience looking toward stage, blurred seat edge, concern beginning; Henry and Dorian are off crop.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, audience. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Dim reflected stage spill reaches the seated observer from ahead. Subdue the audience in crimson and muted gold. No direct footlight on the observer’s face.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

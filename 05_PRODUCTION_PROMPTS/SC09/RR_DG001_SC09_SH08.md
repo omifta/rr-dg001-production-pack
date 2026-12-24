@@ -1,34 +1,26 @@
 # RR_DG001_SC09_SH08 — INSERT
 
-## VideoExpress v4.2 · Insert benda
+**RR_DG001_SC09_CL008 · SS · tinggi · SC09-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_025 · 00:07:45.286 – 00:07:49.774 · 4.488 dtk rencana · L04-F · Tanpa kostum**
+CUE_025 · 00:07:45.286 → 00:07:49.774 · minta **5 dtk** · target bersih 4488 ms · cadangan trim 512 ms. Isolasi detail dan posisi benda untuk cut VO.
+
+**Opening** · O06 / L04 · L04-F · tanpa kostum hidup · O06. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC09_SH08 · 0–4488 ms · opening**
 
 > Only his rings reveal that he is Dorian Gray.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+ECU, floor level · One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-F · tanpa kostum hidup · O06 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC09_SH09 · Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = O06. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-F dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek tangan kanan, jari manis dan kelingking. Dilarang flip. Tangan kanan, batu hijau di jari manis, signet di kelingking. Jangan flip.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC09_SH08_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O06 saja.
-
-**Sambungan** · Dari SC09_SH07 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC09_SH09 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_025, actual cue audio in/out 00:07:31.550 – 00:07:58.750; full exact cue: When the servants finally enter, they find the portrait restored to the radiant beauty Basil originally painted. On the floor lies a dead man, withered and scarcely recognisable. Only his rings reveal that he is Dorian Gray. The outward marks of his hidden life return to him. Destroying the image has not destroyed the truth.
 - Intended phrase (not word-aligned): Only his rings reveal that he is Dorian Gray.
 - Planned picture slot 00:07:45.286 – 00:07:49.774 (4.488 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O06 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-F / no living face / N/A.
 - Opening: One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O06 prop or environment plate, for geometry, material and style. Reference 2: approved face-free L04 plate.
+Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,32 +56,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
 One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
 
-[ENVIRONMENT AND COMPOSITION]
 Only the sleeve edge and adjacent schoolroom floorboards surround the still aged hand.
 Horizontal 16:9 animated feature-film frame, ECU, floor level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O06 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -112,21 +95,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
 One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
 
-[ENVIRONMENT AND COMPOSITION]
 Only the sleeve edge and adjacent schoolroom floorboards surround the still aged hand.
 Horizontal 16:9 animated feature-film frame, ECU, floor level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

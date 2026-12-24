@@ -1,33 +1,25 @@
 # RR_DG001_SC09_SH09 — CHARACTER / REACTION
 
-## VideoExpress v4.2 · Single tokoh
+**RR_DG001_SC09_CL009 · SS · tinggi · SC09-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_025 · 00:07:49.774 – 00:07:54.534 · 4.760 dtk rencana · L04-F · SER-C01**
+CUE_025 · 00:07:49.774 → 00:07:54.534 · minta **6 dtk** · target bersih 4760 ms · cadangan trim 1240 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+
+**Opening** · P08 / L04 · L04-F · SER-C01 · P08. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC09_SH09 · 0–4760 ms · opening**
 
 > The outward marks of his hidden life return to him.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, doorway · Same servant in doorway, gaze down toward offscreen floor, deeply shocked. His face settles in recognition; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-F · SER-C01 · P08 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC09_SH10 · Restored youthful painted face, brushwork radiant against dim room.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = P08. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-F dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Cek awal P08 terhadap SER-C01 dan L04-F. Bandingkan arah mata serta mulut dengan frame keluar.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 6 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC09_SH09_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan P08 saja.
-
-**Sambungan** · Dari SC09_SH08 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC09_SH10 · Potong ke PS-00 saat perhatian beralih. Pertahankan arah cahaya dan bingkai.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_025, actual cue audio in/out 00:07:31.550 – 00:07:58.750; full exact cue: When the servants finally enter, they find the portrait restored to the radiant beauty Basil originally painted. On the floor lies a dead man, withered and scarcely recognisable. Only his rings reveal that he is Dorian Gray. The outward marks of his hidden life return to him. Destroying the image has not destroyed the truth.
 - Intended phrase (not word-aligned): The outward marks of his hidden life return to him.
 - Planned picture slot 00:07:49.774 – 00:07:54.534 (4.760 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: P08 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-F / P08 / SER-C01.
 - Opening: Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
@@ -40,11 +32,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P08 master, sole authority for house servant facial identity and rendering style. Reference 2: approved face-free L04 plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for house servant facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,32 +55,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: house servant; one original adult male servant, short neatly combed brown hair, restrained expression; generic discovery witness. Costume: plain black house-service livery, white shirt and dark tie. No other visible face, no person in reflection.
 Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
 
-[ENVIRONMENT AND COMPOSITION]
 At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, CU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved P08 master, sole authority for house servant facial identity and rendering style.
+Reference 1: approved master, sole authority for house servant facial identity and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -111,21 +94,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Tight close-up with minimal headroom, eyes and chin fully visible, outer shoulders cropped.
+Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one visible living human face: house servant; one original adult male servant, short neatly combed brown hair, restrained expression; generic discovery witness. Costume: plain black house-service livery, white shirt and dark tie. No other visible face, no person in reflection.
 Same servant in doorway, gaze down toward offscreen floor, deeply shocked.
 
-[ENVIRONMENT AND COMPOSITION]
 At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, CU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

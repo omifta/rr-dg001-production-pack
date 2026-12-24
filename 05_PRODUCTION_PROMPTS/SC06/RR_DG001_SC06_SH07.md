@@ -1,34 +1,26 @@
 # RR_DG001_SC06_SH07 — INSERT
 
-## VideoExpress v4.2 · Insert benda
+**RR_DG001_SC06_CL006 · SS · tinggi · SC06-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_016 · 00:04:42.378 – 00:04:46.590 · 4.212 dtk rencana · L04-N · Tanpa kostum**
+CUE_016 · 00:04:42.378 → 00:04:46.590 · minta **5 dtk** · target bersih 4212 ms · cadangan trim 788 ms. Isolasi detail dan posisi benda untuk cut VO.
+
+**Opening** · O04 / L04 · L04-N · tanpa kostum hidup · O04. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC06_SH07 · 0–4212 ms · opening**
 
 > He murders Basil, the friend who has finally seen the truth.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+MS, exterior corridor · Closed schoolroom door viewed from empty landing, no figures, no violence. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L04-N · tanpa kostum hidup · O04 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC06_SH08 · Alan seated left at Dorian's writing table, looking right at unseen Dorian, tense pale face.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = O04. Reference Photo 2 = L04 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L04-N dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan O04 dengan master. Cek detail sebelum dan sesudah gerak kamera.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC06_SH07_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O04 saja.
-
-**Sambungan** · Dari SC06_SH06 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi. Ke SC06_SH08 · Potong pada jeda. Muat L05-D untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_016, actual cue audio in/out 00:04:38.880 – 00:04:56.610; full exact cue: But Dorian turns his anger against the artist. He murders Basil, the friend who has finally seen the truth. He then blackmails a former friend, the scientist Alan Campbell, into disposing of the evidence. Another life is drawn into the consequences.
 - Intended phrase (not word-aligned): He murders Basil, the friend who has finally seen the truth.
 - Planned picture slot 00:04:42.378 – 00:04:46.590 (4.212 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O04 / L04; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L04-N / no living face / N/A.
 - Opening: Closed schoolroom door viewed from empty landing, no figures, no violence.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O04 prop or environment plate, for geometry, material and style. Reference 2: approved face-free L04 plate.
+Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,32 +56,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed schoolroom door viewed from empty landing, no figures, no violence.
 
-[ENVIRONMENT AND COMPOSITION]
 View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, MS, exterior corridor. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O04 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -112,21 +95,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. The closed dark oak door has one antique brass lock. Preserve the hinge side and escutcheon.
 Closed schoolroom door viewed from empty landing, no figures, no violence.
 
-[ENVIRONMENT AND COMPOSITION]
 View from the upper landing outside the closed oak door. Preserve the single brass lock, escutcheon, hinge side and adjacent corridor surfaces. The room beyond is hidden.
 Horizontal 16:9 animated feature-film frame, MS, exterior corridor. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. Keep the existing side light on the closed door.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

@@ -1,33 +1,25 @@
 # RR_DG001_SC04_SH01 — ESTABLISHING
 
-## VideoExpress v4.2 · Ruang
+**RR_DG001_SC04_CL001 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_007 · 00:01:39.230 – 00:01:42.475 · 3.245 dtk rencana · L03-S · Tanpa kostum**
+CUE_007 · 00:01:39.230 → 00:01:42.475 · minta **4 dtk** · target bersih 3245 ms · cadangan trim 755 ms. Pertahankan geografi ruang dan waktu transisi.
+
+**Opening** · L03 / kosong · L03-S · tanpa kostum hidup · L03. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC04_SH01 · 0–3245 ms · opening**
 
 > Dorian soon falls in love with Sibyl Vane,
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+WS, from rear auditorium · Small Victorian theatre, stage curtain and footlights, empty seats in foreground, no visible people. Curtain edges gently stir; locked camera.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L03-S · tanpa kostum hidup · L03 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC04_SH02 · Sibyl stands center stage in her modest romantic heroine costume, head slightly raised, with a poised closed-lip smile.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = L03. Kosongkan Reference Photo 2. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L03-S dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Periksa posisi benda, cahaya dan batas ruang kosong.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC04_SH01_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika sumber salah, perbaiki pilihan aset sebelum render.
-
-**Sambungan** · Dari SC03_SH16 · Ganti scene dengan cut di batas VO. Pilih anchor baru, tanpa relay. Ke SC04_SH02 · Potong saat gerak reda. Cek posisi benda dan arah cahaya pada kedua sisi.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.2; B / MAIN / PRIMARY.
 - Cue CUE_007, actual cue audio in/out 00:01:39.230 – 00:01:51.750; full exact cue: Dorian soon falls in love with Sibyl Vane, a young actress performing Shakespeare in a modest theatre. Onstage, she embodies all the beauty that art promises Dorian. They become engaged.
 - Intended phrase (not word-aligned): Dorian soon falls in love with Sibyl Vane,
 - Planned picture slot 00:01:39.230 – 00:01:42.475 (3.245 s); conform using master audio.
-- Generator: 5 s if mode available; trim to usable slot. Actual usable duration: NOT RENDERED.
 - Ref IDs: L03 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L03-S / no living face / N/A.
 - Opening: Small Victorian theatre, stage curtain and footlights, empty seats in foreground, no visible people.
@@ -40,11 +32,9 @@ Jika sumber salah, perbaiki pilihan aset sebelum render.
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved L03 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -65,21 +55,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Only the described room or exterior.
 Small Victorian theatre, stage curtain and footlights, empty seats in foreground, no visible people.
 
-[ENVIRONMENT AND COMPOSITION]
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, WS, from rear auditorium. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm period footlights illuminate the stage against subdued crimson and gold auditorium seating.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

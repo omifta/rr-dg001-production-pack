@@ -1,34 +1,26 @@
 # RR_DG001_SC10_SH09 — INSERT
 
-## VideoExpress v4.2 · Insert benda
+**RR_DG001_SC10_CL009 · SS · sedang · SC10-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_028 · 00:08:36.090 – 00:08:42.915 · 6.825 dtk rencana · L01-D · Tanpa kostum**
+CUE_028 · 00:08:36.090 → 00:08:42.915 · minta **8 dtk** · target bersih 6825 ms · cadangan trim 1175 ms. Isolasi detail dan posisi benda untuk cut VO.
+
+**Opening** · O11 / L01 · L01-D · tanpa kostum hidup · O11. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC10_SH09 · 0–6825 ms · opening**
 
 > If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+CU, tabletop · Plain period book and blank desk area for editorial recommendation text. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L01-D · tanpa kostum hidup · O11 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC10_SH10 · Youthful painted face, clear negative space for question overlay.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = O11. Reference Photo 2 = L01 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L01-D dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Sisakan ruang grafis. Tambahkan teks hanya di editor.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 8 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC10_SH09_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan O11 saja.
-
-**Sambungan** · Dari SC10_SH08 · Potong pada jeda. Muat L01-D untuk cahaya baru. Jangan morph. Ke SC10_SH10 · Potong ke PS-00 saat perhatian beralih. Pertahankan arah cahaya dan bingkai.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_028, actual cue audio in/out 00:08:36.090 – 00:08:54.220; full exact cue: If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel. And tell us: what would your own portrait reveal? For more great books, told through cinematic stories, subscribe to RecapsReads.
 - Intended phrase (not word-aligned): If you enjoy psychological fiction that challenges easy moral answers, read Wilde's original novel.
 - Planned picture slot 00:08:36.090 – 00:08:42.915 (6.825 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: O11 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L01-D / no living face / N/A.
 - Opening: Plain period book and blank desk area for editorial recommendation text.
@@ -42,11 +34,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O11 prop or environment plate, for geometry, material and style. Reference 2: approved face-free L01 plate.
+Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -67,32 +57,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Unlettered period cloth-bound book and cream paper; editorial text added in post.
 Plain period book and blank desk area for editorial recommendation text.
 
-[ENVIRONMENT AND COMPOSITION]
 Frame the book, cream paper and surrounding walnut desktop. Preserve clear space reserved for the editorial overlay.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved O11 prop or environment plate, for geometry, material and style.
+Reference 1: approved prop or environment plate, for geometry, material and style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -113,21 +96,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 No visible human face or figure. Unlettered period cloth-bound book and cream paper; editorial text added in post.
 Plain period book and blank desk area for editorial recommendation text.
 
-[ENVIRONMENT AND COMPOSITION]
 Frame the book, cream paper and surrounding walnut desktop. Preserve clear space reserved for the editorial overlay.
 Horizontal 16:9 animated feature-film frame, CU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 

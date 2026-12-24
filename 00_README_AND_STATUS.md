@@ -6,7 +6,7 @@
 
 [RRCH V1.3](00_HANDBOOK/RecapsReads_Production_Handbook_V1.3.md) · Kandidat uji. [V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) tetap berlaku hingga persetujuan produser dan merge V1.3. Arsip lama dan keputusan episode dipertahankan.
 
-Buka [Panduan operator v4.2](05_PRODUCTION_PROMPTS/MULAI-v4.2.md). Perubahan ini tidak mengesahkan aset, render, cut atau gate. [Studi sebelumnya](00_HANDBOOK/CASE_STUDIES/SC03_I2V_V4_VALIDATION.md).
+Buka [kandidat operator V4.3](05_PRODUCTION_PROMPTS/MULAI-v4.3.md) · [RRCH V1.4 kandidat](00_HANDBOOK/RecapsReads_Production_Handbook_V1.4.md) · [audit](04_STORYBOARD_SHOTLIST/AUDIT_V43.md). V1.2 tetap aktif sesuai status di atas. Arsip [Panduan operator v4.2](05_PRODUCTION_PROMPTS/MULAI-v4.2.md). Perubahan ini tidak mengesahkan aset, render, cut atau gate. [Studi sebelumnya](00_HANDBOOK/CASE_STUDIES/SC03_I2V_V4_VALIDATION.md).
 
 G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md) and [tracker](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv). Review cuts per scene with actual audio; no approval inferred from tracker existence. [Production tutorial](07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md) is an operator aid; the active handbook and current approvals govern if the tutorial snapshot differs.
 

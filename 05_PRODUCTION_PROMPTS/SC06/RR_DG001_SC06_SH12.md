@@ -1,34 +1,26 @@
 # RR_DG001_SC06_SH12 — INSERT
 
-## VideoExpress v4.2 · Insert kanvas
+**RR_DG001_SC06_CL011 · SS · tinggi · SC06-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-**CUE_017 · 00:05:00.654 – 00:05:04.248 · 3.594 dtk rencana · L05-A · Tanpa kostum**
+CUE_017 · 00:05:00.654 → 00:05:04.248 · minta **4 dtk** · target bersih 3594 ms · cadangan trim 406 ms. Kunci detail lukisan dan titik reveal.
+
+**Opening** · PS-01 / L05 · L05-A · tanpa kostum hidup · PS-01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+
+**RR_DG001_SC06_SH12 · 0–3594 ms · opening**
 
 > At first, it was a private warning.
 
-Jalankan single di bawah. Pakai ulang sumber yang sudah lolos jika aksi, sudut, durasi dan gaya persis cocok.
+ECU, frontal · Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
 
-### Langkah single
+**QC dan conform** · Cocokkan opening dengan L05-A · tanpa kostum hidup · PS-01 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC06_SH13 · Dorian alone, stands right looking toward portrait left in shadow, hands out of frame.
 
-1. Cek My Media → Recap Reads dan registry. Reference Photo = PS-01. Reference Photo 2 = L05 tanpa wajah, siluet atau pantulan manusia. Jika still adegan sudah lolos gaya dan framing, langsung ke I2V.
-2. Create with AI → Create Video From Prompt → Landscape 16:9 → Other → Use Creative mode ON. Matikan public gallery dan auto-enhance gambar. Use Consistent Character ON untuk memasang referensi tadi. Tempel GAMBAR ke Image Prompt → Create Image. Pilih still yang lolos.
-3. Bandingkan dengan L05-A dan master. Cek sapuan kuas, volume, tekstur matte, posisi dan arah cahaya. Tolak tampilan foto, plastik atau kartun. Bandingkan dengan PS-01. Tolak mata hidup, perubahan usia dan pergeseran cat. Pastikan tahap lukisan sesuai frasa VO.
-4. I2V · Aktifkan still terpilih langsung atau Use from Library → Images → Choose. Verifikasi thumbnail. Untuk still jadi, matikan Consistent Character jika tersedia. Jangan buat gambar lagi. Advanced Mode ON, auto-enhance video dan galeri publik OFF, Video Only ON. Manual Video Length 5 detik untuk single bila tersedia. Tempel GERAK ke Video and Audio Prompt → Create Video.
-5. My AI Videos → Details → Download. Cek awal, tengah, akhir dan enam frame di tiap sisi cut. Mute audio bawaan. Trim sesuai VO. Simpan take RR_DG001_SC06_SH12_T01 dan catat ID, fps, IN dan OUT. Bila gagal, satu retry terarah lalu review.
-
-Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alternatif dengan PS-01 saja.
-
-**Sambungan** · Dari SC06_SH11 · Potong pada jeda. Muat L05-A untuk cahaya baru. Jangan morph. Ke SC06_SH13 · Potong pada jeda. Muat L04-N untuk cahaya baru. Jangan morph.
-
-[Urutan scene](PANDUAN.md) · [Panduan semua scene](../MULAI-v4.2.md)
+**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
 
 ## OPERATOR ONLY — JANGAN DICOPAS
-- Kartu v4.2 · RRCH V1.3 kandidat, baseline V1.2. Asal prompt: RRCH V1.0 / Pack V0.4 / prompt V0.3; B / MAIN / PRIMARY.
 - Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
 - Cue CUE_017, actual cue audio in/out 00:04:57.060 – 00:05:25.270; full exact cue: Notice how the portrait's role has changed. At first, it was a private warning. Now, it is something Dorian is prepared to destroy other people to protect. Basil's appeal offers a way out through confession and responsibility. Dorian chooses concealment instead. The painting has not made that choice for him. Nor has it removed the pain his actions inflict on others.
 - Intended phrase (not word-aligned): At first, it was a private warning.
 - Planned picture slot 00:05:00.654 – 00:05:04.248 (3.594 s); conform using master audio.
-- Generator: I2V; pilih durasi yang tersedia setidaknya sepanjang slot hasil conform, dengan handle bila memungkinkan. Waktu slot masih rencana; actual usable duration: NOT RENDERED.
 - Ref IDs: PS-01 / L05; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
 - RR-S01 V1.2 / L05-A / no living face / N/A.
 - Opening: Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change.
@@ -41,11 +33,9 @@ Jika referensi kedua merusak hasil, lepaskan foto kedua dan pakai GAMBAR alterna
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-01 artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free L05 environment plate. Preserve painting as an inanimate object.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas. Reference 2: approved face-free environment plate. Preserve painting as an inanimate object.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -66,32 +56,25 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same youthful oil portrait with subtle cruelty in mouth, no aged skin. No visible living human figure. No additional portrait or reflected face.
-Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change.
+Earlier mouth crop, explicit editorial recall, not chronological state change.
 
-[ENVIRONMENT AND COMPOSITION]
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Operator: use only Ref 1; never attach the second reference.
+Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-[REFERENCE AUTHORITY — HIGHEST PRIORITY]
-Reference 1: approved PS-01 artwork, sole authority for painted identity, pose, frame and canvas.
+Reference 1: approved artwork, sole authority for painted identity, pose, frame and canvas.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
-[RECAPSREADS VISUAL STYLE DNA — RR-S01 V1.2]
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
 human anatomy appropriate to each character's age, mature artistic
@@ -112,21 +95,16 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-[PAINTERLY 3D FINISH]
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-[VISIBLE SUBJECT AND OPENING STATE]
 Exactly one inanimate painted figure, same youthful oil portrait with subtle cruelty in mouth, no aged skin. No visible living human figure. No additional portrait or reflected face.
-Earlier PS-01 mouth crop, explicit editorial recall, not chronological state change.
+Earlier mouth crop, explicit editorial recall, not chronological state change.
 
-[ENVIRONMENT AND COMPOSITION]
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
 Horizontal 16:9 animated feature-film frame, ECU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
-[LIGHT AND COLOR]
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-[RESTRICTIONS]
 Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
 ```
 
@@ -135,7 +113,7 @@ Compare face and style to master; verify visible count, period costume, props an
 
 ## GENERATE VIDEO — COPY-PASTE
 ```text
-Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. This is an editorial recall of the earlier PS-01 state, not a new chronological change; use the approved earlier image. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
+Start on the exact approved image. One continuous painterly 3D animated shot. Hold briefly, then make a very slow, slight forward camera push while keeping the established subject clear and preserving the opening axis. The portrait is inanimate. Its painted eyes, mouth, expression, canvas, frame and artwork remain fixed; no blinking, breathing, morphing, aging or facial movement. This is an editorial recall of the earlier state, not a new chronological change; use the approved earlier image. Preserve identity, painterly style, light and geometry. Settle and hold. No new subjects, cuts, speech, music or text.
 ```
 
 ## VIDEO QC & HANDOFF — OPERATOR ONLY

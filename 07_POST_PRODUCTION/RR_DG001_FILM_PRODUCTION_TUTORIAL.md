@@ -4,6 +4,8 @@
 
 Manual kerja untuk *The Picture of Dorian Gray*, novel revisi 1891 karya Oscar Wilde. Status sumber adalah snapshot `main` pada merge PR #2 (`b98773f`); periksa keputusan produser terbaru sebelum produksi. Manual ini tidak menyetujui aset, cut, hak, atau gate. Jika instruksi bertentangan, ikuti [AGENTS.md](../AGENTS.md) dan minta keputusan produser; jangan mendesain ulang diam-diam.
 
+**Pembaruan kandidat V4.4** · Untuk SC03 gunakan [tutorial mandiri](../05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md) dan [manifest](../04_STORYBOARD_SHOTLIST/GENERATION_CLIPS.csv) untuk slot, durasi dan prompt. Tabel M/S di bawah merekam baseline. Simpan still sebelum I2V. Mute sumber dan hanya gunakan Foley terpisah setelah [review](SOUND_DESIGN_BIBLE.md).
+
 ## Bab 01 — Gambaran produksi
 
 HCBS adalah ringkasan dan analisis sinematik dengan narasi asli bahasa Inggris, acting diam tanpa dialog karakter, dan gambar 16:9. **Audio First** berarti narasi yang sudah disetujui menjadi landasan durasi dan makna; gambar mengikuti audio, bukan sebaliknya. `M` adalah kandidat image-to-video (I2V), `S` adalah still untuk editor. Rencana berisi 125 kandidat M dengan fallback still editorial (V0.4 historis: 78 M dan 47 S), 28 cue, 10 scene, sepanjang 535.720 detik. Angka ini rencana, bukan hasil conform atau pengukuran audio baru.
@@ -201,7 +203,7 @@ Jumlah, cue, durasi dan referensi berikut diturunkan dari shot list; **durasi ad
 ### Urutan kerja dan risiko scene
 
 - **SC02:** title, author, tanggal dan spoiler ditambahkan di editor; pastikan teks sesuai script, bukan tulisan hasil AI. P01/PS-00 dan room/props harus tersedia untuk shot terkait. Cocokkan referensi visual per insert.
-- **SC03:** bangun studio L01-D, P01/P02/P03, PS-00 dan alat artis; perhatikan eyeline studio, costume dan portrait pristine. O12 adalah usulan visual: selesaikan persetujuannya sebelum dipakai.
+- **SC03:** bangun studio L01-D, P01/P02/P03, PS-00 dan alat artis; perhatikan eyeline studio, costume dan portrait pristine. Konsep O12 sudah tercatat di REV_007A. Verifikasi berkas dan approval sebelum dipakai.
 - **SC04:** P04 dan P01/P02/P03; bedakan SIB-C01 offstage dan SIB-C02 stage, arah pandang penonton/panggung dan L03-S/B/E. Pertama kali PS-01 muncul; lokasi dan chronology harus sesuai keputusan produser. Perlakukan peristiwa sensitif secara non-grafis.
 - **SC05:** schoolroom, salon dan tahun tersembunyi; jaga Dorian muda, PS-01/PS-02, O03/O04/O06/O07 dan state prop. Relokasi lukisan harus terbaca tanpa tampil di dua ruangan sekaligus; perubahan pertama terjadi di L05 sebelum relokasi ke L04.
 - **SC06:** P01/P02/P06 dan portrait PS-02/PS-03; cek urutan sebelum/sesudah Basil, keputusan lokasi Alan serta kesinambungan pintu, cahaya dan arah pandang. Hindari aksi/kekerasan grafis; catat perbedaan sumber untuk produser.

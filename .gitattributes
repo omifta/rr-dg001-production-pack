@@ -1,0 +1,2 @@
+# The render log retains its UTF-8 BOM and CRLF records.
+06_RENDER_QC/RENDER_LOG.csv whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

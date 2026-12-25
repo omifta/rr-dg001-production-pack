@@ -1,40 +1,31 @@
-# RR_DG001_SC03_SH15 — INSERT
+# RR_DG001_SC03_SH15 · V4.4 kandidat
 
-**RR_DG001_SC03_CL014 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
+[Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
-CUE_006 · 00:01:30.650 → 00:01:33.582 · minta **4 dtk** · target bersih 2932 ms · cadangan trim 1068 ms. Isolasi detail dan posisi benda untuk cut VO.
+**Sebelum I2V** · Verifikasi master dan persetujuan opening. Simpan still, cek gambar aktif, matikan kedua auto-enhance. Lewati generasi bila memakai ulang sumber.
 
-**Opening** · O12 / L01 · L01-D · tanpa kostum hidup · O12. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+### SH15 · Mawar kembali
 
-**RR_DG001_SC03_SH15 · 0–2932 ms · opening**
+**RR_DG001_SC03_SH15** · CUE_006 · metode B · Alihkan perhatian dari sihir ke waktu dan kefanaan.
 
 > The first danger is not magic.
 
-CU, oblique · Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people. A very slow, slight forward camera push; subject and all depicted states remain unchanged.
+PRIMARY · RR_DG001_SC03_CL014 · SS · minta **4 dtk** · pakai **2932 ms**.
 
-**QC dan conform** · Cocokkan opening dengan L01-D · tanpa kostum hidup · O12 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC03_SH16 · Dorian in studio right with soft window light, looking down in contemplation.
+- Absolut IN → OUT · 00:01:30.650 → 00:01:33.582
+- Lokal IN → OUT · 00:00:50.510 → 00:00:53.442
+- Slot 1 **O12** · slot 2 kosong · cocokkan dengan L01 dan L01-D secara visual.
+- **Opening diterima** · Sudut rendah miring, mawar segar kiri dan layu kanan. Cocokkan jarak, warna, batang dan arah cahaya dengan SH08.
+- **Tolak** · Urutan tertukar, perubahan kelayuan, kontras melonjak atau bunga bertambah.
+- **Gerak, akhir dan transisi** · Kamera maju sedikit lalu berhenti. Bunga tetap diam. Cut ke pandangan turun SH16.
+- **Pemulihan** · Bila posisi berubah, gunakan kembali still SH08 approved dengan crop lain dan dorongan halus di editor setelah review.
+- **Bukti sesi VE2512-15** · THUMBNAIL CONFIRMED. B menjaga urutan. Cahaya dilaporkan lebih tegas dari SH08. QC gerak, suara dan keputusan produser masih tertunda.
+- **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
-**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
+#### IMAGE PROMPT
 
-## OPERATOR ONLY — JANGAN DICOPAS
-- Revisi 12 Desember 2026: produser mengotorisasi I2V untuk shot yang semula POST STILL; aset, footage, dan cut tetap memerlukan review.
-- Cue CUE_006, actual cue audio in/out 00:01:30.650 – 00:01:37.830; full exact cue: The first danger is not magic. It is the belief that growing older makes a life less valuable.
-- Intended phrase (not word-aligned): The first danger is not magic.
-- Planned picture slot 00:01:30.650 – 00:01:33.582 (2.932 s); conform using master audio.
-- Ref IDs: O12 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
-- RR-S01 V1.2 / L01-D / no living face / N/A.
-- Opening: Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
-- Action and endpoint: A very slow, slight forward camera push; subject and all depicted states remain unchanged. Settle and hold a clean edit point.
-- Camera: CU, oblique; Very slow, slight forward camera push; narration only, silent performance.
-- Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Symbolic/recall, not literal chronological change.
-- Dependencies: O12 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
-- Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: Bila I2V gagal, lakukan satu targeted retry. Jika tetap gagal, gunakan approved opening still dengan crop konservatif setelah review; jangan ubah state atau menambah aksi.
-
-## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved prop or environment plate, for geometry, material and style. Reference 2: approved face-free plate.
-Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+Use Reference 1 to preserve the exact rose pair, placement and painted finish.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -56,69 +47,11 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
-
-No visible human face or figure. One fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action.
-Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
-
-The two roses rest side by side on the studio tabletop. Keep their stems, petals and arrangement fixed.
-Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
-
-Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
-
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
+Low oblique close-up of two roses on dark walnut. Fresh rose left, wilted rose right, stems toward upper right. Keep the exact positions, colors, stems, petals and states. No vase, people or other flowers. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
-## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
-```text
-Reference 1: approved prop or environment plate, for geometry, material and style.
-Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+#### VIDEO PROMPT
 
-Premium cinematic painterly stylized realism.
-Sophisticated three-dimensional animated storytelling with believable
-human anatomy appropriate to each character's age, mature artistic
-design and subtle facial stylization. Natural facial proportions,
-moderately sized expressive eyes, subtle asymmetry and emotionally
-authentic expressions.
-Organic artistic skin shading, delicate surface variation and visible
-brush-like treatment on hair, skin, fabric and environmental materials.
-Sculpted painterly hair, rich tactile fabrics, dimensional forms and
-handcrafted artistic rendering throughout the entire world.
-A balanced fusion of cinematic realism, painterly digital art and
-sophisticated 3D animation. Physically inspired cinematic lighting,
-atmospheric depth, soft natural shadows, controlled highlights and
-refined color grading. Preserve the approved degree of stylization
-under every camera angle, expression and lighting condition.
-Not photorealistic live-action, photographic skin or photographic
-backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
-doll-like faces, oversized eyes or heads, glossy plastic rendering,
-excessive beauty retouching or flat 2D illustration.
-
-Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
-
-No visible human face or figure. One fresh rose and one wilted rose side by side, fixed stems and petals, metaphor not literal story action.
-Wilted and fresh roses side by side; the same symbolic arrangement as earlier, frame excludes people.
-
-The two roses rest side by side on the studio tabletop. Keep their stems, petals and arrangement fixed.
-Horizontal 16:9 animated feature-film frame, CU, oblique. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
-
-Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
-
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
-```
-
-## IMAGE QC — OPERATOR ONLY
-Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
-
-## GENERATE VIDEO — COPY-PASTE
 ```text
 Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. The camera makes a small slow forward push and comes to rest. The two roses stay completely unchanged in shape, spacing and freshness. No people enter. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
-
-## VIDEO QC & HANDOFF — OPERATOR ONLY
-- Actual trim / usable duration: NOT RENDERED
-- Check opening, middle and closing, full motion, face, painterly style, scale, camera, environment, contact, native audio and cut boundary.
-- Actual endpoint / LCF filename and timestamp: NOT RENDERED
-- QC PASS / AMBER / REJECT: NOT TESTED
-- Next shot: check actual edit continuity, never assume planned state is achieved.

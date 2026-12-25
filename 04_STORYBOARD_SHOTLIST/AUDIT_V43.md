@@ -1,5 +1,7 @@
 # Audit dan efisiensi V4.3
 
+> Arsip pada `1c13654`. Hitungan dan kelayakan CL003 di bawah berlaku untuk V4.3. Manifest kerja dan validator telah beralih ke [V4.4 kandidat](AUDIT_V44.md).
+
 Baseline 7c02334 · 10 scene, 28 cue, 125 shot, 535,720 detik. V4.2 menamai beberapa beat terkunci MS-A, memakai framing sangat rapat dan menawarkan 8 detik untuk 8,101 detik. Kartu V4.3 membedakan cut kamera dari beat, memberi ruang di sekitar wajah dan mengalokasikan handle terpisah. Panduan lama mencampur durasi single dan sumber bersama. [Manifest](GENERATION_CLIPS.csv) memisahkan primer dan pemulihan.
 
 ## PR15 review fix 01 · 24 Desember 2026

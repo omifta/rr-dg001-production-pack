@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## V4.4 kandidat · 25 Desember 2026 · RR_DG001_REV_SC03_FIELD_TEST_V4_4
+
+[Uji lapangan](../06_RENDER_QC/SC03-FIELD-20261225.md) menunjukkan drift identitas pada CL003, kegagalan render dan risiko geometri. Perbarui RRCH V1.4 kandidat §07.11, panduan, kartu, [tutorial](../05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md), QC Foley dan manifest. [Audit V4.4](../04_STORYBOARD_SHOTLIST/AUDIT_V44.md) menjelaskan hitungan dan validasi statis. Menunggu review produser, verifikasi master, gerak, audio dan conform. RRCH V1.2 tetap aktif.
+
 ## V1.4 · 24 Desember 2026 · RR_DG001_REV_I2V_NATIVE_MULTISHOT_V4_3
 
 Kandidat menunggu approval dan merge aktivasi. Produser membuka aturan native cut untuk penyusunan kandidat. Laporan E01–E08 dan koreksi G/MS-A mendasari §07.10, kartu V4.3, manifest, QC dan [audit efisiensi](../04_STORYBOARD_SHOTLIST/AUDIT_V43.md). Validasi statis melalui validate_v43.py. Render, listening conform dan keputusan gate tetap terpisah.

@@ -1,39 +1,31 @@
-# RR_DG001_SC03_SH01 — ESTABLISHING
+# RR_DG001_SC03_SH01 · V4.4 kandidat
 
-**RR_DG001_SC03_CL001 · SS · sedang · mandiri** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
+[Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
-CUE_003 · 00:00:40.140 → 00:00:42.770 · minta **3 dtk** · target bersih 2630 ms · cadangan trim 370 ms. Pertahankan geografi ruang dan waktu transisi.
+**Sebelum I2V** · Verifikasi master dan persetujuan opening. Simpan still, cek gambar aktif, matikan kedua auto-enhance. Lewati generasi bila memakai ulang sumber.
 
-**Opening** · L01 / kosong · L01-D · tanpa kostum hidup · L01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+### SH01 · Ruang kerja Basil
 
-**RR_DG001_SC03_SH01 · 0–2630 ms · opening**
+**RR_DG001_SC03_SH01** · CUE_003 · metode B · Kenalkan studio sebelum pelukis muncul.
 
 > In a London studio,
 
-WS, eye level · Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people. Light curtain moves gently; locked camera.
+PRIMARY · RR_DG001_SC03_CL001 · SS · minta **3 dtk** · pakai **2630 ms**.
 
-**QC dan conform** · Cocokkan opening dengan L01-D · tanpa kostum hidup · L01 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC03_SH02 · Basil looks screen right beside the fixed easel. The canvas stands obliquely, showing a narrow area of its painted front while concealing the portrait sitter’s identity. His hand and wrist are visible, holding the brush with its bristles already touching that front surface.
+- Absolut IN → OUT · 00:00:40.140 → 00:00:42.770
+- Lokal IN → OUT · 00:00:00.000 → 00:00:02.630
+- Slot 1 **L01** · slot 2 kosong · cocokkan dengan L01 dan L01-D secara visual.
+- **Opening diterima** · Bidang lebar kosong, jendela dan tirai tipis kiri, easel tengah-kiri sesuai L01, rangka kayu, palang dan kain belakang nyata, kursi kanan.
+- **Tolak** · Bidang putih bagian depan, potret terlihat, easel berputar, membesar atau bergeser, perabot pindah.
+- **Gerak, akhir dan transisi** · Kamera terkunci. Tepi tirai bergerak sekali lalu tenang. Cut langsung ke sisi pelukis di SH02 tanpa memutar easel atau mewariskan frame terakhir.
+- **Pemulihan** · Bandingkan skala dengan L01. Jika ruang berubah, gunakan still terkoreksi yang disetujui.
+- **Bukti sesi VE2512-01** · THUMBNAIL CONFIRMED. Bandingkan dahulu SH01 IMG V02 dan CL001 V01 milik produser bila tersedia. Uji ulang menggeser easel. QC gerak, suara dan keputusan produser masih tertunda.
+- **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
-**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
+#### IMAGE PROMPT
 
-## OPERATOR ONLY — JANGAN DICOPAS
-- Cue CUE_003, actual cue audio in/out 00:00:40.140 – 00:00:58.280; full exact cue: In a London studio, Basil Hallward paints Dorian Gray, a beautiful, inexperienced young man who fascinates him. The painter has invested more of himself in the portrait than he is willing to admit. Then Lord Henry Wotton enters Dorian's life.
-- Intended phrase (not word-aligned): In a London studio,
-- Planned picture slot 00:00:40.140 – 00:00:42.770 (2.630 s); conform using master audio.
-- Ref IDs: L01 / N/A; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
-- RR-S01 V1.2 / L01-D / no living face / N/A.
-- Opening: Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people.
-- Action and endpoint: Light curtain moves gently; locked camera. Hold final described state; no subsequent action
-- Camera: WS, eye level; Locked camera; narration only, silent performance.
-- Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
-- Dependencies: L01 approved; look anchor L01-D approved; actual filename registered
-- Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: If motion fails, retain the approved opening still with a subtle editorial crop or hold where the narration supports it; otherwise generate a clean alternate single/insert from the same approved anchors. One targeted retry, then reroute.
-
-## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved prop or environment plate, for geometry, material and style.
-Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+Use Reference 1 to preserve the exact studio layout, materials and easel orientation.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -55,30 +47,11 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Cinematic painterly 3D animated feature frame. Dimensional architecture, hand-painted texture on surfaces, soft atmospheric depth and restrained edges. Keep the physical layout fixed.
-
-No visible human face or figure. Only the described room or exterior.
-Artist studio, easel with canvas rear facing camera, tall window left, empty chair right, no people.
-
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, WS, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
-
-Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
-
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
+Empty wide eye-level view. Keep the established easel center-left at its exact angle and scale. Show only the rear of its stretched canvas with exposed wooden stretcher bars, cross brace and recessed beige fabric backing. The painted front faces away. Thin sheer ivory curtains hang beside the tall left window. Keep the empty green chair right and walnut table at rear. No white front, portrait, people, reflections or furniture changes. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
-## IMAGE QC — OPERATOR ONLY
-Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
+#### VIDEO PROMPT
 
-## GENERATE VIDEO — COPY-PASTE
 ```text
 Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. Only the curtain edge stirs gently once, then settles. The empty chair, easel and canvas back remain fixed. Nobody enters. Preserve identity, painterly style, lighting and background. No speech, music, text or cuts.
 ```
-
-## VIDEO QC & HANDOFF — OPERATOR ONLY
-- Actual trim / usable duration: NOT RENDERED
-- Check opening, middle and closing, full motion, face, painterly style, scale, camera, environment, contact, native audio and cut boundary.
-- Actual endpoint / LCF filename and timestamp: NOT RENDERED
-- QC PASS / AMBER / REJECT: NOT TESTED
-- Next shot: check actual edit continuity, never assume planned state is achieved.

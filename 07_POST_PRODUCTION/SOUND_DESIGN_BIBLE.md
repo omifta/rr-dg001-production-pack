@@ -10,6 +10,12 @@ Read [AGENTS](../AGENTS.md), [RRCH V1.1 §10](../00_HANDBOOK/RecapsReads_Product
 
 Narration tells the story; visuals reveal the world; music reveals emotion; silence gives it meaning. Gothic psychological tragedy, aristocratic elegance and cumulative moral decay. Music supports the narrator, never competes with him. Preserve selected RR-N01 Sadaltager VO, cue offsets, script, RR-S01 style and shot order. Mute every native I2V audio track in edit; if the image visibly contains unwanted speech, apply existing visual QC, not merely mute. No synthetic character dialogue. Use restrained non-graphic sound design; no sensational stingers, graphic reenactment sounds or literal screams for the ending. Do not add sounds for actions not present in footage.
 
+### Kandidat V4.4 · Foley dari video
+
+Gunakan Video Only (No Sound) dan biarkan track asli dimute saat edit. Keberadaan audio sendiri tidak menggugurkan visual. Solo berkas mentah untuk memeriksa bunyi kuas, kain, langkah kaki, gesekan perabot atau lingkungan yang sesuai aksi. Tolak dialog, musik tak direncanakan, suara buatan, noise mengganggu dan bunyi yang tidak cocok. Periksa kontak per frame, kewajaran, noise, clipping, kesinambungan antarklip, kejelasan narasi dan mix akhir. Pada SH02 pastikan gesekan berhenti saat kuas berhenti. Suara V02-A baru dilaporkan.
+
+Hanya setelah pemeriksaan hak dan persetujuan produser, ekstrak bagian bersih ke track Foley terpisah. Jangan gandakan dengan efek perpustakaan. Pertahankan kontrol independen VO, ambience dan mix. Catat ID take, rentang, hasil QC, keputusan dan alasan di notes RENDER_LOG sebagai Foley opsional. Bila ragu, biarkan hening.
+
 ## 2. Sonic DNA and audio architecture
 
 Intimate, acoustic, late-Victorian-inspired neo-classical chamber palette (not a claim of historical musical authenticity): felt piano, warm cello, restrained viola, sparse sustained low strings. Slow or unmetered phrasing, simple motifs, gentle dynamics, controlled reverb and no busy lead instrument. No vocals, choral lyrics, epic percussion, trailer hits, horror clichés or modern electronic beats. Beauty before corruption; darkness comes from reduced melody, harmonic tension and negative space, not increasingly loud music.

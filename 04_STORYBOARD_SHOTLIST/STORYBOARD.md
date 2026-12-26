@@ -57,6 +57,8 @@ Picture: 00:00:17.610–00:00:40.140 | 5 shots | 5 I2V candidates
 
 ## SC03 — The wish
 
+[Kandidat V4.4](../05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) · Panel, aset dan waktu di bawah tetap baseline. Slot aktual mengikuti manifest. SH01 menampilkan palang belakang dan tirai tipis. Cut ke sisi cat SH02 dengan P02 tunggal dan O08 sebagai pembanding. Pisahkan SH03–04. Henry melihat kanan, Dorian kiri. Pertahankan mawar segar kiri dan layu kanan SH08/15. Reveal PS-00 SH10. SH11–12 memakai satu CL011 di depan dinding polos. Utamakan crop SH10 untuk SH13. SH14 serius menuju pandangan turun SH16 melalui insert.
+
 Picture: 00:00:40.140–00:01:39.230 | 16 shots | 16 I2V candidates
 
 ### SC03_SH01 · 00:00:40.140 → 00:00:42.770

@@ -1,5 +1,7 @@
 # G4 timing, capabilities and operating limits
 
+**Kandidat V4.4** · [Manifest](GENERATION_CLIPS.csv) mengatur slot dan detik permintaan. SHOT_LIST dan SCENE_SUMMARY menyimpan baseline kandidat. Batas workflow dua referensi per tahap dan 3–10 detik manual mengikuti sesi, periksa mode sebelum render. Nilai 0 untuk CROP berarti tanpa I2V. [Bukti SC03](../06_RENDER_QC/SC03-FIELD-20261225.md) mencatat 18 permintaan eksperimen. Catatan publik dan anggaran di bawah bersifat historis.
+
 ## Timing authority
 Production manifest reports 00:08:55.720 (535.720 s), 24 kHz, 12,857,280 frames. 28 cue-level in/out offsets are carried unchanged. REV_007 verified all 28 cue PCM payloads against the local master at their cue-sheet offsets. Cue-to-shot phrase divisions are exact text slices, not measured speech timestamps. Internal boundaries use a weighted word-count allocation (55% phrase word share, 45% equal shot share), then rounding to milliseconds. First shot includes 0.5 s head; last shot of each cue covers following gap; last shot includes 1.5 s tail. All picture slots cover 0–535.720 with no gaps or overlaps. Re-conform cuts while listening to the master in the editor, especially intra-cue splits, then snap picture cuts to dominant source fps; do not alter narration audio.
 

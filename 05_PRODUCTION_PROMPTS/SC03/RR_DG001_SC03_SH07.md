@@ -1,39 +1,31 @@
-# RR_DG001_SC03_SH07 — CHARACTER / REACTION
+# RR_DG001_SC03_SH07 · V4.4 kandidat
 
-**RR_DG001_SC03_CL007 · SS · sedang · SC03-HY01** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
+[Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
-CUE_004 · 00:01:01.541 → 00:01:05.839 · minta **5 dtk** · target bersih 4298 ms · cadangan trim 702 ms. Jaga ekspresi dan satu identitas tanpa tokoh baru.
+**Sebelum I2V** · Verifikasi master dan persetujuan opening. Simpan still, cek gambar aktif, matikan kedua auto-enhance. Lewati generasi bila memakai ulang sumber.
 
-**Opening** · P01 / L01 · L01-D · DOR-C01 · P01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
+### SH07 · Dorian mendengarkan
 
-**RR_DG001_SC03_SH07 · 0–4298 ms · opening**
+**RR_DG001_SC03_SH07** · CUE_004 · metode B · Buat penonton melihat gagasan Henry mulai memikat Dorian.
 
 > youth sound like the most precious thing a person can possess.
 
-CU, reverse angle · Dorian seated on studio right, eyes left, initially absorbed. His eyes widen very subtly; locked camera.
+PRIMARY · RR_DG001_SC03_CL007 · SS · minta **5 dtk** · pakai **4298 ms**.
 
-**QC dan conform** · Cocokkan opening dengan L01-D · DOR-C01 · P01 sebelum I2V. Periksa aksi, arah, subjek dan jumlah cut di atas. Trim bagian stabil sesuai VO setelah review. Sambungkan ke RR_DG001_SC03_SH08 · Single fresh rose next to one wilted rose on table, symbolic insert, no people.
+- Absolut IN → OUT · 00:01:01.541 → 00:01:05.839
+- Lokal IN → OUT · 00:00:21.401 → 00:00:25.699
+- Slot 1 **P01** · slot 2 kosong · DOR-C01 · cocokkan dengan L01 dan L01-D secara visual.
+- **Opening diterima** · Close-up Dorian di kursi kanan melihat ke kiri ke arah Henry. Alis santai, dagu utuh.
+- **Tolak** · Mata ke kanan, kursi berubah dari SH03, takut terlalu dini atau wajah terlalu kecil.
+- **Gerak, akhir dan transisi** · Kamera terkunci. Mata sedikit melebar lalu bertahan. Cut ke simbol mawar SH08.
+- **Pemulihan** · Jika terlalu lebar, uji crop tajam dari still approved. Simpan contoh sandaran untuk SH09.
+- **Bukti sesi VE2512-07** · THUMBNAIL CONFIRMED. B cocok arah pandangnya, bidang lebih lebar dari target. QC gerak, suara dan keputusan produser masih tertunda.
+- **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
-**PRIMARY · bidang 1/1** · Jika gerak gagal, gunakan still approved setelah review.
+#### IMAGE PROMPT
 
-## OPERATOR ONLY — JANGAN DICOPAS
-- Cue CUE_004, actual cue audio in/out 00:00:58.730 – 00:01:12.700; full exact cue: Charming and provocative, Henry makes youth sound like the most precious thing a person can possess. Beauty will fade, he suggests, so pleasure must be pursued before time takes it away.
-- Intended phrase (not word-aligned): youth sound like the most precious thing a person can possess.
-- Planned picture slot 00:01:01.541 – 00:01:05.839 (4.298 s); conform using master audio.
-- Ref IDs: P01 / L01; exact filenames unresolved until approved asset registry. Active image = approved start image. Never use two references containing human faces for one living character.
-- RR-S01 V1.2 / L01-D / P01 / DOR-C01.
-- Opening: Dorian seated on studio right, eyes left, initially absorbed.
-- Action and endpoint: His eyes widen very subtly; locked camera. Hold final described state; no subsequent action
-- Camera: CU, reverse angle; Locked camera; narration only, silent performance.
-- Continuity: L01-D / LK-A; preserve exact approved appearance, wardrobe, prop state, room landmarks and physical light. This is independent coverage; cut in editor, no chain. Respect cue chronology.
-- Dependencies: P01 approved; L01 approved if used; look anchor L01-D approved; actual filename registered
-- Actual previous state: UNKNOWN until footage review; independent coverage, no frame chaining.
-- Fallback: If motion fails, retain the approved opening still with a subtle editorial crop or hold where the narration supports it; otherwise generate a clean alternate single/insert from the same approved anchors. One targeted retry, then reroute.
-
-## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
-Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+Match Dorian Gray to Reference 1 for facial identity, costume and painterly style.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -55,69 +47,11 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
-
-Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
-Dorian seated on studio right, eyes left, initially absorbed.
-
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; approved plate overrides proposed layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse angle. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
-
-Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
-
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
+Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Seated on the right in the same walnut posing chair, listening intently to someone offscreen left. Relaxed eyebrows. Tight eye-level close-up, hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
-## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
-Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
-```text
-Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style.
-Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
+#### VIDEO PROMPT
 
-Premium cinematic painterly stylized realism.
-Sophisticated three-dimensional animated storytelling with believable
-human anatomy appropriate to each character's age, mature artistic
-design and subtle facial stylization. Natural facial proportions,
-moderately sized expressive eyes, subtle asymmetry and emotionally
-authentic expressions.
-Organic artistic skin shading, delicate surface variation and visible
-brush-like treatment on hair, skin, fabric and environmental materials.
-Sculpted painterly hair, rich tactile fabrics, dimensional forms and
-handcrafted artistic rendering throughout the entire world.
-A balanced fusion of cinematic realism, painterly digital art and
-sophisticated 3D animation. Physically inspired cinematic lighting,
-atmospheric depth, soft natural shadows, controlled highlights and
-refined color grading. Preserve the approved degree of stylization
-under every camera angle, expression and lighting condition.
-Not photorealistic live-action, photographic skin or photographic
-backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
-doll-like faces, oversized eyes or heads, glossy plastic rendering,
-excessive beauty retouching or flat 2D illustration.
-
-Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
-
-Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat. No other visible face, no person in reflection.
-Dorian seated on studio right, eyes left, initially absorbed.
-
-Late Victorian England, Basil’s studio. Tall window on left wall, easel near center-left, posing chair right, walnut worktable at rear. Cream plaster, walnut, subdued green textiles. Show only angle-appropriate elements; follow the stated room layout.
-Horizontal 16:9 animated feature-film frame, CU, reverse angle. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
-
-Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
-
-Original fictional designs only; no actor likeness, no modern objects, no extra face or duplicate prop, no unsupported posture, no unintended wardrobe changes, no graphic violence or self-harm imagery, no text, logo or watermark. No photographic skin or photographic background, no glossy plastic or exaggerated cartoon.
-```
-
-## IMAGE QC — OPERATOR ONLY
-Compare face and style to master; verify visible count, period costume, props and support, scene geometry, look, portrait chronology and safe framing. Reject hard failures before I2V.
-
-## GENERATE VIDEO — COPY-PASTE
 ```text
 Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. His eyes open a fraction wider and hold on the same point to the left. His head stays still. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
-
-## VIDEO QC & HANDOFF — OPERATOR ONLY
-- Actual trim / usable duration: NOT RENDERED
-- Check opening, middle and closing, full motion, face, painterly style, scale, camera, environment, contact, native audio and cut boundary.
-- Actual endpoint / LCF filename and timestamp: NOT RENDERED
-- QC PASS / AMBER / REJECT: NOT TESTED
-- Next shot: check actual edit continuity, never assume planned state is achieved.

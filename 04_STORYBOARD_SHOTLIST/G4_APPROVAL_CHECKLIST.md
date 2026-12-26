@@ -5,6 +5,7 @@
 - [ ] Register actual approved P01 and PS-00; test one youth face image and one portrait insert; inspect style and likeness.
 - [ ] Validate selected VideoExpress mode, refs and duration; test SC01 first before expanding.
 - [ ] Approve other needed masters and look anchors in sequence before respective shots; exact filenames recorded.
+- [ ] Review [SC03 V4.4](../05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) including split identities, shared performance and crop resolution. Check saved opening IDs before I2V. Keep motion, audio and producer decisions separate.
 - [ ] Listen to the verified local master and conform picture cuts before locking final shot timing.
 - [ ] Document the outstanding commercial rights evidence for the G2 handoff.
 

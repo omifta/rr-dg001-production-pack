@@ -1,8 +1,10 @@
 # RR_DG001_SC03_SH06_REVIEW · REVIEW ONLY · pengganti dua SS jika disetujui, di luar manifest
 
+**Eksperimen opsional V4.4, lewati pada produksi biasa.** Primer CL006 lalu CL007. Tidak ada hasil MS pasangan ini dalam sesi. Periksa kedua wajah sejak opening, Henry tunggal di kiri melihat kanan, Dorian kanan melihat kiri. Tolak perubahan rambut, wajah, kostum, duplikasi atau cut meleset. Simpan still sebelum I2V. QC audio dan gerak terpisah.
+
 **MS-2 · tinggi** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
-CUE_004 · 00:00:58.730 → 00:01:05.839 · minta **8 dtk** · target 7109 ms · trim 891 ms. Ganti single Henry hanya bila dua wajah duduk disetujui. Pertahankan elipsis dari pintu.
+CUE_004 · 00:00:58.730 → 00:01:05.839 · minta **8 dtk** · target 7109 ms · trim 891 ms. Ganti kedua SS hanya bila dua wajah duduk disetujui. Pertahankan elipsis dari pintu.
 
 **Opening** · Ref 1 / 2 = P03 / P01 · L01-D · HEN-C01 / DOR-C01 · P03 | P01. Other · Creative, Advanced, Video Only (No Sound), Manual Video Length ON · kedua auto-enhance dan Public Gallery Sharing OFF · Consistent Character untuk gambar tokoh · Landscape 16:9 → target 1920×1080.
 

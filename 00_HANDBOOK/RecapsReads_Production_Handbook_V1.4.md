@@ -5,7 +5,7 @@
 **Production engine:** VideoExpress.ai<br>
 **Signature style:** RR-S01 — Cinematic Painterly Stylized Realism (Style D)<br>
 **Metode editorial:** HCBS — Hybrid Cinematic Book Summary<br>
-**Status** · Kandidat untuk uji produksi. V1.2 tetap acuan sampai persetujuan produser dan merge aktivasi. Untuk V4.3 baca §07.10 dahulu. Tidak mengesahkan render atau cut.
+**Status** · Kandidat untuk uji produksi. V1.2 tetap acuan sampai persetujuan produser dan merge aktivasi. Untuk kandidat V4.4 baca §§07.10–07.11. V4.3 tercatat di §07.10. Tidak mengesahkan render atau cut.
 
 > Great Books. Cinematic Stories. In Minutes.
 
@@ -623,6 +623,48 @@ Open on the exact supplied two-shot for three seconds. Dorian sits left looking 
 
 Ikuti Gate A–D di panduan. Hentikan sebelum video bila opening gagal. Perbaiki anchor dahulu, batasi retry, lalu rakit fallback sesuai manifest. Pertahankan cut internal bersih jika sesuai narasi. Trim handle luar, cek frame transisi dan nilai sambungan dengan VO terkunci sesuai §02.1 dan §10.1. Jangan menganggap durasi permintaan sama dengan usable atau menerima overlap untuk menghemat satu join.
 
+### 07.11 · Uji lapangan SC03 · kandidat V4.4
+
+Gunakan bersama §07.10 untuk kandidat. [Hasil sesi](../06_RENDER_QC/SC03-FIELD-20261225.md) mencatat hilangnya janggut Basil meski kedua tokoh muncul di awal CL003. [Jalur SC03](../05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) memisahkan pasangan itu. Contoh reuse SC03 terdahulu tetap riwayat eksperimen.
+
+#### Pilih sumber sebelum menulis prompt
+
+|Pilihan|Kapan tepat|Syarat atau langkah keluar|
+|---|---|---|
+|SS mandiri|Identitas, kontak, reveal, perubahan sudut atau waktu cut harus presisi|Kunci subjek dan arah layar, sambungkan di editor. Berpindah dari belakang ke sisi cat kanvas memerlukan cut.|
+|Satu SS kontinu|Dua shot berbagi satu perkembangan akting|Uji cadangan resolusi dan durasi. Tandai rentang berurutan, crop lalu ukuran asli tanpa mengulang frame, seperti CL011.|
+|Crop editorial|Detail sudah tersedia pada sumber yang disetujui|Periksa piksel pada ukuran tayang dan rasio bingkai. Pakai dorongan kecil di editor bila perlu. Cari sumber lebih tajam sebelum generasi terpisah.|
+|Multi-shot|Beberapa komposisi sederhana, timing lentur, mode dan cakupan diizinkan|Setiap tokoh berulang harus sudah dikenali dalam opening. Ini syarat awal. Identitas masih bisa berubah setelah cut. Sediakan SS per shot.|
+|Insert atau cutaway|Detail menjelaskan gagasan atau elipsis termotivasi|Bandingkan jumlah dan posisi properti serta kondisi tokoh sebelum dan setelah sisipan. Jangan sembunyikan aksi penting.|
+|Last-frame relay|Kelanjutan langsung dengan kamera, orientasi, ruang dan aksi kompatibel|Gunakan LCF approved dari ujung segmen bersih. Periksa ulang setelah satu lanjutan. Bila sisi berubah, kembali ke SS mandiri.|
+
+Jika identitas atau geometri wajah bergeser, janggut atau gaya rambut hilang, busana berubah, tokoh ganda atau orang asing muncul, maupun cut tak terkendali, hentikan MS dan wajib beralih ke SS terpisah. Jangan menjalankan kedua jalur sebagai kewajiban. Catat posisi kiri/kanan, sasaran mata dan tinggi pandang, arah cahaya, kontak, status benda serta emosi masuk dan keluar di setiap sambungan.
+
+#### Dua slot dan dua pemeriksaan
+
+Maksimal dua referensi per tahap dalam workflow VideoExpress ini. Periksa mode aktual. Dahulukan identitas tokoh, identitas tokoh kedua, properti kritis lalu ruang sesuai risiko. Untuk satu wajah, slot kedua hanya boleh berisi plate bebas manusia termasuk bayangan dan pantulan. Gunakan satu master bila cukup untuk menjaga identitas dan referensi tambahan berpotensi mengganggu komposisi. Bandingkan alat atau ruang di luar slot seperti O08 pada SH02. Jika benda tidak bisa direproduksi akurat, hentikan dan tinjau rute. Pada insert tanpa wajah, benda atau ruang menjadi otoritas pertama.
+
+Tulis otoritas singkat, DNA RR-S01 persis, lalu detail yang membedakan shot. Hindari pengulangan yang bersaing dengan master. Tolak foto live-action, plastik 3D, kartun berlebihan serta perubahan usia dan proporsi. Setelah QC dan approval gambar, simpan still resolusi penuh dan ID sebelum I2V. Pastikan gambar aktif benar. Periksa seluruh video secara terpisah, termasuk awal, tengah, akhir dan kedua sisi cut. Thumbnail tidak membuktikan gerak, hasil akhir atau approval.
+
+#### Eksperimen terkontrol
+
+1. Tetapkan baseline, tujuan narasi, versi, mode, slot dan kriteria keputusan.
+2. Buat kandidat gambar dan catat ID masing-masing.
+3. Bandingkan terhadap master, properti dan look anchor.
+4. Pilih, minta persetujuan dan simpan opening.
+5. Buat video dari still aktif yang sama. Catat ID dan detik permintaan.
+6. Tonton awal, tengah, akhir dan seluruh take pada kecepatan normal.
+7. Langkahi frame kritis saat kontak, perubahan wajah dan cut. Ukur rentang bersih.
+8. Periksa track asli sendiri dan bersama narasi.
+9. Bandingkan kedua shot tetangga dan adegan utuh.
+10. Catat observasi langsung, laporan pihak lain, hipotesis dan keputusan secara terpisah.
+11. Ulang maksimal sekali secara terarah. Pertahankan still bila gerak yang diuji. Jika still hilang, dokumentasikan gambar pengganti dan ulang QC. Perubahan beberapa variabel sekaligus tidak mengisolasi penyebab.
+12. Promosikan hanya perbaikan tervalidasi setelah review produser. Tandai rekomendasi yang menunggu bukti.
+
+#### Audio asli dan Foley
+
+Pilih Video Only (No Sound). Keberadaan track audio saja tidak menggugurkan visual yang baik. Mute sumber dan periksa gerak bibir secara visual. Setelah review, gesekan kuas, kain, langkah, perabot atau ambience halus boleh dipisah sebagai Foley opsional. Periksa sinkronisasi, kewajaran, noise, clipping, kontinuitas, kejernihan VO dan kompatibilitas mix akhir. Buang dialog dan musik tak direncanakan, suara buatan, gangguan serta bunyi yang salah aksi. Simpan VO dan desain suara di track mandiri. Catat sumber, rentang, hasil QC, hak dan keputusan di notes log sebelum pemakaian. Ikuti [aturan post](../07_POST_PRODUCTION/SOUND_DESIGN_BIBLE.md).
+
 ## 08. Pilot reference — The Forgotten Letter
 
 **Case ID:** RRTEST / Eleanor / SC01. Bukan buku yang akan direkap; sequence orisinal untuk R&D. Master locked: `MASTER-REF-05.webp` (Eleanor, 27, chestnut wavy bob, hazel-green eyes, emerald high-collar dress). Jangan mencampur REF-01/03/04 sebagai reference wajah Eleanor.
@@ -927,6 +969,9 @@ Baris berawalan `#` adalah label dokumentasi, bukan bagian file CSV. Gunakan enc
 **Conform tracker:** salin ID, cue, actual_audio_* (offset cue dari sumber), narration_phrase, planned_* dan render_mode dari baseline shot list atau sumber terverifikasi. Bila pack lama belum memiliki field tersebut, petakan dari cue/shot list secara eksplisit tanpa mengubah baseline; jangan membuat offset terukur baru dari asumsi. `marker_target` adalah listening target, `measured_phrase_start` onset global terobservasi (N/A bila relevan); `conformed_*` adalah picture timing, bukan trim. Frame index nol-based, out eksklusif. Isi `source_audio`, `cut_reason`, `approved_by`, notes sesuai bukti dan status §02.1. Semua field terukur/koreksi yang belum diketahui tetap kosong. Tracker bukan pengganti RENDER_LOG atau ACTUAL_STATE_LEDGER. Pertahankan schema episode lama; perluasan dilakukan lewat revisi terkontrol, tidak dengan migrasi massal otomatis.
 
 ### 11.3 Naming convention
+
+Kandidat V4.4 · kaitkan nama still dengan shot dan nama video dengan ID sumber, versi dan take. Contoh `RR_DG001_SC03_CL011_VID_T01.mp4` untuk dua rentang SH11 dan SH12. Simpan ID permintaan asli pada log. Gunakan ID turunan untuk crop, simpan ID parent dan koordinat pada catatan edit tanpa membuat entri render fiktif. Pertahankan nama aset approved.
+
 
 `RR_[BOOKID]_SC01_SH01_B_PRIMARY_T01_IMG_V01.webp`<br>
 `RR_[BOOKID]_SC01_SH01_B_PRIMARY_T01_VID_V01.mp4`<br>

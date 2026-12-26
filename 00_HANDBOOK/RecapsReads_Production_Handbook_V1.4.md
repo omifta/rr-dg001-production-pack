@@ -1,5 +1,7 @@
 # RECAPSREADS — PRODUCTION HANDBOOK
 
+> [V4.5 · Identitas dari master](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika gagal saat inspeksi atau identitas berubah setelah cut, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
 **RRCH V1.4 | Cinematic Book Summary & Analysis**<br>
 **Tanggal:** 24 Desember 2026 (kandidat dari V1.3)<br>
 **Production engine:** VideoExpress.ai<br>
@@ -299,8 +301,7 @@ doll-like features, extra character, props, text, logo or watermark.
 [REFERENCE AUTHORITY — HIGHEST PRIORITY]
 Image 1 is the approved [CHARACTER] master and the sole authority
 for facial identity, character design and artistic rendering style.
-Preserve the exact degree of stylization, facial proportions,
-hair silhouette, apparent age and established costume of Image 1.
+Match the complete appearance and style of Image 1.
 The scene must look like a frame from the same animated feature film.
 [IF USED: Image 2 is the approved face-free room/prop plate;
 use it only for spatial, object and lighting continuity.]
@@ -315,7 +316,7 @@ furniture and environment. Physically inspired lighting, soft shadows,
 controlled highlights and atmospheric depth. Never live-action.
 
 [VISIBLE CHARACTER AND STATE]
-Exactly one visible character: [NAME, WARDROBE, SCREEN POSITION,
+Exactly one visible character: [NAME, REFERENCE SLOT, SCREEN POSITION,
 CURRENT POSE, EYELINE, EXPRESSION, HAND POSITION].
 [VISIBLE PROP COUNT, SUPPORT, CONTACT AND CURRENT STATE].
 
@@ -433,7 +434,7 @@ Narration dibuat terpisah di post, bukan meminta karakter atau native voice vide
 
 ```text
 [SPEAKER ASSIGNMENT — HIGHEST PRIORITY]
-[NAME, VISIBLE WARDROBE/HAIR, ACTUAL SCREEN POSITION] is the ONLY
+[NAME, REFERENCE SLOT, ACTUAL SCREEN POSITION] is the ONLY
 speaking character. All spoken words and lip/jaw motion belong to
 this face. [VISIBLE LISTENER, POSITION, LIPS CLOSED / NO LISTENER
 VISIBLE]. Exactly one native voice.
@@ -625,7 +626,7 @@ Ikuti Gate A–D di panduan. Hentikan sebelum video bila opening gagal. Perbaiki
 
 ### 07.11 · Uji lapangan SC03 · kandidat V4.4
 
-Gunakan bersama §07.10 untuk kandidat. [Hasil sesi](../06_RENDER_QC/SC03-FIELD-20261225.md) mencatat hilangnya janggut Basil meski kedua tokoh muncul di awal CL003. [Jalur SC03](../05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) memisahkan pasangan itu. Contoh reuse SC03 terdahulu tetap riwayat eksperimen.
+Gunakan bersama §07.10 untuk kandidat. [Hasil sesi](../06_RENDER_QC/SC03-FIELD-20261225.md) mencatat hilangnya janggut Basil meski kedua tokoh muncul di awal CL003. [Jalur SC03](../05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) pada V4.5 menguji CL003 dengan syarat close-up dan memisahkan pasangan bila gagal. Contoh reuse SC03 terdahulu tetap riwayat eksperimen.
 
 #### Pilih sumber sebelum menulis prompt
 
@@ -665,6 +666,10 @@ Tulis otoritas singkat, DNA RR-S01 persis, lalu detail yang membedakan shot. Hin
 
 Pilih Video Only (No Sound). Keberadaan track audio saja tidak menggugurkan visual yang baik. Mute sumber dan periksa gerak bibir secara visual. Setelah review, gesekan kuas, kain, langkah, perabot atau ambience halus boleh dipisah sebagai Foley opsional. Periksa sinkronisasi, kewajaran, noise, clipping, kontinuitas, kejernihan VO dan kompatibilitas mix akhir. Buang dialog dan musik tak direncanakan, suara buatan, gangguan serta bunyi yang salah aksi. Simpan VO dan desain suara di track mandiri. Catat sumber, rentang, hasil QC, hak dan keputusan di notes log sebelum pemakaian. Ikuti [aturan post](../07_POST_PRODUCTION/SOUND_DESIGN_BIBLE.md).
 
+### 07.12 · V4.5 kandidat
+
+Untuk produksi, pilih master yang sudah sesuai identitas dan kostum. Nama dan nomor slot memetakan subjek. Jangan menulis ciri penampilan dalam IMAGE atau VIDEO. Jaga DNA gaya, akting, kontak, arah layar, cahaya dan state karya seni. Deskripsi fisik hanya untuk pembuatan master, catatan QC dan arsip. Periksa [lima rute eksklusif](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) sebelum menjadwalkan video. Setiap wajah wajib besar, tajam, utuh dan bebas halangan dalam close-up yang sama. Bila MS gagal gerak, identitas atau timing, gunakan kedua SS. Jika lolos, lewati SS. CL011 tetap kontinu.
+
 ## 08. Pilot reference — The Forgotten Letter
 
 **Case ID:** RRTEST / Eleanor / SC01. Bukan buku yang akan direkap; sequence orisinal untuk R&D. Master locked: `MASTER-REF-05.webp` (Eleanor, 27, chestnut wavy bob, hazel-green eyes, emerald high-collar dress). Jangan mencampur REF-01/03/04 sebagai reference wajah Eleanor.
@@ -692,8 +697,7 @@ Sumber lokal: `Image 1 approved ELEANOR master, sole facial_identity.webp` (imag
 ```text
 [OPENING FRAME AND STYLE LOCK — HIGHEST PRIORITY]
 Use the selected image as the exact opening frame. Preserve
-Eleanor's approved painterly 3D animated facial design, natural
-stylized eyes, chestnut wavy hair, emerald high-collar dress,
+Eleanor’s exact reference appearance, painterly 3D rendering,
 brush-like fabric texture and the handcrafted library environment.
 Maintain the exact artistic rendering of the opening image.
 This is an animated feature film, not live-action.
@@ -727,9 +731,7 @@ Quiet library ambience only; no music or narration.
 ```text
 [OPENING FRAME AND STYLE LOCK]
 Use the selected image as the exact opening frame. Preserve
-Eleanor's facial identity, mature stylized eye proportions,
-chestnut painterly hair, emerald high-collar dress and artistic
-skin shading. Preserve the painterly 3D library, all brush-like
+Eleanor’s complete reference appearance and rendering style. Preserve the painterly 3D library, all brush-like
 material textures and the opening warm window lighting.
 Never reinterpret this shot as live-action.
 

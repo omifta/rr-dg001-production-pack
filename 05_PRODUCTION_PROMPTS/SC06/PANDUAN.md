@@ -1,6 +1,8 @@
-# SC06 · Konfrontasi dan akibat · V4.3
+# SC06 · Konfrontasi dan akibat · V4.5
 
-[Mulai dan QC](../MULAI-v4.3.md) · Periksa identitas, surat dan kilas balik PS-01. Baca dari atas. Satu video per baris setelah cek reuse. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
+[Mulai dan QC](../MULAI-v4.3.md) · Periksa identitas, surat dan kilas balik PS-01. Baca dari atas. Cek reuse dan pilih MS atau dua SS sebelum antre. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
 
 Basil kiri melihat kanan, Dorian kanan melihat kiri. Putus ke pintu tertutup untuk kekerasan di luar layar. Alan berada di rumah Dorian. PS-03 sesudah kematian Basil, PS-01 berikutnya kilas balik. Tinjau opening berdua sebelum CL001. Jika hanya Basil yang boleh terlihat, gunakan dua SS sesuai tautan kartu.
 
@@ -9,7 +11,7 @@ Basil kiri melihat kanan, Dorian kanan melihat kiri. Putus ke pintu tertutup unt
 - **L05-D** · Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 - **L03-E** · Empty stage, subdued residual warm light, curtain closed, no new spotlight.
 
-|Primer|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
+|Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC06_CL001.md) | SH01 + SH02 | CUE_015 | MS-2 | P02 / P01 | 10 | 4812 ms | — |
 | [CL002](RR_DG001_SC06_SH03.md) | SH03 | CUE_015 | SS | L04 / kosong | 5 | — | SC06-HY01 |

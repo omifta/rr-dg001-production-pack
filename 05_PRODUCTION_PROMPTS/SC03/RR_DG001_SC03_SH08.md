@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH08 · V4.4 kandidat
+# RR_DG001_SC03_SH08 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 

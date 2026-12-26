@@ -58,8 +58,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same painted Dorian, aged face, sallow tones and moral decay before Basil’s death. No visible living human figure. No additional portrait or reflected face.
-Aged portrait unveiled in fixed location, same state; no post-crime damage.
+Exactly one inanimate painted figure, same painted Dorian, exact pre-death state from the reference. No visible living human figure. No additional portrait or reflected face.
+Reference portrait unveiled in fixed location, same state; no post-crime damage.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -97,8 +97,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same painted Dorian, aged face, sallow tones and moral decay before Basil’s death. No visible living human figure. No additional portrait or reflected face.
-Aged portrait unveiled in fixed location, same state; no post-crime damage.
+Exactly one inanimate painted figure, same painted Dorian, exact pre-death state from the reference. No visible living human figure. No additional portrait or reflected face.
+Reference portrait unveiled in fixed location, same state; no post-crime damage.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
 Horizontal 16:9 animated feature-film frame, MS, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

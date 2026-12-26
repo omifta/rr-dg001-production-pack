@@ -1,5 +1,7 @@
 # RR_DG001_SC03_SH06_REVIEW · REVIEW ONLY · pengganti dua SS jika disetujui, di luar manifest
 
+V4.5 · Di luar antrean otomatis. Hanya setelah review, semua wajah wajib besar, tajam dan utuh dalam close-up pembuka. Jika identitas, gerak atau timing gagal, gunakan dua SS terkait. Lewati SS bila MS lolos.
+
 **Eksperimen opsional V4.4, lewati pada produksi biasa.** Primer CL006 lalu CL007. Tidak ada hasil MS pasangan ini dalam sesi. Periksa kedua wajah sejak opening, Henry tunggal di kiri melihat kanan, Dorian kanan melihat kiri. Tolak perubahan rambut, wajah, kostum, duplikasi atau cut meleset. Simpan still sebelum I2V. QC audio dan gerak terpisah.
 
 **MS-2 · tinggi** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
@@ -12,7 +14,7 @@ CUE_004 · 00:00:58.730 → 00:01:05.839 · minta **8 dtk** · target 7109 ms ·
 
 > Charming and provocative, Henry makes
 
-Medium close seated two-shot favoring amused Henry on the left looking right. Absorbed Dorian sits right looking left. Warm daylight from the studio window on the left, ivory plaster and walnut behind them. Keep the portrait outside the crop. Henry raises one eyebrow slightly while Dorian listens.
+Seated close-up two-shot favoring amused Henry on the left looking right. Absorbed Dorian sits right looking left. Warm daylight from the studio window on the left, ivory plaster and walnut behind them. Keep the portrait outside the crop. Henry raises one eyebrow slightly while Dorian listens.
 
 **RR_DG001_SC03_SH07 · 2811–7109 ms · HARD CUT**
 
@@ -23,7 +25,7 @@ Cut to a close-up over Henry’s softly blurred left foreground shoulder to Dori
 ## Create Image
 
 ```text
-Reference 1 defines Henry alone. Reference 2 defines Dorian alone. Preserve their individual facial geometry and rendering style.
+Reference 1 defines Henry alone. Reference 2 defines Dorian alone. Preserve their individual appearance and wardrobe from their respective references.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -45,9 +47,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie.
-Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black tailored coat, charcoal waistcoat, white shirt and dark cravat.
-Late Victorian England, landscape 16:9. Medium close seated two-shot favoring amused Henry on the left looking right. Absorbed Dorian sits right looking left. Warm daylight from the studio window on the left, ivory plaster and walnut behind them. Keep the portrait outside the crop. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No hair or wardrobe transfer, duplicate person, collage, writing or watermark.
+
+
+Late Victorian England, landscape 16:9. Seated close-up two-shot favoring amused Henry on the left looking right. Absorbed Dorian sits right looking left. Warm daylight from the studio window on the left, ivory plaster and walnut behind them. Keep the portrait outside the crop. Frame both faces in close-up together. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No identity transfer, duplicate person, collage, writing or watermark.
 ```
 
 **Gate B** · Verifikasi Henry dan Dorian terhadap L01-D · HEN-C01 / DOR-C01 · P03 | P01. Tolak pertukaran rambut, wajah, kostum, posisi atau arah pandang. Cek cahaya terhadap plate L01 di luar slot.

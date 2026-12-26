@@ -59,10 +59,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, original youthful painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
-Youthful painted face, clear negative space for question overlay.
+Exactly one inanimate painted figure, original painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
+Original painted face, clear negative space for question overlay.
 
-Leave clear negative space beside the youthful painted face for the question overlay.
+Leave clear negative space beside the painted face for the question overlay.
 Horizontal 16:9 animated feature-film frame, CU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.
@@ -98,10 +98,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, original youthful painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
-Youthful painted face, clear negative space for question overlay.
+Exactly one inanimate painted figure, original painted Dorian, serene expression. No visible living human figure. No additional portrait or reflected face.
+Original painted face, clear negative space for question overlay.
 
-Leave clear negative space beside the youthful painted face for the question overlay.
+Leave clear negative space beside the painted face for the question overlay.
 Horizontal 16:9 animated feature-film frame, CU, frontal. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Warm-neutral daylight from tall left window, soft shadows, gentle highlights, ivory and walnut, moderate contrast.

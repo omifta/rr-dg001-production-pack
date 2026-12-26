@@ -1,10 +1,12 @@
-# SC03 · Studio Basil · V4.4 kandidat
+# SC03 · Studio Basil · V4.5 kandidat
+
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
 
 [Tutorial mandiri](Tutorial-SC03.md) · [Mulai dan QC](../MULAI-v4.3.md) · [Manifest](../../04_STORYBOARD_SHOTLIST/GENERATION_CLIPS.csv) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md)
 
-Ikuti 15 baris untuk 16 shot. SS berarti satu take tanpa cut internal. HY menyambung sumber independen di editor. Simpan still yang lolos sebelum I2V. Gunakan slot sesuai tabel, cek O08 untuk kuas SH02 dan L01 untuk geometri di luar slot. L01-D memakai cahaya hangat netral dari jendela kiri, bayangan lembut, gading dan walnut. Gunakan SH11 yang disetujui sebagai pembanding tekstur bila tersedia.
+Tabel memuat 15 unit dasar untuk 16 shot. Jika CL003 lolos, ganti baris SH03_SS dan SH04_SS dengan satu video 10 dtk dari P01 dan P02. SS berarti satu take tanpa cut internal. HY menyambung sumber independen di editor. Simpan still yang lolos sebelum I2V. Gunakan slot sesuai tabel, cek O08 untuk kuas SH02 dan L01 untuk geometri di luar slot. L01-D memakai cahaya hangat netral dari jendela kiri, bayangan lembut, gading dan walnut. Gunakan SH11 yang disetujui sebagai pembanding tekstur bila tersedia.
 
-|Primer|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik diminta|Cut internal|Rangkaian|
+|Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik diminta|Cut internal|Rangkaian|
 |---|---|---|---|---|---:|---|---|
 | [CL001](RR_DG001_SC03_SH01.md) | SH01 | CUE_003 | SS | L01 / kosong | 3 | — | — |
 | [CL002](RR_DG001_SC03_SH02.md) | SH02 | CUE_003 | SS | P02 / kosong | 4 | — | — |
@@ -22,8 +24,8 @@ Ikuti 15 baris untuk 16 shot. SS berarti satu take tanpa cut internal. HY menyam
 | [CL014](RR_DG001_SC03_SH15.md) | SH15 | CUE_006 | SS | O12 / kosong | 4 | — | — |
 | [CL015](RR_DG001_SC03_SH16.md) | SH16 | CUE_006 | SS | P01 / kosong | 6 | — | — |
 
-- SH03_SS → SH04_SS di 00:00:49.278. [CL003](RR_DG001_SC03_CL003.md) hanya arsip kontrol gagal. [Review SH06–07](REVIEW_SC03_SH06.md) eksperimen opsional. Lewati keduanya.
+- SH03_SS → SH04_SS di 00:00:49.278. [CL003](RR_DG001_SC03_CL003.md) menggantikan kedua SS bila lolos close-up dan QC gerak. [Review SH06–07](REVIEW_SC03_SH06.md) eksperimen opsional. Lewati review kecuali dijadwalkan.
 - CL011 sekali untuk 8101 ms. Crop CU → MCU penuh pada +2449 ms di editor. Bila gagal, [SH11 SS](RR_DG001_SC03_SH11.md) dan [SH12 SS](RR_DG001_SC03_SH12.md) menggantikan seluruh pasangan setelah review.
-- SH13_CROP memakai still 3364 ms. CL012 4 detik hanya cadangan bila kedua crop gagal. Jika memakai SH10, rencana 14 video unik, 67 detik permintaan sebelum retry. QC aktual tetap wajib.
+- SH13_CROP memakai still 3364 ms. CL012 4 detik hanya cadangan bila kedua crop gagal. Jika memakai SH10, rencana 13 video unik jika MS lolos atau 14 jika memakai SS, keduanya 67 detik permintaan sebelum retry. QC aktual tetap wajib.
 
-Kartu pada kolom primer adalah sumber prompt. Dua kartu SS cadangan CL011 memasok lampiran tutorial. Jalankan `python3 -B 04_STORYBOARD_SHOTLIST/validate_v43.py` dari root untuk memeriksa sinkronisasi setelah perubahan.
+Kartu CL003 dan kartu pada kolom Basis adalah sumber prompt. Dua kartu SS cadangan CL011 memasok lampiran tutorial. Jalankan `python3 -B 04_STORYBOARD_SHOTLIST/validate_v43.py` dari root untuk memeriksa sinkronisasi setelah perubahan.

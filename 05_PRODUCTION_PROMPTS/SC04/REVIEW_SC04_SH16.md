@@ -1,5 +1,7 @@
 # RR_DG001_SC04_SH16_REVIEW · REVIEW ONLY · pengganti dua SS jika disetujui, di luar manifest
 
+V4.5 · Di luar antrean otomatis. Hanya setelah review, semua wajah wajib besar, tajam dan utuh dalam close-up pembuka. Jika identitas, gerak atau timing gagal, gunakan dua SS terkait. Lewati SS bila MS lolos.
+
 **MS-2 · tinggi** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
 CUE_010 · 00:02:33.780 → 00:02:42.625 · minta **10 dtk** · target 8845 ms · trim 1155 ms. Review apakah Henry boleh terlihat selama duka Dorian. Jangan beri reaksi Henry sebelum cut.
@@ -21,7 +23,7 @@ Cut to a clean reverse medium close-up of Henry seated left looking right. He ti
 ## Create Image
 
 ```text
-Reference 1 defines Dorian alone. Reference 2 defines Henry alone. Preserve their individual facial geometry and rendering style.
+Reference 1 defines Dorian alone. Reference 2 defines Henry alone. Preserve their individual appearance and wardrobe from their respective references.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -43,9 +45,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black evening coat, deep green waistcoat, ivory shirt and dark tie.
-Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black aristocratic coat, dark green waistcoat, ivory shirt, discreet dark tie.
-Late Victorian England, landscape 16:9. Eye-level close two-shot favoring conflicted Dorian seated right looking left at detached Henry seated left looking right. Morning light from the left window across ivory walls and walnut in the salon. No portrait or reflection. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No hair or wardrobe transfer, duplicate person, collage, writing or watermark.
+
+
+Late Victorian England, landscape 16:9. Eye-level close-up two-shot favoring conflicted Dorian seated right looking left at detached Henry seated left looking right. Morning light from the left window across ivory walls and walnut in the salon. No portrait or reflection. Frame both faces in close-up together. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No identity transfer, duplicate person, collage, writing or watermark.
 ```
 
 **Gate B** · Verifikasi Dorian dan Henry terhadap L05-D · DOR-C02 / HEN-C01 · P01 | P03. Tolak pertukaran rambut, wajah, kostum, posisi atau arah pandang. Cek cahaya terhadap plate L05 di luar slot.

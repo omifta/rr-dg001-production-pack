@@ -32,7 +32,7 @@ MCU, eye level · Hetty stands by hedge, modest dress, sincere expression, gaze 
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Hetty Merton facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Hetty Merton identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -57,8 +57,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Hetty Merton; youthful rounded face, light blue-green eyes, natural freckles and warm dark honey-blonde hair in a thick braid over her right shoulder. Costume: modest muted sage cotton dress with a plain cream collar, gathered sleeves and small front buttons. No lace, jewelry or brooch. No other visible face, no person in reflection.
-Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
+Exactly one visible living human face: Hetty Merton. No other visible face, no person in reflection.
+Hetty stands by hedge, sincere expression, gaze offscreen left.
 
 Late Victorian England, Countryside memory. Quiet hedge-lined lane with open field beyond; no grand house in frame. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -71,7 +71,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Hetty Merton facial identity and rendering style.
+Reference 1: approved master, sole authority for Hetty Merton identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -96,8 +96,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Hetty Merton; youthful rounded face, light blue-green eyes, natural freckles and warm dark honey-blonde hair in a thick braid over her right shoulder. Costume: modest muted sage cotton dress with a plain cream collar, gathered sleeves and small front buttons. No lace, jewelry or brooch. No other visible face, no person in reflection.
-Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
+Exactly one visible living human face: Hetty Merton. No other visible face, no person in reflection.
+Hetty stands by hedge, sincere expression, gaze offscreen left.
 
 Late Victorian England, Countryside memory. Quiet hedge-lined lane with open field beyond; no grand house in frame. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

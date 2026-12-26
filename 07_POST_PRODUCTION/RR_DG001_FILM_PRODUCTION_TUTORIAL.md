@@ -4,7 +4,7 @@
 
 Manual kerja untuk *The Picture of Dorian Gray*, novel revisi 1891 karya Oscar Wilde. Status sumber adalah snapshot `main` pada merge PR #2 (`b98773f`); periksa keputusan produser terbaru sebelum produksi. Manual ini tidak menyetujui aset, cut, hak, atau gate. Jika instruksi bertentangan, ikuti [AGENTS.md](../AGENTS.md) dan minta keputusan produser; jangan mendesain ulang diam-diam.
 
-**Pembaruan kandidat V4.4** · Untuk SC03 gunakan [tutorial mandiri](../05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md) dan [manifest](../04_STORYBOARD_SHOTLIST/GENERATION_CLIPS.csv) untuk slot, durasi dan prompt. Tabel M/S di bawah merekam baseline. Simpan still sebelum I2V. Mute sumber dan hanya gunakan Foley terpisah setelah [review](SOUND_DESIGN_BIBLE.md).
+**Pembaruan kandidat V4.5** · Ikuti [aturan referensi dan MS bersyarat](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) sebelum memakai contoh SS di bawah. Untuk SC03 gunakan [tutorial mandiri](../05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md) dan [manifest](../04_STORYBOARD_SHOTLIST/GENERATION_CLIPS.csv) untuk slot, durasi dan prompt. Tabel M/S di bawah merekam baseline. Simpan still sebelum I2V. Mute sumber dan hanya gunakan Foley terpisah setelah [review](SOUND_DESIGN_BIBLE.md).
 
 ## Bab 01 — Gambaran produksi
 

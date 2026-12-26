@@ -1,6 +1,8 @@
-# SC04 · Sibyl dan panggung · V4.3
+# SC04 · Sibyl dan panggung · V4.5
 
-[Mulai dan QC](../MULAI-v4.3.md) · Periksa footlight, penolakan dan PS-01. Baca dari atas. Satu video per baris setelah cek reuse. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
+[Mulai dan QC](../MULAI-v4.3.md) · Periksa footlight, penolakan dan PS-01. Baca dari atas. Cek reuse dan pilih MS atau dua SS sebelum antre. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
 
 Pisahkan lampu panggung, koridor dan salon. SH06–07 memakai cut dari MCU ke CU. SH08 dan SH09 wajib terpisah karena berpindah tempat. PS-01 muncul di salon. SH15 panggung kosong.
 
@@ -10,7 +12,7 @@ Pisahkan lampu panggung, koridor dan salon. SH06–07 memakai cut dari MCU ke CU
 - **L05-D** · Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 - **L03-E** · Empty stage, subdued residual warm light, curtain closed, no new spotlight.
 
-|Primer|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
+|Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC04_SH01.md) | SH01 | CUE_007 | SS | L03 / kosong | 4 | — | — |
 | [CL002](RR_DG001_SC04_SH02.md) | SH02 | CUE_007 | SS | P04 / L03 | 4 | — | — |

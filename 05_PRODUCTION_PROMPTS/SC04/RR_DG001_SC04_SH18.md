@@ -58,7 +58,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same youthful oil portrait with subtle cruelty in mouth, no aged skin. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same oil portrait with the exact first alteration from the reference. No visible living human figure. No additional portrait or reflected face.
 First cruel painted mouth and fine brush texture; symbolic juxtaposition, not relocation.
 
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
@@ -97,7 +97,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same youthful oil portrait with subtle cruelty in mouth, no aged skin. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same oil portrait with the exact first alteration from the reference. No visible living human figure. No additional portrait or reflected face.
 First cruel painted mouth and fine brush texture; symbolic juxtaposition, not relocation.
 
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.

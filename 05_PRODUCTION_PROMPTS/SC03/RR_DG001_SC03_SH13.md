@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH13 · V4.4 kandidat
+# RR_DG001_SC03_SH13 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -51,7 +51,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Extreme frontal detail of the original painted eyes and mouth filling the frame. Keep the exact youthful expression, pigment, canvas weave and brushwork. Do not reshape the frame or repaint any detail. No new border, living person or reflection. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
+Extreme frontal detail of the original painted eyes and mouth filling the frame. Keep the exact expression, pigment, canvas weave and brushwork. Do not reshape the frame or repaint any detail. No new border, living person or reflection. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

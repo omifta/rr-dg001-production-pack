@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH02 · V4.4 kandidat
+# RR_DG001_SC03_SH02 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -47,11 +47,11 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Basil alone, 38–45, long face, warm brown eyes, waved dark hair, short full beard and moustache. Brown coat, olive-black waistcoat, cream shirt, plain cravat. At left looking right, lips closed. Show his right wrist and natural grip on one wooden brush, bristles touching the painted front at far right. Victorian studio, ivory and walnut. Landscape 16:9 medium three-quarter view along the fixed canvas edge from the painter’s side. Warm daylight from left. Show only a thin olive and umber strip. No recognizable art, self-portrait, landscape, extra fingers, reflections or text.
+Basil alone. At left looking right, lips closed. Show his right wrist and natural grip on one wooden brush, bristles touching the painted front at far right. Victorian studio, ivory and walnut. Landscape 16:9 medium three-quarter view along the fixed canvas edge from the painter’s side. Warm daylight from left. Show only a thin olive and umber strip. No recognizable art, self-portrait, landscape, extra fingers, reflections or text.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Use the selected image as the exact opening frame. One continuous silent shot. Locked camera. Basil holds his gaze right, lips closed. His wrist draws the bristles down one brush width on the painted surface and rests there. Preserve the full beard, hand, brush, canvas, painterly texture and light. No new subject, cut or sound.
+Use the selected image as the exact opening frame. One continuous silent shot. Locked camera. Basil holds his gaze right, lips closed. His wrist draws the bristles down one brush width on the painted surface and rests there. Preserve identity, hand, brush, canvas, painterly texture and light. No new subject, cut or sound.
 ```

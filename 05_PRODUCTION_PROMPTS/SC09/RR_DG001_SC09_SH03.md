@@ -58,7 +58,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same painted Dorian with the exact expression from the reference. No visible living human figure. No additional portrait or reflected face.
 Last glimpse of corrupted painted face, visual recollection of what he seeks to erase.
 
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.
@@ -97,7 +97,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same painted Dorian with the exact expression from the reference. No visible living human figure. No additional portrait or reflected face.
 Last glimpse of corrupted painted face, visual recollection of what he seeks to erase.
 
 Keep the crop on the oil-painted canvas, preserving its surface texture and the existing frame geometry wherever visible.

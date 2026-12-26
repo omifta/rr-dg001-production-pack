@@ -32,7 +32,7 @@ MCU, three-quarter · Henry in elegant salon, gaze right, assured, no other face
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Lord Henry Wotton facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Lord Henry Wotton identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -57,7 +57,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton. No other visible face, no person in reflection.
 Henry in elegant salon, gaze right, assured, no other face.
 
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -71,7 +71,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Lord Henry Wotton facial identity and rendering style.
+Reference 1: approved master, sole authority for Lord Henry Wotton identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -96,7 +96,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Lord Henry Wotton; angular cheekbones, dark hazel eyes, dark side-parted hair, facial hair exactly as shown in the approved master. Costume: black formal coat, burgundy waistcoat accent, ivory shirt and dark tie. No other visible face, no person in reflection.
+Exactly one visible living human face: Lord Henry Wotton. No other visible face, no person in reflection.
 Henry in elegant salon, gaze right, assured, no other face.
 
 Late Victorian England, Aristocratic drawing room. Fireplace on rear wall, two upholstered chairs facing diagonally across a low walnut table, tall window to left. No portrait of a person on walls. Show only angle-appropriate elements; follow the stated room layout.

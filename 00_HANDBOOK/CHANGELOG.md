@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## 26 Desember 2026 · RR_DG001_REFERENCE_ONLY_MULTISHOT_V45
+
+Kandidat [V4.5](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) menempatkan identitas pada master dan menetapkan lima pasangan MS bersyarat dengan dua SS cadangan. Kegagalan identitas CL003 lama tetap tercatat. Uji statis melalui validate_v43.py dan test_v43.py. Belum ada render atau persetujuan baru.
+
 ## V4.4 kandidat · 26 Desember 2026 · PR #16
 
 Produser mengizinkan revisi desain P07 Hetty Merton. Selaraskan wajah, kepang di bahu kanan dan gaun HET-C01 pada kedua prompt gambar SC08 SH03. Validator membatasi perubahan pada dua berkas P07 ke versi persis yang ditinjau. Di SC03 SH01, pergeseran easel dalam uji lapangan mendasari penegasan posisi, orientasi dan skala relatif terhadap perabot L01 pada kartu dan tutorial. Validasi statis melalui `validate_v43.py` dan `test_v43.py`. QC visual dan persetujuan hasil render masih tertunda.

@@ -1,6 +1,8 @@
 # SC03 · Studio Basil di VideoExpress.ai
 
-**RR_DG001 · V4.4 kandidat · 25 Desember 2026** · 16 shot · 00:00:40.140–00:01:39.230 · 59,090 detik. Tujuannya memperkenalkan studio dan pelukis, mengikuti pengaruh Henry, lalu melihat kekaguman Dorian berubah menjadi takut. Simpan wajah pada kanvas sampai SH10 di adegan ini.
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
+**RR_DG001 · V4.5 kandidat · 26 Desember 2026** · 16 shot · 00:00:40.140–00:01:39.230 · 59,090 detik. Tujuannya memperkenalkan studio dan pelukis, mengikuti pengaruh Henry, lalu melihat kekaguman Dorian berubah menjadi takut. Simpan wajah pada kanvas sampai SH10 di adegan ini.
 
 ## 1 · Siapkan proyek dan master
 
@@ -20,8 +22,8 @@
 ## 2 · Buat, periksa dan simpan gambar
 
 1. Buka **Create with AI → Create Video From Prompt**. Pilih **Image Type → Other** sebelum menyalakan **Use Creative mode**. Tipe terkunci setelah Creative aktif pada sesi uji. Matikan **Automatically enhance my image prompt** dan **Share this in the public gallery** setiap kali membuka formulir.
-2. Aktifkan **Use Consistent Character** untuk membuka slot, termasuk saat memakai benda atau ruang. Klik **Reference Photo → Recap Reads → pilih master sesuai ID → Choose**. Kosongkan **Reference Photo 2** untuk seluruh jalur utama. Gunakan ikon sampah kecil pada thumbnail formulir untuk melepas referensi lama. Jangan hapus berkas di My Media. Periksa gambar aktif, jangan hanya mengandalkan nama.
-3. Baca tujuan dan cek stok yang telah disetujui sebelum membuat baru. Untuk SS baru, tempel seluruh isi satu blok **IMAGE PROMPT** ke **Image Prompt** tanpa pagar kode. Klik **Create Image** sekali. Tunggu kedua kandidat selesai. Buka ukuran besar. Tolak wajah ganda, proporsi atau usia berubah, anatomi salah, foto live-action, plastik mengilap, kartun berlebihan, teks atau cahaya berbalik. Periksa daftar khusus setiap shot.
+2. Aktifkan **Use Consistent Character** untuk membuka slot, termasuk saat memakai benda atau ruang. Klik **Reference Photo → Recap Reads → pilih master sesuai ID → Choose**. Kosongkan **Reference Photo 2** untuk SS. Khusus CL003 pilih P01 di slot pertama dan P02 di slot kedua, lalu kosongkan slot kedua setelah selesai. Gunakan ikon sampah kecil pada thumbnail formulir untuk melepas referensi lama. Jangan hapus berkas di My Media. Periksa gambar aktif, jangan hanya mengandalkan nama.
+3. Baca tujuan dan cek stok yang telah disetujui sebelum membuat baru. Untuk SS atau MS baru, tempel seluruh isi satu blok **IMAGE PROMPT** ke **Image Prompt** tanpa pagar kode. Klik **Create Image** sekali. Tunggu kedua kandidat selesai. Buka ukuran besar. Tolak wajah ganda, proporsi atau usia berubah, anatomi salah, foto live-action, plastik mengilap, kartun berlebihan, teks atau cahaya berbalik. Periksa daftar khusus setiap shot.
 4. Jika keduanya gagal, koreksi satu masalah dan ulang QC gambar. Jangan meminta video memperbaiki still. Klik kandidat yang lolos hingga muncul centang. **Simpan lewat ikon disket sebelum membuat video**. Pastikan ada di **My AI Images**, unduh salinan resolusi penuh, catat ID dan pastikan persetujuan opening. Jika menggunakan still tersimpan, pilih ulang sebagai gambar aktif I2V dan periksa thumbnail.
 
 ## 3 · Jalankan video dan tangani kegagalan
@@ -34,7 +36,7 @@
 
 ## 4 · Ikuti jalur utama berurutan
 
-SS berarti satu shot kontinu. CU adalah close-up, MCU lebih lebar hingga dada. Metode B memakai gambar mandiri, C menuntut kontak fisik. Jalankan SH01–10 satu per satu, SH11–12 sekali bersama. Lewati generator SH13 bila crop memadai, lalu kerjakan SH14–16. Total 15 unit editorial, 14 permintaan video unik jika memakai ulang SH10. CL003 dan review dua tokoh SH06–07 di luar rangkaian. Semua waktu gambar merupakan rencana. OUT eksklusif. Lokal nol sama dengan 00:00:40.140 pada timeline film. Bukti sesi mengacu pada prompt uji terdahulu, sedangkan blok produksi berikut sudah disesuaikan dengan RR-S01 V1.2.
+SS berarti satu shot kontinu. CU adalah close-up, MCU lebih lebar hingga dada. Metode B memakai gambar mandiri, C menuntut kontak fisik. Jalankan SH01–02, pilih jalur SH03–04, lanjut SH05–10, SH11–12 sekali bersama. Lewati generator SH13 bila crop memadai, lalu kerjakan SH14–16. Jika SH13 memakai ulang SH10, jalur SS butuh 14 video untuk 15 unit, jalur CL003 butuh 13 video untuk 14 unit. Sebelum SH03, jalankan [CL003](RR_DG001_SC03_CL003.md) bila lolos pemeriksaan close-up. Isi kedua slot khusus MS. Jika lolos video, lewati dua SS dan lanjut SH05. Review SH06–07 tetap opsional. Semua waktu gambar merupakan rencana. OUT eksklusif. Lokal nol sama dengan 00:00:40.140 pada timeline film. Bukti sesi mengacu pada prompt uji terdahulu, sedangkan blok produksi berikut sudah disesuaikan dengan RR-S01 V1.2.
 
 ### SH01 · Ruang kerja Basil
 
@@ -132,14 +134,56 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Basil alone, 38–45, long face, warm brown eyes, waved dark hair, short full beard and moustache. Brown coat, olive-black waistcoat, cream shirt, plain cravat. At left looking right, lips closed. Show his right wrist and natural grip on one wooden brush, bristles touching the painted front at far right. Victorian studio, ivory and walnut. Landscape 16:9 medium three-quarter view along the fixed canvas edge from the painter’s side. Warm daylight from left. Show only a thin olive and umber strip. No recognizable art, self-portrait, landscape, extra fingers, reflections or text.
+Basil alone. At left looking right, lips closed. Show his right wrist and natural grip on one wooden brush, bristles touching the painted front at far right. Victorian studio, ivory and walnut. Landscape 16:9 medium three-quarter view along the fixed canvas edge from the painter’s side. Warm daylight from left. Show only a thin olive and umber strip. No recognizable art, self-portrait, landscape, extra fingers, reflections or text.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Use the selected image as the exact opening frame. One continuous silent shot. Locked camera. Basil holds his gaze right, lips closed. His wrist draws the bristles down one brush width on the painted surface and rests there. Preserve the full beard, hand, brush, canvas, painterly texture and light. No new subject, cut or sound.
+Use the selected image as the exact opening frame. One continuous silent shot. Locked camera. Basil holds his gaze right, lips closed. His wrist draws the bristles down one brush width on the painted surface and rests there. Preserve identity, hand, brush, canvas, painterly texture and light. No new subject, cut or sound.
 ```
+
+### Pilihan sebelum SH03 · RR_DG001_SC03_CL003 · MS-2 bersyarat
+
+CUE_003 · Absolut 00:00:45.650 → 00:00:54.901 · Lokal 00:00:05.510 → 00:00:14.761. Gunakan Reference Photo 1 P01 Dorian kanan dan Reference Photo 2 P02 Basil kiri. Kedua wajah harus besar, tajam, utuh dan tidak terhalang dalam close-up yang sama. Jika tidak, lewati video MS dan gunakan kedua SS di bawah.
+
+#### IMAGE PROMPT
+
+```text
+Reference 1 defines Dorian alone. Reference 2 defines Basil alone. Preserve their individual appearance and wardrobe from their respective references.
+
+Premium cinematic painterly stylized realism.
+Sophisticated three-dimensional animated storytelling with believable
+human anatomy appropriate to each character's age, mature artistic
+design and subtle facial stylization. Natural facial proportions,
+moderately sized expressive eyes, subtle asymmetry and emotionally
+authentic expressions.
+Organic artistic skin shading, delicate surface variation and visible
+brush-like treatment on hair, skin, fabric and environmental materials.
+Sculpted painterly hair, rich tactile fabrics, dimensional forms and
+handcrafted artistic rendering throughout the entire world.
+A balanced fusion of cinematic realism, painterly digital art and
+sophisticated 3D animation. Physically inspired cinematic lighting,
+atmospheric depth, soft natural shadows, controlled highlights and
+refined color grading. Preserve the approved degree of stylization
+under every camera angle, expression and lighting condition.
+Not photorealistic live-action, photographic skin or photographic
+backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
+doll-like faces, oversized eyes or heads, glossy plastic rendering,
+excessive beauty retouching or flat 2D illustration.
+
+
+
+Late Victorian England, landscape 16:9. Eye-level tight close-up two-shot favoring seated Dorian on the right looking left. Basil stands on the left by the easel looking slightly down and right with quiet pride. Keep brush, hands and canvas surface outside the crop. Ivory studio, walnut chair, tall window lighting from the left. Frame both faces in close-up together. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No identity transfer, duplicate person, collage, writing or watermark.
+```
+
+#### VIDEO PROMPT
+
+```text
+Open on the exact supplied two-shot. For about 3.628 seconds Dorian blinks and lifts his gaze a fraction toward Basil. HARD CUT to a clean three-quarter close-up of Basil on the left looking right. His pride settles into thoughtful concern. Hold this composition for the remaining 6.372 seconds. Keep the axis, screen sides, distinct faces, costumes, painterly brushwork and light fixed. Retain full foreheads and chins with comfortable headroom and shoulders visible. Lips stay naturally closed. No articulation, head rotation, orbit, face blending, overlap, dissolve, extra cut, text or audio. Settle and hold.
+```
+
+Minta 10 detik sekali. Pakai 9251 ms, cut +3628 ms pada 00:00:49.278. Periksa identitas dan gerak sebelum, saat dan sesudah cut. Jika lolos, lewati SH03_SS dan SH04_SS lalu lanjut SH05. Jika gagal identitas, gerak atau timing, catat penolakan dan gunakan kedua SS. Take lama ditolak karena identitas berubah. Prompt baru belum diuji.
 
 ### SH03 · Model muda
 
@@ -147,7 +191,7 @@ Use the selected image as the exact opening frame. One continuous silent shot. L
 
 > a beautiful, inexperienced young man who fascinates him.
 
-PRIMARY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
+FALLBACK ONLY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
 
 - Absolut IN → OUT · 00:00:45.650 → 00:00:49.278
 - Lokal IN → OUT · 00:00:05.510 → 00:00:09.138
@@ -156,7 +200,7 @@ PRIMARY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
 - **Tolak** · Dahi berkerut dini, pandangan turun, tokoh kedua atau lukisan terlihat.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Setelah kedip, mata sedikit terangkat lalu diam. Cut ke Basil pada 00:00:49.278.
 - **Pemulihan** · Pilih bagian santai tanpa takut dini. Bila terlalu pendek, gunakan still approved setelah review.
-- **Bukti sesi VE2512-03s** · PREVIEW SAMPLED. 03s sempat tampak terlalu serius. CL003 ditolak karena identitas Basil berubah. QC gerak, suara dan keputusan produser masih tertunda.
+- **Bukti sesi VE2512-03s** · PREVIEW SAMPLED. 03s sempat tampak terlalu serius. Take lama CL003 ditolak karena identitas Basil berubah. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
 #### IMAGE PROMPT
@@ -184,7 +228,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Seated on the right in the walnut posing chair, quietly absorbed, eyes slightly up left at the unseen painter. Eye-level medium close-up, relaxed brow, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Seated on the right in the walnut posing chair, quietly absorbed, eyes slightly up left at the unseen painter. Eye-level medium close-up, relaxed brow, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -199,7 +243,7 @@ Use the selected image as the exact opening frame. One continuous painterly 3D a
 
 > The painter has invested more of himself in the portrait than he is willing to admit.
 
-PRIMARY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 ms**.
+FALLBACK ONLY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 ms**.
 
 - Absolut IN → OUT · 00:00:49.278 → 00:00:54.901
 - Lokal IN → OUT · 00:00:09.138 → 00:00:14.761
@@ -236,13 +280,13 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Basil, 38–45, mature long face, warm brown eyes, dark waved hair, short full beard and moustache. Deep brown coat, olive-black waistcoat, cream shirt and plain cravat. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Basil. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. The faint pride leaves his mouth as his brow gently gathers in concern. He holds the same rightward gaze. Keep his full beard and moustache intact. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. The faint pride leaves his mouth as his brow gently gathers in concern. He holds the same rightward gaze. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```
 
 ### SH05 · Henry di pintu
@@ -288,7 +332,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-One Lord Henry, 35–45, angular cheeks, dark hazel eyes, dark side-parted hair and facial hair exactly as supplied. Black coat, dark green waistcoat, ivory shirt, dark tie. Just inside the doorway at left, amused curiosity, eyes screen right toward unseen Dorian. Eye-level medium close-up with looking room on the right. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+One Lord Henry. Just inside the doorway at left, amused curiosity, eyes screen right toward unseen Dorian. Eye-level medium close-up with looking room on the right. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -340,7 +384,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-One Lord Henry, 35–45, angular cheeks, dark hazel eyes, dark side-parted hair and facial hair exactly as supplied. Black coat, dark green waistcoat, ivory shirt, dark tie. Already seated on the left looking right with poised amusement, neutral brow before a slight lift. Three-quarter chest-up view. Keep doorway offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+One Lord Henry. Already seated on the left looking right with poised amusement, neutral brow before a slight lift. Three-quarter chest-up view. Keep doorway offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -392,7 +436,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Seated on the right in the same walnut posing chair, listening intently to someone offscreen left. Relaxed eyebrows. Tight eye-level close-up, hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Seated on the right in the same walnut posing chair, listening intently to someone offscreen left. Relaxed eyebrows. Tight eye-level close-up, hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -496,7 +540,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Still seated on the right in the same walnut posing chair looking left, thoughtful and slightly uneasy without alarm. Eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Still seated on the right in the same walnut posing chair looking left, thoughtful and slightly uneasy without alarm. Eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -548,7 +592,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Straight-on medium view of the original full-length oil portrait upright on the wooden easel. Entire tall carved antique-gold frame visible, exact proportions, serene youthful painted face, fixed gaze, dark green painted ground. No living people, other art, damage, restoration or reflection. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
+Straight-on medium view of the original full-length oil portrait upright on the wooden easel. Entire tall carved antique-gold frame visible, exact proportions, serene painted face, fixed gaze, dark green painted ground. No living people, other art, damage, restoration or reflection. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -602,13 +646,13 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing on the right looking off left with a faint closed smile of admiration. Eye-level three-quarter chest-up view with comfortable headroom for a tighter face crop. Hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing on the right looking off left with a faint closed smile of admiration. Eye-level three-quarter chest-up view with comfortable headroom for a tighter face crop. Hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Open on the exact supplied medium close-up. At eye level Dorian stands still looking offscreen left. Over the first two seconds his faint closed smile disappears and his inner brows draw together in quiet fear. Sustain the worry as only his eyes lower slightly toward the lower left, then settle into a clean hold through nine seconds. Keep his chin level, lips naturally closed, the portrait offscreen and the camera locked. Preserve his face, collar, daylight and painterly brushwork. No returning smile, cut, zoom, text or audio.
+Open on the exact supplied medium close-up. At eye level Dorian stands still looking offscreen left. Over the first two seconds his faint closed smile disappears and his inner brows draw together in quiet fear. Sustain the worry as only his eyes lower slightly toward the lower left, then settle into a clean hold through nine seconds. Keep his chin level, lips naturally closed, the portrait offscreen and the camera locked. Preserve his reference identity, daylight and painterly brushwork. No returning smile, cut, zoom, text or audio.
 ```
 
 ### SH12 · Harga sebuah keinginan
@@ -678,7 +722,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Extreme frontal detail of the original painted eyes and mouth filling the frame. Keep the exact youthful expression, pigment, canvas weave and brushwork. Do not reshape the frame or repaint any detail. No new border, living person or reflection. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
+Extreme frontal detail of the original painted eyes and mouth filling the frame. Keep the exact expression, pigment, canvas weave and brushwork. Do not reshape the frame or repaint any detail. No new border, living person or reflection. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -730,7 +774,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing right looking slightly down left with restrained fear, jaw relaxed. Tight eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing right looking slightly down left with restrained fear, jaw relaxed. Tight eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -834,7 +878,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing on the right, gaze lowered toward bottom left, reflective and quiet. Eye-level chest-up view, head steady, shoulders relaxed. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing on the right, gaze lowered toward bottom left, reflective and quiet. Eye-level chest-up view, head steady, shoulders relaxed. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -891,7 +935,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing on the right looking off left with a faint closed smile of admiration. Eye-level three-quarter close-up. Keep the entire face inside the frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing on the right looking off left with a faint closed smile of admiration. Eye-level three-quarter close-up. Keep the entire face inside the frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -929,7 +973,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing on the right looking off left in quiet fear, inner brows drawn together, chin level, no smile. Eye-level three-quarter chest-up view, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing on the right looking off left in quiet fear, inner brows drawn together, chin level, no smile. Eye-level three-quarter chest-up view, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

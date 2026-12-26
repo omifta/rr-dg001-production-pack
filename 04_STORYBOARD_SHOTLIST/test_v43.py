@@ -1,13 +1,83 @@
 """Synthetic mode fixtures plus the real shared-source card. Run with python3 -B."""
+from itertools import product
 import re
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
+from validate_v43 import check_identity, check_mapping, select_route, validate_routes
 from validate_v43 import D, read, validate_clip, validate_sc03
 
 A, B = 'RR_DG001_SC03_SH06', 'RR_DG001_SC03_SH07'
 ASSETS = {'P01', 'P02', 'P03', 'O05'}
 STAGES = 'Stage A · P01|P03 → APPROVED · fixture-A\nStage B · A|P02 → APPROVED · fixture-B'
+
+
+class ReferenceTests(unittest.TestCase):
+    def setUp(self):
+        self.routes = read(D / 'CONDITIONAL_ROUTES.csv')
+        self.shots = read(D / 'SHOT_LIST.csv')
+        self.clips = read(D / 'GENERATION_CLIPS.csv')
+
+    def test_identity(self):
+        for example in ('young Dorian', 'age 21', 'blue eyes', 'bearded', 'green dress',
+                        'white shirt', 'blond hair', 'thin face', 'pale skin', 'slender build'):
+            with self.subTest(example=example), self.assertRaises(AssertionError):
+                check_identity(example, 'STYLE', 'fixture')
+        check_identity('STYLE. Basil looks left and blinks. Warm daylight.', 'STYLE', 'fixture')
+
+    def test_reference_order(self):
+        with self.assertRaises(AssertionError):
+            check_mapping('Reference 1 Basil. Reference 2 Dorian.', ['P01', 'P02'])
+
+    def test_exclusive_routes(self):
+        self.assertEqual(len(self.routes), 5)
+        for route in self.routes:
+            faces = route['required_faces'].split('|')
+            good = dict.fromkeys(faces, True)
+            ms = [route['ms_clip_id']]
+            ss = route['ss_clip_ids'].split('|')
+            self.assertEqual(select_route(route, {}), [])
+            self.assertEqual(select_route(route, good), ms)
+            self.assertEqual(select_route(route, good, 'PASS'), ms)
+            for face in faces:
+                self.assertEqual(select_route(route, {**good, face: False}), ss)
+            for reason in ('IDENTITY', 'MOTION', 'TIMING'):
+                self.assertEqual(select_route(route, good, reason), ss)
+
+    def test_all_route_combinations(self):
+        held = {k for r in self.routes for k in r['base_clip_ids'].split('|')}
+        fixed = {c['clip_id']: c['editorial_shot_ids'].split('|') for c in self.clips
+                 if c['clip_id'] not in held}
+        for flags in product([False, True], repeat=5):
+            sources = fixed.copy()
+            for route, ok in zip(self.routes, flags):
+                selected = select_route(route, dict.fromkeys(route['required_faces'].split('|'), ok))
+                ids = route['shot_ids'].split('|')
+                self.assertFalse(set(selected).intersection(sources))
+                if ok:
+                    sources[selected[0]] = ids
+                else:
+                    sources.update(zip(selected, [[i] for i in ids]))
+            self.assertEqual(len(sources), 124 - sum(flags))
+            self.assertCountEqual([s for group in sources.values() for s in group],
+                                  [s['shot_id'] for s in self.shots])
+
+    def test_missing_fallback(self):
+        broken = [dict(self.routes[0], ss_clip_ids=''), *self.routes[1:]]
+        with self.assertRaises(AssertionError):
+            validate_routes(broken, self.clips, self.shots)
+
+    def test_tutorial_drift(self):
+        original = Path.read_text
+
+        def altered(path):
+            text = original(path)
+            return text.replace('Use Reference 1', 'Incorrect reference') if path.name == 'Tutorial-SC03.md' else text
+
+        with patch.object(Path, 'read_text', altered), self.assertRaises(AssertionError):
+            validate_sc03([c for c in self.clips if c['scene_id'] == 'SC03'],
+                          [s for s in self.shots if s['scene_id'] == 'SC03'])
 
 
 class ClipTests(unittest.TestCase):

@@ -1,6 +1,8 @@
-# SC05 · Rahasia di ruang atas · V4.3
+# SC05 · Rahasia di ruang atas · V4.5
 
-[Mulai dan QC](../MULAI-v4.3.md) · Periksa relokasi, lompatan tahun dan kunci. Baca dari atas. Satu video per baris setelah cek reuse. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
+[Mulai dan QC](../MULAI-v4.3.md) · Periksa relokasi, lompatan tahun dan kunci. Baca dari atas. Cek reuse dan pilih MS atau dua SS sebelum antre. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
 
 Pisahkan pintu, buku kuning, koleksi dan tangan. Gunakan insert untuk lompatan waktu. Dorian tetap muda. PS-01 dan PS-02 memakai master terpisah. Cek posisi cincin tanpa flip.
 
@@ -9,7 +11,7 @@ Pisahkan pintu, buku kuning, koleksi dan tangan. Gunakan insert untuk lompatan w
 - **L05-D** · Soft morning daylight from left window, ivory and walnut, neutral-warm skin, modest contrast.
 - **L02-A** · Warm side-window daylight with understated amber fill, refined emerald and antique gold, soft natural shadows.
 
-|Primer|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
+|Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC05_SH01.md) | SH01 | CUE_011 | SS | PS-01 / L04 | 4 | — | SC05-HY01 |
 | [CL002](RR_DG001_SC05_SH02.md) | SH02 | CUE_011 | SS | O04 / L04 | 4 | — | SC05-HY01 |

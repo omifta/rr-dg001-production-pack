@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH05 · V4.4 kandidat
+# RR_DG001_SC03_SH05 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -47,7 +47,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-One Lord Henry, 35–45, angular cheeks, dark hazel eyes, dark side-parted hair and facial hair exactly as supplied. Black coat, dark green waistcoat, ivory shirt, dark tie. Just inside the doorway at left, amused curiosity, eyes screen right toward unseen Dorian. Eye-level medium close-up with looking room on the right. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+One Lord Henry. Just inside the doorway at left, amused curiosity, eyes screen right toward unseen Dorian. Eye-level medium close-up with looking room on the right. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

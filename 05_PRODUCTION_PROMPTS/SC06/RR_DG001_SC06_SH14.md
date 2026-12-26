@@ -33,7 +33,7 @@ CU, eye level · Earlier Basil reaction image, pleading face in same schoolroom;
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Basil Hallward identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -58,7 +58,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: heavy dark brown coat, charcoal waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
+Exactly one visible living human face: Basil Hallward. No other visible face, no person in reflection.
 Earlier Basil reaction image, pleading face in same schoolroom; editorial recall.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.
@@ -72,7 +72,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style.
+Reference 1: approved master, sole authority for Basil Hallward identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -97,7 +97,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: heavy dark brown coat, charcoal waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
+Exactly one visible living human face: Basil Hallward. No other visible face, no person in reflection.
 Earlier Basil reaction image, pleading face in same schoolroom; editorial recall.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall.

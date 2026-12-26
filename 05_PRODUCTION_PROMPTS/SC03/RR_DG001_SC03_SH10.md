@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH10 · V4.4 kandidat
+# RR_DG001_SC03_SH10 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -47,7 +47,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Straight-on medium view of the original full-length oil portrait upright on the wooden easel. Entire tall carved antique-gold frame visible, exact proportions, serene youthful painted face, fixed gaze, dark green painted ground. No living people, other art, damage, restoration or reflection. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
+Straight-on medium view of the original full-length oil portrait upright on the wooden easel. Entire tall carved antique-gold frame visible, exact proportions, serene painted face, fixed gaze, dark green painted ground. No living people, other art, damage, restoration or reflection. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

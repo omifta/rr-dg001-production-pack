@@ -58,10 +58,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
-One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
+Exactly one visible right hand. No face, injury or body detail beyond the hand.
+One motionless right hand rests at floor level as shown in the reference. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
 
-Only the sleeve edge and adjacent schoolroom floorboards surround the still aged hand.
+Show only the hand and adjacent schoolroom floorboards.
 Horizontal 16:9 animated feature-film frame, ECU, floor level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.
@@ -97,10 +97,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
-One still aged right hand extends from a dark sleeve at floor level. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
+Exactly one visible right hand. No face, injury or body detail beyond the hand.
+One motionless right hand rests at floor level as shown in the reference. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored. No wound or further body detail.
 
-Only the sleeve edge and adjacent schoolroom floorboards surround the still aged hand.
+Show only the hand and adjacent schoolroom floorboards.
 Horizontal 16:9 animated feature-film frame, ECU, floor level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Same schoolroom geometry, restrained dawn-neutral window light and warm ambient bounce; severe but readable contrast, no flicker.

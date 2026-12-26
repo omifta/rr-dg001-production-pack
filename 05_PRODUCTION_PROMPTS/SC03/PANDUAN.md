@@ -1,10 +1,12 @@
-# SC03 · Studio Basil · V4.5 kandidat
+# SC03 · Studio Basil · V4.6 kandidat
+
+> **V4.6 · SC03** · [Panduan FIN dan hasil uji](FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
 
 > [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
 
 [Tutorial mandiri](Tutorial-SC03.md) · [Mulai dan QC](../MULAI-v4.3.md) · [Manifest](../../04_STORYBOARD_SHOTLIST/GENERATION_CLIPS.csv) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md)
 
-Tabel memuat 15 unit dasar untuk 16 shot. Jika CL003 lolos, ganti baris SH03_SS dan SH04_SS dengan satu video 10 dtk dari P01 dan P02. SS berarti satu take tanpa cut internal. HY menyambung sumber independen di editor. Simpan still yang lolos sebelum I2V. Gunakan slot sesuai tabel, cek O08 untuk kuas SH02 dan L01 untuk geometri di luar slot. L01-D memakai cahaya hangat netral dari jendela kiri, bayangan lembut, gading dan walnut. Gunakan SH11 yang disetujui sebagai pembanding tekstur bila tersedia.
+Tabel memuat 15 unit dasar untuk 16 shot. Jika CL003 lolos, ganti baris SH03_SS dan SH04_SS dengan satu video 10 dtk dari P02 lalu P01. SS berarti satu take tanpa cut internal. HY menyambung sumber independen di editor. Simpan still yang lolos sebelum I2V. Gunakan slot sesuai tabel, cek O08 untuk kuas SH02 dan L01 untuk geometri di luar slot. L01-D memakai cahaya hangat netral dari jendela kiri, bayangan lembut, gading dan walnut. Gunakan SH11 yang disetujui sebagai pembanding tekstur bila tersedia.
 
 |Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik diminta|Cut internal|Rangkaian|
 |---|---|---|---|---|---:|---|---|

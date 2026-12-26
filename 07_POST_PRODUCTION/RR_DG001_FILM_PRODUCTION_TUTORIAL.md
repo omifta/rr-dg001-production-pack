@@ -1,5 +1,7 @@
 # RECAPSREADS — COMPLETE FILM PRODUCTION TUTORIAL V1.0
 
+> **V4.6 · SC03** · [Panduan FIN dan hasil uji](../05_PRODUCTION_PROMPTS/SC03/FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
+
 **RR_DG001_REV_002 · 9 Desember 2026 · Bahasa operator: Indonesia**
 
 Manual kerja untuk *The Picture of Dorian Gray*, novel revisi 1891 karya Oscar Wilde. Status sumber adalah snapshot `main` pada merge PR #2 (`b98773f`); periksa keputusan produser terbaru sebelum produksi. Manual ini tidak menyetujui aset, cut, hak, atau gate. Jika instruksi bertentangan, ikuti [AGENTS.md](../AGENTS.md) dan minta keputusan produser; jangan mendesain ulang diam-diam.

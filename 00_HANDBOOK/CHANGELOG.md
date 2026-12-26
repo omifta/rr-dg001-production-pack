@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## 27 Desember 2026 · SC03 FIN V4.6
+
+[Uji FIN](../05_PRODUCTION_PROMPTS/SC03/FIN-V46.md) mencatat pertukaran posisi dan variasi cut. Khusus CL003, pasang Basil P02 kiri lalu Dorian P01 kanan. Urutan editorial tetap Dorian lalu Basil. Take A menunggu QC, A2 ditolak karena dissolve. Uji statis melalui test_v43.py dan validate_v43.py. Belum ada persetujuan final.
+
 ## 26 Desember 2026 · RR_DG001_REFERENCE_ONLY_MULTISHOT_V45
 
 Kandidat [V4.5](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) menempatkan identitas pada master dan menetapkan lima pasangan MS bersyarat dengan dua SS cadangan. Kegagalan identitas CL003 lama tetap tercatat. Uji statis melalui validate_v43.py dan test_v43.py. Belum ada render atau persetujuan baru.

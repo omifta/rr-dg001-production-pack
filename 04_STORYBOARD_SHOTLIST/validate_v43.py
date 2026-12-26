@@ -1,4 +1,4 @@
-"""Run from repository root with python3. V4.5 static checks, including legacy V4.3 routes."""
+"""Run from repository root with python3. V4.6 static checks, including legacy V4.3 routes."""
 import csv
 import hashlib
 import re
@@ -206,6 +206,8 @@ def validate_sc03(clips, shots):
         assert primary.count(section) == 1, c['clip_id']
     control, video = prompts(scene / (prefix + 'CL003.md'))
     assert 'MS-2 bersyarat' in control and 'REJECT IDENTITY' in control
+    assert 'DORIAN_GRAY_FIN' in control and 'Ref 1 / 2 = P02 / P01' in control
+    assert 'Reference Photo 1 P02 Basil kiri dan Reference Photo 2 P01 Dorian kanan' in primary
     assert video.count('HARD CUT') == 1 and 'PRIMARY' not in control
     for block in re.findall(r'```text\n(.*?)\n```', control, re.S):
         assert primary.count(block) == 1
@@ -287,7 +289,10 @@ def validate_routes(routes, clips, shots):
         refs = r['reference_slots'].split('|')
         faces = list(dict.fromkeys([a['character_id'], b['character_id']]))
         assert faces == r['required_faces'].split('|')
-        assert refs == (faces if len(faces) == 2 else [faces[0], a['ref2']])
+        expected_slots = faces if len(faces) == 2 else [faces[0], a['ref2']]
+        if key == 'RR_DG001_SC03_CL003':
+            expected_slots = ['P02', 'P01']  # Spatial order differs from editorial order.
+        assert refs == expected_slots
         if key != names[0]:
             for col, src in [('reference_slots','reference_asset_ids'), ('cut_ms','intended_internal_cuts_ms'),
                              ('ss_clip_ids','fallback_clip_ids'), ('ms_seconds','generation_duration_seconds')]:
@@ -297,7 +302,13 @@ def validate_routes(routes, clips, shots):
         image = text.split('```text\n')[1].split('```')[0]
         check_mapping(image, refs)
         assert 'MS bersyarat' in text and f"{r['ms_seconds']} dtk" in text
-        assert all(word in image.lower() for word in ('close-up', 'large', 'sharp', 'unobstructed')), path
+        if key == 'RR_DG001_SC03_CL003':
+            assert all(term in image for term in ('LEFT side of the screen: Reference 1, Basil',
+                       'RIGHT side of the screen: Reference 2, Dorian', 'tight head-and-shoulders close-up',
+                       'both sharp', 'both eyes clear'))
+            assert 'HARD CUT at 3.628 seconds.' in video and 'SHOT 2' in video
+        else:
+            assert all(word in image.lower() for word in ('close-up', 'large', 'sharp', 'unobstructed')), path
         assert video.count('HARD CUT') == 1 and f'{cut}–{duration} ms · HARD CUT' in text
         if key == names[0]:
             candidate = dict(production_mode='MS-2', internal_shot_count=2, image_stages=1,
@@ -348,7 +359,7 @@ if __name__ == '__main__':
     digest = hashlib.sha256()
     for path in sorted(P.glob('SC*/*.md')):
         digest.update(str(path).encode() + b'\0' + path.read_bytes() + b'\0')
-    assert digest.hexdigest() == '503ba4eac0188ac63fbdf3d49207cc3d3765136d9ce6d03431f90954565e935e', 'Unexpected scene file changes'
+    assert digest.hexdigest() == 'd2ca96bbf4110551d204855d875cacb35f4ecc473479a0143440feb9426afa7a', 'Unexpected scene file changes'
     locked.extend(str(D / name) for name in (
         'SCENE_SUMMARY.csv', 'SHOT_LIST.csv', 'AUDIO_TO_SHOT_CONFORM.csv', 'ASSET_REGISTRY.csv', 'CUE_TO_SHOT_MAP.csv'))
     subprocess.run(['git', 'diff', '--exit-code', BASE, '--', *locked], check=True)
@@ -471,7 +482,7 @@ if __name__ == '__main__':
         for target in re.findall(r'\]\(([^)\n]+)\)', re.sub(r'```.*?```', '', s, flags=re.S)):
             if not target.startswith(('http:', 'https:', '#', 'mailto:')):
                 assert (path.parent / target.split('#')[0]).exists(), (path, target)
-    print('V4.5: 5 conditional routes OK. SC03: 16 shots / 59090 ms / 14 or 15 units. Base manifest:')
+    print('V4.6: 5 conditional routes OK. SC03: 16 shots / 59090 ms / 14 or 15 units. Base manifest:')
     print(len(clips), Counter(c['production_mode'] for c in clips), cursor, 'ms')
     print('Image stages', sum(int(c['image_stages']) for c in clips),
           'HY', len({c['hy_sequence'] for c in clips} - {''}),

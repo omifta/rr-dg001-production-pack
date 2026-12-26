@@ -1,5 +1,7 @@
 # V4.5 · Produksi dari referensi · 26 Desember 2026
 
+> **V4.6 · SC03** · [Panduan FIN dan hasil uji](SC03/FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
+
 Kandidat untuk 10 scene. Berlaku pada kartu produksi dan tutorial. Arsip render, prompt pembuatan master, narasi dan deskripsi QC tetap menjadi catatan terpisah.
 
 ## Identitas
@@ -20,7 +22,7 @@ Gunakan MS pada pasangan di bawah bila semua wajah terlihat dekat, tajam dan ter
 |[SC07 CL002](SC07/RR_DG001_SC07_CL002.md)|[SC07 SH02](SC07/RR_DG001_SC07_SH02.md)|[SC07 SH03](SC07/RR_DG001_SC07_SH03.md)|
 |[SC07 CL003](SC07/RR_DG001_SC07_CL003.md)|[SC07 SH04](SC07/RR_DG001_SC07_SH04.md)|[SC07 SH05](SC07/RR_DG001_SC07_SH05.md)|
 
-SC03 CL003 memakai P01 di kanan dan P02 di kiri. Minta 10 detik dengan satu cut pada +3,628 detik. Pakai 9,251 detik. Jika gagal, pakai P01 selama 3,628 detik dari permintaan 4 detik dan P02 selama 5,623 detik dari permintaan 6 detik. Cut absolut 00:00:49.278. Manifest tetap memuat SS sebagai dasar penjadwalan. Saat CL003 lolos, gantikan kedua baris itu sebelum menjalankan antrean. CL011 tetap satu pengambilan kontinu dengan perubahan crop di editor. Kartu REVIEW memerlukan keputusan terpisah.
+SC03 CL003 memakai slot 1 P02 kiri lalu slot 2 P01 kanan. Urutan shot tetap SH03 Dorian lalu SH04 Basil. Minta 10 detik dengan satu cut pada +3,628 detik. Pakai 9,251 detik. Jika gagal, pakai P01 selama 3,628 detik dari permintaan 4 detik dan P02 selama 5,623 detik dari permintaan 6 detik. Cut absolut 00:00:49.278. Manifest tetap memuat SS sebagai dasar penjadwalan. Saat CL003 lolos, gantikan kedua baris itu sebelum menjalankan antrean. CL011 tetap satu pengambilan kontinu dengan perubahan crop di editor. Kartu REVIEW memerlukan keputusan terpisah.
 
 ## Penjadwalan eksklusif
 

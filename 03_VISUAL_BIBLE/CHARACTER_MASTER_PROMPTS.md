@@ -155,10 +155,10 @@ No laboratory props, no extra character, no text, no watermark.
 Premium cinematic painterly stylized realism. Sophisticated 3D animated character rendering with subtle stylization, organic skin shading, sculpted painterly hair and tactile fabrics. Never live-action.
 
 [CHARACTER IDENTITY]
-Exactly one fictional young English country woman, apparent age 18 to 21. HETTY MERTON. Open friendly face, medium-brown or dark-blonde hair, clear honest eyes, healthy fair complexion with a natural outdoor warmth, slender unpretentious build, simple sincere expression. She should feel kind, unguarded and grounded.
+Exactly one fictional young English country woman, apparent age 18 to 21. HETTY MERTON. Softer, slightly rounder face with fuller youthful cheeks, softer rounded chin, slightly shorter nose with a gently upturned rounded tip, softly arched lighter brows, clear honest light blue-green eyes. Warm dark honey-blonde hair loosely side-parted and gathered into a simple, thick braid draped forward over her right shoulder. Healthy fair complexion with natural outdoor warmth, rosy cheeks, and a light scattering of natural freckles across the nose and cheeks. Slender unpretentious build, open, kind, unguarded, and grounded expression.
 
 [WARDROBE]
-Modest countryside late Victorian dress in soft earth or sage tones, practical but neat, no luxury ornament.
+Modest, practical countryside late Victorian cotton dress in soft muted sage green with a small plain cream collar, modest gathered sleeves, and plain small buttons down the front. No lace, no luxury ornament, no jewelry, no flower brooch.
 
 [COMPOSITION]
 Vertical 9:16 casting portrait, head to mid-torso, both eyes visible, natural closed lips, plain warm-gray studio background.
@@ -167,7 +167,7 @@ Vertical 9:16 casting portrait, head to mid-torso, both eyes visible, natural cl
 Soft natural daylight feeling, warm and gentle.
 
 [RESTRICTIONS]
-No extra character, no text, no watermark, no over-stylized glamour.
+Completely plain warm-gray studio background with no curtains, no furniture, no books, no flowers, no props, no extra character, no text, no watermark, no over-stylized glamour.
 ```
 
 ## P08 — generic house servant (one face, 9:16)

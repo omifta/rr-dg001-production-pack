@@ -57,7 +57,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Hetty Merton; open face, modest brown hair, youthful adult countryside appearance. Costume: modest sage country dress, cream collar, muted brown trim. No other visible face, no person in reflection.
+Exactly one visible living human face: Hetty Merton; youthful rounded face, light blue-green eyes, natural freckles and warm dark honey-blonde hair in a thick braid over her right shoulder. Costume: modest muted sage cotton dress with a plain cream collar, gathered sleeves and small front buttons. No lace, jewelry or brooch. No other visible face, no person in reflection.
 Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
 
 Late Victorian England, Countryside memory. Quiet hedge-lined lane with open field beyond; no grand house in frame. Show only angle-appropriate elements; approved plate overrides proposed layout.
@@ -96,7 +96,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Hetty Merton; open face, modest brown hair, youthful adult countryside appearance. Costume: modest sage country dress, cream collar, muted brown trim. No other visible face, no person in reflection.
+Exactly one visible living human face: Hetty Merton; youthful rounded face, light blue-green eyes, natural freckles and warm dark honey-blonde hair in a thick braid over her right shoulder. Costume: modest muted sage cotton dress with a plain cream collar, gathered sleeves and small front buttons. No lace, jewelry or brooch. No other visible face, no person in reflection.
 Hetty stands by hedge, modest dress, sincere expression, gaze offscreen left.
 
 Late Victorian England, Countryside memory. Quiet hedge-lined lane with open field beyond; no grand house in frame. Show only angle-appropriate elements; follow the stated room layout.

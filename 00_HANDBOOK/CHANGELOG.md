@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## V4.4 kandidat · 26 Desember 2026 · PR #16
+
+Produser mengizinkan revisi desain P07 Hetty Merton. Selaraskan wajah, kepang di bahu kanan dan gaun HET-C01 pada kedua prompt gambar SC08 SH03. Validator membatasi perubahan pada dua berkas P07 ke versi persis yang ditinjau. Di SC03 SH01, pergeseran easel dalam uji lapangan mendasari penegasan posisi, orientasi dan skala relatif terhadap perabot L01 pada kartu dan tutorial. Validasi statis melalui `validate_v43.py` dan `test_v43.py`. QC visual dan persetujuan hasil render masih tertunda.
+
 ## V4.4 kandidat · 25 Desember 2026 · RR_DG001_REV_SC03_FIELD_TEST_V4_4
 
 [Uji lapangan](../06_RENDER_QC/SC03-FIELD-20261225.md) menunjukkan drift identitas pada CL003, kegagalan render dan risiko geometri. Perbarui RRCH V1.4 kandidat §07.11, panduan, kartu, [tutorial](../05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md), QC Foley dan manifest. [Audit V4.4](../04_STORYBOARD_SHOTLIST/AUDIT_V44.md) menjelaskan hitungan dan validasi statis. Menunggu review produser, verifikasi master, gerak, audio dan conform. RRCH V1.2 tetap aktif.

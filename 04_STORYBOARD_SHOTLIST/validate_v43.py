@@ -209,6 +209,21 @@ def validate_sc03(clips, shots):
     assert re.findall(r'^\| \[([A-Z0-9_]+)\]', guide, re.M) == expected
 
 
+def validate_locked_paths(locked):
+    # PR 16 permits only these exact P07 edits inside the locked directories.
+    expected = {
+        '03_VISUAL_BIBLE/CHARACTER_MASTER_PROMPTS.md': '24ac8dd823938e1122cf65a761b8283529f39ee5',
+        '05_PRODUCTION_PROMPTS/SC08/RR_DG001_SC08_SH03.md': 'de844d1a59912555c3795591435139a64215f218',
+    }
+    changed = subprocess.check_output(
+        ['git', 'diff', '--name-only', '--no-renames', BASE, '--', *locked], text=True
+    ).splitlines()
+    assert set(changed) == set(expected), ('Unexpected or missing locked changes', set(changed) ^ set(expected))
+    for path, blob in expected.items():
+        actual = subprocess.check_output(['git', 'hash-object', path], text=True).strip()
+        assert actual == blob, ('Unexpected change outside the exact P07 revision', path)
+
+
 if not __debug__:
     raise RuntimeError('Run without -O')
 
@@ -220,7 +235,7 @@ if __name__ == '__main__':
     locked.extend(str(scene) for scene in P.glob('SC??') if scene.name != 'SC03')
     locked.extend(str(D / name) for name in (
         'SCENE_SUMMARY.csv', 'SHOT_LIST.csv', 'AUDIO_TO_SHOT_CONFORM.csv', 'ASSET_REGISTRY.csv', 'CUE_TO_SHOT_MAP.csv'))
-    subprocess.run(['git', 'diff', '--exit-code', BASE, '--', *locked], check=True)
+    validate_locked_paths(locked)
     source = subprocess.check_output(['git', 'show', BASE + ':05_PRODUCTION_PROMPTS/SC01/RR_DG001_SC01_SH01.md']).decode()
     dna = re.search(r'Premium cinematic painterly stylized realism\..*?flat 2D illustration\.', source, re.S)[0]
     shots = read(D / 'SHOT_LIST.csv')

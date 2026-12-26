@@ -79,7 +79,8 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Empty wide eye-level view. Keep the established easel center-left at its exact angle and scale. Show only the rear of its stretched canvas with exposed wooden stretcher bars, cross brace and recessed beige fabric backing. The painted front faces away. Thin sheer ivory curtains hang beside the tall left window. Keep the empty green chair right and walnut table at rear. No white front, portrait, people, reflections or furniture changes. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
+Empty wide eye-level view. Preserve the exact easel position, orientation, scale
+and spatial relationship to the surrounding furniture as established in the approved studio reference. The camera sees only the rear of the stretched canvas, including the exposed wooden stretcher bars and backing. Do not relocate, rotate, enlarge or redesign the easel. Show only the rear of its stretched canvas with exposed wooden stretcher bars, cross brace and recessed beige fabric backing. The painted front faces away. Thin sheer ivory curtains hang beside the tall left window. Keep the empty green chair right and walnut table at rear. No white front, portrait, people, reflections or furniture changes. Basil’s late Victorian London studio. Landscape 16:9. Warm-neutral daylight from the left, soft shadows, moderate contrast. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

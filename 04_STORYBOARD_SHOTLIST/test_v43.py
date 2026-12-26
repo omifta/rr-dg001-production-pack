@@ -26,6 +26,15 @@ class ReferenceTests(unittest.TestCase):
                 check_identity(example, 'STYLE', 'fixture')
         check_identity('STYLE. Basil looks left and blinks. Warm daylight.', 'STYLE', 'fixture')
 
+    def test_fin_reference_and_edit_order(self):
+        r = self.routes[0]
+        self.assertEqual(r['reference_slots'], 'P02|P01')
+        self.assertEqual(r['required_faces'], 'P01|P02')
+        self.assertEqual(r['cut_ms'], '3628')
+        self.assertEqual(r['ss_seconds'], '4|6')
+        with self.assertRaises(AssertionError):
+            validate_routes([dict(r, reference_slots='P01|P02'), *self.routes[1:]], self.clips, self.shots)
+
     def test_reference_order(self):
         with self.assertRaises(AssertionError):
             check_mapping('Reference 1 Basil. Reference 2 Dorian.', ['P01', 'P02'])

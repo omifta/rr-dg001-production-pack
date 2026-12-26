@@ -21,12 +21,14 @@ FALLBACK ONLY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 
 - **Tolak** · Janggut menipis atau hilang, tokoh kedua, mata terpejam lama, arah pandang terbalik.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Bangga mereda menjadi khawatir, tatapan kanan bertahan. Cut ke Henry di ambang pintu SH05.
 - **Pemulihan** · Bandingkan rambut dan janggut dengan SH02. Ganti opening yang meleset, gunakan still approved bila perlu.
+- **FIN · 27 Desember** · Cek tatapan mendekati kamera pada 5,63 dtk. Jika mengganggu, ulang gerak dari still yang sama.
 - **Bukti sesi VE2512-04s** · PREVIEW SAMPLED. 04s mempertahankan janggut pada sampel. Kandidat gambar A memunculkan orang lain. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
 #### IMAGE PROMPT
 
 ```text
+Tight head-and-shoulders close-up. Basil alone standing on screen left, looking slightly down to screen right with quiet pride. Both eyes visible, closed lips. His face fills most of the image height. Entire forehead and chin visible. Bottom edge cuts across collarbones. Plain ivory wall only, soft daylight from screen left. Empty space to the right. No furniture, artwork or other people. Landscape 16:9.
 Match Basil Hallward to Reference 1 for facial identity, costume and painterly style.
 
 Premium cinematic painterly stylized realism.
@@ -48,8 +50,6 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-
-Basil. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

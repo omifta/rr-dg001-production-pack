@@ -1,8 +1,10 @@
 # SC03 · Studio Basil di VideoExpress.ai
 
+> **V4.6 · SC03** · [Panduan FIN dan hasil uji](FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
+
 > [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
 
-**RR_DG001 · V4.5 kandidat · 26 Desember 2026** · 16 shot · 00:00:40.140–00:01:39.230 · 59,090 detik. Tujuannya memperkenalkan studio dan pelukis, mengikuti pengaruh Henry, lalu melihat kekaguman Dorian berubah menjadi takut. Simpan wajah pada kanvas sampai SH10 di adegan ini.
+**RR_DG001 · V4.6 kandidat · 27 Desember 2026** · 16 shot · 00:00:40.140–00:01:39.230 · 59,090 detik. Tujuannya memperkenalkan studio dan pelukis, mengikuti pengaruh Henry, lalu melihat kekaguman Dorian berubah menjadi takut. Simpan wajah pada kanvas sampai SH10 di adegan ini.
 
 ## 1 · Siapkan proyek dan master
 
@@ -22,7 +24,7 @@
 ## 2 · Buat, periksa dan simpan gambar
 
 1. Buka **Create with AI → Create Video From Prompt**. Pilih **Image Type → Other** sebelum menyalakan **Use Creative mode**. Tipe terkunci setelah Creative aktif pada sesi uji. Matikan **Automatically enhance my image prompt** dan **Share this in the public gallery** setiap kali membuka formulir.
-2. Aktifkan **Use Consistent Character** untuk membuka slot, termasuk saat memakai benda atau ruang. Klik **Reference Photo → Recap Reads → pilih master sesuai ID → Choose**. Kosongkan **Reference Photo 2** untuk SS. Khusus CL003 pilih P01 di slot pertama dan P02 di slot kedua, lalu kosongkan slot kedua setelah selesai. Gunakan ikon sampah kecil pada thumbnail formulir untuk melepas referensi lama. Jangan hapus berkas di My Media. Periksa gambar aktif, jangan hanya mengandalkan nama.
+2. Aktifkan **Use Consistent Character** untuk membuka slot, termasuk saat memakai benda atau ruang. Klik **Reference Photo → DORIAN_GRAY_FIN → pilih master sesuai ID → Choose**. Kosongkan **Reference Photo 2** untuk SS. Khusus CL003 pilih P02 di slot pertama dan P01 di slot kedua, lalu kosongkan slot kedua setelah selesai. Gunakan ikon sampah kecil pada thumbnail formulir untuk melepas referensi lama. Jangan hapus berkas di My Media. Periksa gambar aktif, jangan hanya mengandalkan nama.
 3. Baca tujuan dan cek stok yang telah disetujui sebelum membuat baru. Untuk SS atau MS baru, tempel seluruh isi satu blok **IMAGE PROMPT** ke **Image Prompt** tanpa pagar kode. Klik **Create Image** sekali. Tunggu kedua kandidat selesai. Buka ukuran besar. Tolak wajah ganda, proporsi atau usia berubah, anatomi salah, foto live-action, plastik mengilap, kartun berlebihan, teks atau cahaya berbalik. Periksa daftar khusus setiap shot.
 4. Jika keduanya gagal, koreksi satu masalah dan ulang QC gambar. Jangan meminta video memperbaiki still. Klik kandidat yang lolos hingga muncul centang. **Simpan lewat ikon disket sebelum membuat video**. Pastikan ada di **My AI Images**, unduh salinan resolusi penuh, catat ID dan pastikan persetujuan opening. Jika menggunakan still tersimpan, pilih ulang sebagai gambar aktif I2V dan periksa thumbnail.
 
@@ -106,6 +108,7 @@ PRIMARY · RR_DG001_SC03_CL002 · SS · minta **4 dtk** · pakai **2880 ms**.
 - **Tolak** · Jari ekstra, kuas bengkok atau melayang, wajah Basil sendiri, potret lain, lanskap, karya yang bisa dikenali, foto atau kartun berlebihan.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Satu sapuan pendek ke bawah berakhir tetap menempel. Periksa kontak per frame dan cut ke model di SH03.
 - **Pemulihan** · Persempit bidang cat dan periksa genggaman. Jika kontak gagal lagi, ajukan still kontak yang lolos untuk review.
+- **FIN · 27 Desember** · Pilih kontak kuas yang nyata. A belum membuka subjek tetapi bidang kanvas masih lebar. Tolak B yang menunjukkan lanskap. Cek kembali tiap generasi.
 - **Bukti sesi VE2512-02** · THUMBNAIL CONFIRMED. Bandingkan RR_DG001_SC03_SH02_IMG_V06_B dan RR_DG001_SC03_CL002_VID_V02_A, alternatif RR_DG001_SC03_CL002_VID_V02_B. Teks V06 asli tidak tersedia. Uji ulang memakai P02 tunggal. Suara kuas V02-A masih perlu didengar. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
@@ -143,14 +146,16 @@ Basil alone. At left looking right, lips closed. Show his right wrist and natura
 Use the selected image as the exact opening frame. One continuous silent shot. Locked camera. Basil holds his gaze right, lips closed. His wrist draws the bristles down one brush width on the painted surface and rests there. Preserve identity, hand, brush, canvas, painterly texture and light. No new subject, cut or sound.
 ```
 
+**Reuse FIN** · Periksa Take A CL003 di My Media → My AI Videos (`c7639164-65a7-4595-b89e-65b227b852ca`). Jika lolos QC, langsung ke SH05. Jika gagal, gunakan SH03 dan SH04 terpisah. Jika A tidak tersedia, buka Use from Library → My AI Images. Cari “LEFT side of the screen: Reference 1, Basil, standing”. Cocokkan thumbnail dan ID `d7dcf25d-9a44-4c21-886e-0de6a0646dd7` bila tersedia. Bila still lolos QC, lewati Create Image dan gunakan blok video A di bawah. Jika membuat ulang, ikuti urutan slot berikut.
+
 ### Pilihan sebelum SH03 · RR_DG001_SC03_CL003 · MS-2 bersyarat
 
-CUE_003 · Absolut 00:00:45.650 → 00:00:54.901 · Lokal 00:00:05.510 → 00:00:14.761. Gunakan Reference Photo 1 P01 Dorian kanan dan Reference Photo 2 P02 Basil kiri. Kedua wajah harus besar, tajam, utuh dan tidak terhalang dalam close-up yang sama. Jika tidak, lewati video MS dan gunakan kedua SS di bawah.
+CUE_003 · Absolut 00:00:45.650 → 00:00:54.901 · Lokal 00:00:05.510 → 00:00:14.761. Gunakan Reference Photo 1 P02 Basil kiri dan Reference Photo 2 P01 Dorian kanan. Kedua wajah harus besar, tajam, utuh dan tidak terhalang dalam close-up yang sama. Jika tidak, lewati video MS dan gunakan kedua SS di bawah.
 
 #### IMAGE PROMPT
 
 ```text
-Reference 1 defines Dorian alone. Reference 2 defines Basil alone. Preserve their individual appearance and wardrobe from their respective references.
+LEFT side of the screen: Reference 1, Basil, standing, looking down and right. RIGHT side of the screen: Reference 2, Dorian, seated, looking up and left. Two distinct faces in a single tight head-and-shoulders close-up, equal size, both sharp, three-quarter views, both eyes clear. The standing face on the LEFT is slightly higher. Only the seated face on the RIGHT has a walnut chair back behind his shoulder. Their gazes meet. Closed lips. Crop above hands and painting equipment. Only an ivory wall and warm window light from screen left. Late Victorian London, landscape 16:9. Preserve each reference exactly. No canvas, brushes, extra people, writing or split panels.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -171,19 +176,17 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-
-
-
-Late Victorian England, landscape 16:9. Eye-level tight close-up two-shot favoring seated Dorian on the right looking left. Basil stands on the left by the easel looking slightly down and right with quiet pride. Keep brush, hands and canvas surface outside the crop. Ivory studio, walnut chair, tall window lighting from the left. Frame both faces in close-up together. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No identity transfer, duplicate person, collage, writing or watermark.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Open on the exact supplied two-shot. For about 3.628 seconds Dorian blinks and lifts his gaze a fraction toward Basil. HARD CUT to a clean three-quarter close-up of Basil on the left looking right. His pride settles into thoughtful concern. Hold this composition for the remaining 6.372 seconds. Keep the axis, screen sides, distinct faces, costumes, painterly brushwork and light fixed. Retain full foreheads and chins with comfortable headroom and shoulders visible. Lips stay naturally closed. No articulation, head rotation, orbit, face blending, overlap, dissolve, extra cut, text or audio. Settle and hold.
+SHOT 1 [00:00–00:03.628] Static two-shot exactly as pictured. Basil stands left. Dorian sits right in his chair, watching Basil. Both quietly hold their poses and eye contact, lips closed. HARD CUT at 3.628 seconds. SHOT 2 [00:03.628–00:10] Static close-up of Basil alone looking down to screen right. He gently furrows his brow. His lips stay closed. Preserve the original faces, painterly style and daylight. Silent.
 ```
 
-Minta 10 detik sekali. Pakai 9251 ms, cut +3628 ms pada 00:00:49.278. Periksa identitas dan gerak sebelum, saat dan sesudah cut. Jika lolos, lewati SH03_SS dan SH04_SS lalu lanjut SH05. Jika gagal identitas, gerak atau timing, catat penolakan dan gunakan kedua SS. Take lama ditolak karena identitas berubah. Prompt baru belum diuji.
+Minta 10 detik sekali. Pakai 9251 ms, cut +3628 ms pada 00:00:49.278. Periksa identitas dan gerak sebelum, saat dan sesudah cut. Jika lolos, lewati SH03_SS dan SH04_SS lalu lanjut SH05. Jika gagal identitas, gerak atau timing, catat penolakan dan gunakan kedua SS. Take lama ditolak karena identitas berubah.
+
+**FIN · 27 Desember** · Take A adalah kandidat untuk QC. Dua wajah masih terlihat pada 3,581 dtk dan Basil sendiri pada 3,627 dtk. A2 ditolak karena menghasilkan dissolve dengan prompt yang sama. Periksa frame di sekitar cut, tatapan dan gerak bibir. Tolak gambar bertumpuk, zoom pengganti cut atau tokoh keluar dari kursi. Jika gagal, lanjut dua SS.
 
 ### SH03 · Model muda
 
@@ -200,12 +203,14 @@ FALLBACK ONLY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 
 - **Tolak** · Dahi berkerut dini, pandangan turun, tokoh kedua atau lukisan terlihat.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Setelah kedip, mata sedikit terangkat lalu diam. Cut ke Basil pada 00:00:49.278.
 - **Pemulihan** · Pilih bagian santai tanpa takut dini. Bila terlalu pendek, gunakan still approved setelah review.
+- **FIN · 27 Desember** · Arah mata turun sedikit di akhir. Periksa sambungan ke Basil.
 - **Bukti sesi VE2512-03s** · PREVIEW SAMPLED. 03s sempat tampak terlalu serius. Take lama CL003 ditolak karena identitas Basil berubah. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
 #### IMAGE PROMPT
 
 ```text
+Tight head-and-shoulders close-up. Dorian alone seated on screen right, looking slightly up to screen left, relaxed curiosity, closed lips. His face fills most of the image height. Entire forehead and chin visible. Bottom edge cuts across collarbones. A sliver of walnut chair behind his shoulder, plain ivory wall only. Soft daylight from screen left. No artwork or other people. Landscape 16:9.
 Match Dorian Gray to Reference 1 for facial identity, costume and painterly style.
 
 Premium cinematic painterly stylized realism.
@@ -227,8 +232,6 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-
-Dorian alone. Seated on the right in the walnut posing chair, quietly absorbed, eyes slightly up left at the unseen painter. Eye-level medium close-up, relaxed brow, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
@@ -252,12 +255,14 @@ FALLBACK ONLY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 
 - **Tolak** · Janggut menipis atau hilang, tokoh kedua, mata terpejam lama, arah pandang terbalik.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Bangga mereda menjadi khawatir, tatapan kanan bertahan. Cut ke Henry di ambang pintu SH05.
 - **Pemulihan** · Bandingkan rambut dan janggut dengan SH02. Ganti opening yang meleset, gunakan still approved bila perlu.
+- **FIN · 27 Desember** · Cek tatapan mendekati kamera pada 5,63 dtk. Jika mengganggu, ulang gerak dari still yang sama.
 - **Bukti sesi VE2512-04s** · PREVIEW SAMPLED. 04s mempertahankan janggut pada sampel. Kandidat gambar A memunculkan orang lain. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
 #### IMAGE PROMPT
 
 ```text
+Tight head-and-shoulders close-up. Basil alone standing on screen left, looking slightly down to screen right with quiet pride. Both eyes visible, closed lips. His face fills most of the image height. Entire forehead and chin visible. Bottom edge cuts across collarbones. Plain ivory wall only, soft daylight from screen left. Empty space to the right. No furniture, artwork or other people. Landscape 16:9.
 Match Basil Hallward to Reference 1 for facial identity, costume and painterly style.
 
 Premium cinematic painterly stylized realism.
@@ -279,8 +284,6 @@ Not photorealistic live-action, photographic skin or photographic
 backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
-
-Basil. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

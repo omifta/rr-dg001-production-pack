@@ -19,6 +19,7 @@ PRIMARY · RR_DG001_SC03_CL002 · SS · minta **4 dtk** · pakai **2880 ms**.
 - **Tolak** · Jari ekstra, kuas bengkok atau melayang, wajah Basil sendiri, potret lain, lanskap, karya yang bisa dikenali, foto atau kartun berlebihan.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Satu sapuan pendek ke bawah berakhir tetap menempel. Periksa kontak per frame dan cut ke model di SH03.
 - **Pemulihan** · Persempit bidang cat dan periksa genggaman. Jika kontak gagal lagi, ajukan still kontak yang lolos untuk review.
+- **FIN · 27 Desember** · Pilih kontak kuas yang nyata. A belum membuka subjek tetapi bidang kanvas masih lebar. Tolak B yang menunjukkan lanskap. Cek kembali tiap generasi.
 - **Bukti sesi VE2512-02** · THUMBNAIL CONFIRMED. Bandingkan RR_DG001_SC03_SH02_IMG_V06_B dan RR_DG001_SC03_CL002_VID_V02_A, alternatif RR_DG001_SC03_CL002_VID_V02_B. Teks V06 asli tidak tersedia. Uji ulang memakai P02 tunggal. Suara kuas V02-A masih perlu didengar. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 

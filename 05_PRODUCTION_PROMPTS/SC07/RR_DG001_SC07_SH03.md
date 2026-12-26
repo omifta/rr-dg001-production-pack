@@ -20,7 +20,7 @@
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for James Vane facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for James Vane identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -45,8 +45,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: James Vane; strong jaw, dark practical hair, broad shoulders, mature weathered face for late-story appearance. Costume: dark navy practical coat, brown waistcoat, charcoal shirt. No other visible face, no person in reflection.
-James's weathered face in same gaslight, gaze right, recognition and anger.
+Exactly one visible living human face: James Vane. No other visible face, no person in reflection.
+James's face in same gaslight, gaze right, recognition and anger.
 
 Late Victorian England, East End street. Wet cobbles, brick frontage, fixed gas lamp on left, shadowed doorway behind left position. Opposing singles keep screen axis. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, CU, tighter same-side single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -59,7 +59,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for James Vane facial identity and rendering style.
+Reference 1: approved master, sole authority for James Vane identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -84,8 +84,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: James Vane; strong jaw, dark practical hair, broad shoulders, mature weathered face for late-story appearance. Costume: dark navy practical coat, brown waistcoat, charcoal shirt. No other visible face, no person in reflection.
-James's weathered face in same gaslight, gaze right, recognition and anger.
+Exactly one visible living human face: James Vane. No other visible face, no person in reflection.
+James's face in same gaslight, gaze right, recognition and anger.
 
 Late Victorian England, East End street. Wet cobbles, brick frontage, fixed gas lamp on left, shadowed doorway behind left position. Opposing singles keep screen axis. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, CU, tighter same-side single. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

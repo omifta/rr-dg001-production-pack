@@ -58,10 +58,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
-One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
+Exactly one visible right hand. No face, injury or body detail beyond the hand.
+One right hand rests on rich velvet as shown in the reference. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
-The dark velvet and sleeve border the youthful hand.
+Velvet borders the hand.
 Horizontal 16:9 animated feature-film frame, ECU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
@@ -97,10 +97,10 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Hand-painted material surfaces with sculpted volume, soft contact shadows and restrained highlights. Preserve exact object count and orientation.
 
-Exactly one visible right hand. No face, injury or body detail beyond the hand and cuff.
-One youthful right hand rests on rich velvet beside a dark sleeve. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
+Exactly one visible right hand. No face, injury or body detail beyond the hand.
+One right hand rests on rich velvet as shown in the reference. An oval dark-green stone in gold sits on the right ring finger and an engraved gold signet on the right little finger. Keep the hand orientation unmirrored.
 
-The dark velvet and sleeve border the youthful hand.
+Velvet borders the hand.
 Horizontal 16:9 animated feature-film frame, ECU, tabletop. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
 
 Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.

@@ -1,5 +1,7 @@
 # RR_DG001_SC04_SH09_REVIEW · REVIEW ONLY · pengganti dua SS jika disetujui, di luar manifest
 
+V4.5 · Di luar antrean otomatis. Hanya setelah review, semua wajah wajib besar, tajam dan utuh dalam close-up pembuka. Jika identitas, gerak atau timing gagal, gunakan dua SS terkait. Lewati SS bila MS lolos.
+
 **MS-2 · tinggi** · [Urutan](PANDUAN.md) · [Gate A–D](../MULAI-v4.3.md)
 
 CUE_008 · 00:02:09.037 → 00:02:17.780 · minta **10 dtk** · target 8743 ms · trim 1257 ms. Review kemunculan Sibyl sebelum reaksi. Jangan turunkan mata lebih awal.
@@ -10,7 +12,7 @@ CUE_008 · 00:02:09.037 → 00:02:17.780 · minta **10 dtk** · target 8743 ms �
 
 > Ashamed before his friends, he cruelly rejects her.
 
-Medium close two-shot favoring cold Dorian standing left looking right at Sibyl standing right looking left. Her gaze stays level. Dim backstage corridor, dark timber and cream plaster with warm side spill from the stage. Dorian turns only his eyes away while Sibyl remains still.
+Close-up two-shot favoring cold Dorian standing left looking right at Sibyl standing right looking left. Her gaze stays level. Dim backstage corridor, dark timber and cream plaster with warm side spill from the stage. Dorian turns only his eyes away while Sibyl remains still.
 
 **RR_DG001_SC04_SH10 · 3895–8743 ms · HARD CUT**
 
@@ -21,7 +23,7 @@ Cut to a clean close-up of Sibyl on the right looking left. Hurt registers and s
 ## Create Image
 
 ```text
-Reference 1 defines Dorian alone. Reference 2 defines Sibyl alone. Preserve their individual facial geometry and rendering style.
+Reference 1 defines Dorian alone. Reference 2 defines Sibyl alone. Preserve their individual appearance and wardrobe from their respective references.
 
 Premium cinematic painterly stylized realism.
 Sophisticated three-dimensional animated storytelling with believable
@@ -43,9 +45,9 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: black evening coat, deep green waistcoat, ivory shirt and dark tie.
-Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest cream romantic heroine stage gown with faded gold trim and soft red sash, same face, styled chestnut hair.
-Late Victorian England, landscape 16:9. Medium close two-shot favoring cold Dorian standing left looking right at Sibyl standing right looking left. Her gaze stays level. Dim backstage corridor, dark timber and cream plaster with warm side spill from the stage. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No hair or wardrobe transfer, duplicate person, collage, writing or watermark.
+
+
+Late Victorian England, landscape 16:9. Close-up two-shot favoring cold Dorian standing left looking right at Sibyl standing right looking left. Her gaze stays level. Dim backstage corridor, dark timber and cream plaster with warm side spill from the stage. Frame both faces in close-up together. Both faces are distinct and large enough to read in gentle three-quarter view. Keep the second face secondary but sharp and unobstructed, both eyes readable, headroom comfortable, lips closed. No identity transfer, duplicate person, collage, writing or watermark.
 ```
 
 **Gate B** · Verifikasi Dorian dan Sibyl terhadap L03-B · DOR-C02 / SIB-C02 · P01 | P04. Tolak pertukaran rambut, wajah, kostum, posisi atau arah pandang. Cek cahaya terhadap plate L03 di luar slot.

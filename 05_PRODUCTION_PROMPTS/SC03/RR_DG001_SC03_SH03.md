@@ -1,4 +1,6 @@
-# RR_DG001_SC03_SH03 · V4.4 kandidat
+# RR_DG001_SC03_SH03 · V4.5 kandidat
+
+> V4.5 · Pakai SS ini jika [CL003](RR_DG001_SC03_CL003.md) gagal pemeriksaan close-up, identitas, gerak atau timing. Lewati jika MS lolos.
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -10,7 +12,7 @@
 
 > a beautiful, inexperienced young man who fascinates him.
 
-PRIMARY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
+FALLBACK ONLY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
 
 - Absolut IN → OUT · 00:00:45.650 → 00:00:49.278
 - Lokal IN → OUT · 00:00:05.510 → 00:00:09.138
@@ -19,7 +21,7 @@ PRIMARY · RR_DG001_SC03_SH03_SS · SS · minta **4 dtk** · pakai **3628 ms**.
 - **Tolak** · Dahi berkerut dini, pandangan turun, tokoh kedua atau lukisan terlihat.
 - **Gerak, akhir dan transisi** · Kamera terkunci. Setelah kedip, mata sedikit terangkat lalu diam. Cut ke Basil pada 00:00:49.278.
 - **Pemulihan** · Pilih bagian santai tanpa takut dini. Bila terlalu pendek, gunakan still approved setelah review.
-- **Bukti sesi VE2512-03s** · PREVIEW SAMPLED. 03s sempat tampak terlalu serius. CL003 ditolak karena identitas Basil berubah. QC gerak, suara dan keputusan produser masih tertunda.
+- **Bukti sesi VE2512-03s** · PREVIEW SAMPLED. 03s sempat tampak terlalu serius. Take lama CL003 ditolak karena identitas Basil berubah. QC gerak, suara dan keputusan produser masih tertunda.
 - **Audio** · Video Only (No Sound). Mute sumber, pisahkan Foley hanya setelah QC dan persetujuan.
 
 #### IMAGE PROMPT
@@ -47,7 +49,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Seated on the right in the walnut posing chair, quietly absorbed, eyes slightly up left at the unseen painter. Eye-level medium close-up, relaxed brow, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Seated on the right in the walnut posing chair, quietly absorbed, eyes slightly up left at the unseen painter. Eye-level medium close-up, relaxed brow, hands below frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

@@ -58,7 +58,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure: the same painted Dorian in the approved state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved state, as shown in the pre-death artwork reference. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 Tight insert of the oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.
@@ -96,7 +96,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure: the same painted Dorian in the approved state, aged and sallow before Basil’s death. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
+Exactly one inanimate painted figure: the same painted Dorian in the approved state, as shown in the pre-death artwork reference. Show the painted face clearly, with both eyes and mouth readable and the approved expression unchanged. Fine painted brushwork and canvas weave are visible. No living figure, additional portrait or reflected face.
 
 Tight insert of the oil-painted canvas. Keep only the immediate painted surface and any visible frame edge.
 Horizontal 16:9 animated feature-film frame, frontal extreme close-up of the painted face as the unmistakable focal subject. Keep both eyes and mouth sharp and unobstructed, with a small margin around the face for a gentle forward camera move. The visible surface reads as painted canvas, not living skin; background and frame may be outside the crop. Preserve the approved artwork’s proportions and geometry.

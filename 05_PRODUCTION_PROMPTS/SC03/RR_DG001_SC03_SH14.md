@@ -1,4 +1,4 @@
-# RR_DG001_SC03_SH14 · V4.4 kandidat
+# RR_DG001_SC03_SH14 · V4.5 kandidat
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -47,7 +47,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone, 20–22, golden blond waves, blue-grey eyes, clean-shaven oval face. Black coat, charcoal waistcoat, white shirt and dark cravat. Standing right looking slightly down left with restrained fear, jaw relaxed. Tight eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Standing right looking slightly down left with restrained fear, jaw relaxed. Tight eye-level close-up. Hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Only an uninterrupted softly blurred plain ivory wall behind him. Empty space at left. No paintings, furniture or windows in view. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

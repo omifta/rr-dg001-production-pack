@@ -1,14 +1,16 @@
 # RR_DG001 — PRODUCTION PACK V0.4 / G4
 
+> [V4.5 · Identitas dari master](05_PRODUCTION_PROMPTS/REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika gagal saat inspeksi atau identitas berubah setelah cut, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
 8 December 2026 baseline · handbook governance update 10 December 2026 · The Picture of Dorian Gray
 
 ## Handbook and workflow
 
 [RRCH V1.3](00_HANDBOOK/RecapsReads_Production_Handbook_V1.3.md) · Kandidat uji. [V1.2](00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md) tetap berlaku hingga persetujuan produser dan merge V1.3. Arsip lama dan keputusan episode dipertahankan.
 
-**25 Desember 2026 · V4.4 kandidat** · [Tutorial SC03](05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md) · [Rute](05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) · [Bukti](06_RENDER_QC/SC03-FIELD-20261225.md) · [Audit V4.4](04_STORYBOARD_SHOTLIST/AUDIT_V44.md). SH03 dan SH04 terpisah, CL011 kontinu, SH13 memakai crop lebih dahulu. 16 shot, 15 unit editorial, 14 video unik bila SH10 dipakai ulang. Log memuat uji lapangan. Persetujuan konsep belum memverifikasi berkas master atau hasil render.
+**26 Desember 2026 · V4.5 kandidat** · [Tutorial SC03](05_PRODUCTION_PROMPTS/SC03/Tutorial-SC03.md) · [Rute](05_PRODUCTION_PROMPTS/SC03/PANDUAN.md) · [Bukti](06_RENDER_QC/SC03-FIELD-20261225.md) · [Audit V4.4](04_STORYBOARD_SHOTLIST/AUDIT_V44.md). SH03 dan SH04 terpisah sebagai cadangan CL003, CL011 kontinu, SH13 memakai crop lebih dahulu. Dengan reuse SH10, 16 shot memakai 14 unit dan 13 video jika CL003 lolos, atau 15 unit dan 14 video pada jalur SS. Log memuat uji lapangan. Persetujuan konsep belum memverifikasi berkas master atau hasil render.
 
-Buka [panduan operator V4.4](05_PRODUCTION_PROMPTS/MULAI-v4.3.md) · [RRCH V1.4 kandidat](00_HANDBOOK/RecapsReads_Production_Handbook_V1.4.md) · [riwayat V4.3](04_STORYBOARD_SHOTLIST/AUDIT_V43.md). V1.2 tetap aktif sesuai status di atas. Arsip [Panduan operator v4.2](05_PRODUCTION_PROMPTS/MULAI-v4.2.md). Perubahan ini tidak mengesahkan aset, render, cut atau gate. [Studi sebelumnya](00_HANDBOOK/CASE_STUDIES/SC03_I2V_V4_VALIDATION.md).
+Buka [panduan operator V4.5](05_PRODUCTION_PROMPTS/MULAI-v4.3.md) · [RRCH V1.4 kandidat](00_HANDBOOK/RecapsReads_Production_Handbook_V1.4.md) · [riwayat V4.3](04_STORYBOARD_SHOTLIST/AUDIT_V43.md). V1.2 tetap aktif sesuai status di atas. Arsip [Panduan operator v4.2](05_PRODUCTION_PROMPTS/MULAI-v4.2.md). Perubahan ini tidak mengesahkan aset, render, cut atau gate. [Studi sebelumnya](00_HANDBOOK/CASE_STUDIES/SC03_I2V_V4_VALIDATION.md).
 
 G4.1 workflow authorized and installed (PR #2): [SOP](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM_SOP.md) and [tracker](04_STORYBOARD_SHOTLIST/AUDIO_TO_SHOT_CONFORM.csv). Review cuts per scene with actual audio; no approval inferred from tracker existence. [Production tutorial](07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md) is an operator aid; the active handbook and current approvals govern if the tutorial snapshot differs.
 

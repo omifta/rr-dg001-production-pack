@@ -32,7 +32,7 @@ MCU, doorway · One fictional adult house servant in simple black livery and whi
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for house servant facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for house servant identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -57,8 +57,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: house servant; one original adult male servant, short neatly combed brown hair, restrained expression; generic discovery witness. Costume: plain black house-service livery, white shirt and dark tie. No other visible face, no person in reflection.
-One fictional adult house servant in simple black livery and white shirt, standing at open doorway looking into room, startled; no other figure.
+Exactly one visible living human face: house servant. No other visible face, no person in reflection.
+One house servant, standing at open doorway looking into room, startled; no other figure.
 
 At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, MCU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -71,7 +71,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for house servant facial identity and rendering style.
+Reference 1: approved master, sole authority for house servant identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -96,8 +96,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: house servant; one original adult male servant, short neatly combed brown hair, restrained expression; generic discovery witness. Costume: plain black house-service livery, white shirt and dark tie. No other visible face, no person in reflection.
-One fictional adult house servant in simple black livery and white shirt, standing at open doorway looking into room, startled; no other figure.
+Exactly one visible living human face: house servant. No other visible face, no person in reflection.
+One house servant, standing at open doorway looking into room, startled; no other figure.
 
 At the open doorway from the upper landing, frame the servant’s reaction. Only the facing interior surfaces enter the crop.
 Horizontal 16:9 animated feature-film frame, MCU, doorway. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

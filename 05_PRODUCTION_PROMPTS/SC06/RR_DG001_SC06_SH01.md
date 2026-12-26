@@ -20,7 +20,7 @@
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Basil Hallward identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -45,8 +45,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: heavy dark brown coat, charcoal waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
-Basil in Dorian's residence hall, standing left looking right, heavy dark coat, worried.
+Exactly one visible living human face: Basil Hallward. No other visible face, no person in reflection.
+Basil in Dorian's residence hall, standing left looking right, worried.
 
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -59,7 +59,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Basil Hallward facial identity and rendering style.
+Reference 1: approved master, sole authority for Basil Hallward identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -84,8 +84,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Basil Hallward; long thoughtful face, warm brown eyes, dark brown waved hair, neat short beard. Costume: heavy dark brown coat, charcoal waistcoat, cream shirt and plain cravat. No other visible face, no person in reflection.
-Basil in Dorian's residence hall, standing left looking right, heavy dark coat, worried.
+Exactly one visible living human face: Basil Hallward. No other visible face, no person in reflection.
+Basil in Dorian's residence hall, standing left looking right, worried.
 
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

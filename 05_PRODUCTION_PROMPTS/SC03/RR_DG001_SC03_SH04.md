@@ -1,4 +1,6 @@
-# RR_DG001_SC03_SH04 · V4.4 kandidat
+# RR_DG001_SC03_SH04 · V4.5 kandidat
+
+> V4.5 · Pakai SS ini jika [CL003](RR_DG001_SC03_CL003.md) gagal pemeriksaan close-up, identitas, gerak atau timing. Lewati jika MS lolos.
 
 [Urutan](PANDUAN.md) · [Tutorial](Tutorial-SC03.md) · [Bukti sesi](../../06_RENDER_QC/SC03-FIELD-20261225.md) · [Pengaturan dan QC](../MULAI-v4.3.md)
 
@@ -10,7 +12,7 @@
 
 > The painter has invested more of himself in the portrait than he is willing to admit.
 
-PRIMARY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 ms**.
+FALLBACK ONLY · RR_DG001_SC03_SH04_SS · SS · minta **6 dtk** · pakai **5623 ms**.
 
 - Absolut IN → OUT · 00:00:49.278 → 00:00:54.901
 - Lokal IN → OUT · 00:00:09.138 → 00:00:14.761
@@ -47,11 +49,11 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Basil, 38–45, mature long face, warm brown eyes, dark waved hair, short full beard and moustache. Deep brown coat, olive-black waistcoat, cream shirt and plain cravat. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, hair and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Basil. Standing on the left beside the unseen easel, quiet pride, looking slightly down screen right at the unseen sitter. Three-quarter close-up. Keep hands and canvas outside frame. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT
 
 ```text
-Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. The faint pride leaves his mouth as his brow gently gathers in concern. He holds the same rightward gaze. Keep his full beard and moustache intact. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
+Use the selected image as the exact opening frame. One continuous painterly 3D animated shot. Locked camera. The faint pride leaves his mouth as his brow gently gathers in concern. He holds the same rightward gaze. Keep lips closed and shoulders steady. Preserve identity, painted shading, lighting and background. No speech, music, text or cuts.
 ```

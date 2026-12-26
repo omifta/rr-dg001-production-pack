@@ -32,7 +32,7 @@ MCU, eye level · Alan seated left at Dorian's writing table, looking right at u
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Alan Campbell facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Alan Campbell identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -57,8 +57,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Alan Campbell; reserved intelligent face, neat dark hair, pale complexion. Costume: black restrained formal coat, charcoal waistcoat, ivory shirt, understated tie. No other visible face, no person in reflection.
-Alan seated left at Dorian's writing table, looking right at unseen Dorian, tense pale face.
+Exactly one visible living human face: Alan Campbell. No other visible face, no person in reflection.
+Alan seated left at Dorian's writing table, looking right at unseen Dorian, tense expression.
 
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -71,7 +71,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Alan Campbell facial identity and rendering style.
+Reference 1: approved master, sole authority for Alan Campbell identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -96,8 +96,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Alan Campbell; reserved intelligent face, neat dark hair, pale complexion. Costume: black restrained formal coat, charcoal waistcoat, ivory shirt, understated tie. No other visible face, no person in reflection.
-Alan seated left at Dorian's writing table, looking right at unseen Dorian, tense pale face.
+Exactly one visible living human face: Alan Campbell. No other visible face, no person in reflection.
+Alan seated left at Dorian's writing table, looking right at unseen Dorian, tense expression.
 
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, eye level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

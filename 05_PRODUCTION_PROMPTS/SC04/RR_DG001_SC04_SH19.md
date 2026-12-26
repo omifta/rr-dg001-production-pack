@@ -32,7 +32,7 @@ CU, stage level · Earlier Sibyl memory, same stage dress, face warm and sincere
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
+Reference 1: approved master, sole authority for Sibyl Vane identity, wardrobe and rendering style. Reference 2: approved face-free plate, for object or spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -57,8 +57,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest cream romantic heroine stage gown with faded gold trim and soft red sash, same face, styled chestnut hair. No other visible face, no person in reflection.
-Earlier Sibyl memory, same stage dress, face warm and sincerely hopeful.
+Exactly one visible living human face: Sibyl Vane. No other visible face, no person in reflection.
+Earlier Sibyl memory, face warm and sincerely hopeful.
 
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; approved plate overrides proposed layout.
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.
@@ -71,7 +71,7 @@ Original fictional designs only; no actor likeness, no modern objects, no extra 
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Sibyl Vane facial identity and rendering style.
+Reference 1: approved master, sole authority for Sibyl Vane identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -96,8 +96,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Head-and-shoulders close-up with full forehead and chin, readable eyes, comfortable headroom and both shoulders partly visible.
 
-Exactly one visible living human face: Sibyl Vane; young actress, delicate oval face, dark chestnut hair, expressive dark brown eyes. Costume: modest cream romantic heroine stage gown with faded gold trim and soft red sash, same face, styled chestnut hair. No other visible face, no person in reflection.
-Earlier Sibyl memory, same stage dress, face warm and sincerely hopeful.
+Exactly one visible living human face: Sibyl Vane. No other visible face, no person in reflection.
+Earlier Sibyl memory, face warm and sincerely hopeful.
 
 Late Victorian England, Modest theatre. Proscenium stage, faded crimson curtain and warm footlights; seating faces stage. Backstage corridor connects at stage right; dark timber and cream plaster. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, CU, stage level. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

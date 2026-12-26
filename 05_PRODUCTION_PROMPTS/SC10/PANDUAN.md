@@ -1,6 +1,8 @@
-# SC10 · Analisis dan penutup · V4.3
+# SC10 · Analisis dan penutup · V4.5
 
-[Mulai dan QC](../MULAI-v4.3.md) · Periksa kontras memori dan ruang teks post. Baca dari atas. Satu video per baris setelah cek reuse. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
+> [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
+
+[Mulai dan QC](../MULAI-v4.3.md) · Periksa kontras memori dan ruang teks post. Baca dari atas. Cek reuse dan pilih MS atau dua SS sebelum antre. Rakit antarbaris di editor. HY menandai rangkaian sumber independen. Angka cut relatif dari awal klip.
 
 Cek materi lama sebelum membuat ulang. Kembalikan hanya take yang cocok gaya, kostum dan status kanvas. PS-02 di sini kutipan visual. Teks akhir di editor. Akhiri di studio kosong sampai VO selesai.
 
@@ -9,7 +11,7 @@ Cek materi lama sebelum membuat ulang. Kembalikan hanya take yang cocok gaya, ko
 - **L04-N** · Low-key cool-neutral schoolroom/landing with restrained amber motivated lamp spill; readable surfaces, soft shadows, muted charcoal and aged ochre. For landing keep door side lit consistently.
 - **L05-A** · Refined residence interior, warm side light, muted emerald, cream, walnut and antique gold; controlled highlights.
 
-|Primer|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
+|Basis|Shot|Cue|Mode|Ref 1 / 2 atau sumber|Detik|Cut internal|Rangkaian|
 |---|---|---|---|---|---|---|---|
 | [CL001](RR_DG001_SC10_SH01.md) | SH01 | CUE_026 | SS | O11 / L01 | 5 | — | SC10-HY01 |
 | [CL002](RR_DG001_SC10_SH02.md) | SH02 | CUE_026 | SS | PS-00 / L01 | 5 | — | SC10-HY01 |

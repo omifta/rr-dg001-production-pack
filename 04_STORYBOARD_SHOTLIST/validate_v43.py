@@ -1,5 +1,6 @@
-"""Run from repository root with python3. V4.4 static checks, including legacy V4.3 routes."""
+"""Run from repository root with python3. V4.5 static checks, including legacy V4.3 routes."""
 import csv
+import hashlib
 import re
 import subprocess
 from collections import Counter
@@ -7,7 +8,7 @@ from pathlib import Path
 
 D = Path('04_STORYBOARD_SHOTLIST')
 P = Path('05_PRODUCTION_PROMPTS')
-BASE = '1c13654ae924c730a119e9be57edb3cc0fc410f6'
+BASE = '940d2485004386d35602c5c82d111e7b02e7eaa9'
 
 
 def read(path):
@@ -167,17 +168,18 @@ def validate_sc03(clips, shots):
     assert ms(shots[2]['planned_out']) == 49278 and ms(shots[10]['planned_out']) == 78506
     assert len(shots) == 16
     assert re.findall(r'^### SH(\d+) ·', primary, re.M) == [f'{i:02}' for i in range(1, 17)]
-    assert primary.count('```text') == 30 and appendix.count('```text') == 4
+    assert primary.count('```text') == 32 and appendix.count('```text') == 4
     assert clips[11]['master_image_id'] == clips[9]['master_image_id'] == prefix + 'CL010_OPEN'
     for i, c in enumerate(clips):
         assert c['production_mode'] == ('CROP' if i == 11 else 'SS')
         text = Path(c['production_prompt_path']).read_text()
-        assert re.search(r'^PRIMARY · ' + c['clip_id'] + r' ·', text, re.M)
+        role = 'FALLBACK ONLY' if i in (2, 3) else 'PRIMARY'
+        assert f"{role} · {c['clip_id']} ·" in text
         assert 'Reference 2' not in text and 'HARD CUT' not in text
         assert text.count('```text') == 2
         slot = 'slot 1' if i == 11 else 'Slot 1'
         assert f"{slot} **{c['reference_asset_ids']}** · slot 2 kosong" in text
-        assert text.count('PRIMARY · ') == len(c['editorial_shot_ids'].split('|'))
+        assert text.count(role + ' · ') == len(c['editorial_shot_ids'].split('|'))
         if i == 11:
             assert c['fallback_mode'] == 'SS' and c['fallback_clip_ids'] == prefix + 'CL012'
             assert 'RR_DG001_SC03_CL012 · SS 4 dtk untuk 3364 ms' in text
@@ -203,25 +205,135 @@ def validate_sc03(clips, shots):
         section = text[text.index('### SH'):].split('**Jika gagal**')[0].strip()
         assert primary.count(section) == 1, c['clip_id']
     control, video = prompts(scene / (prefix + 'CL003.md'))
-    assert 'EXPERIMENTAL ONLY' in control and 'REJECT IDENTITY' in control
+    assert 'MS-2 bersyarat' in control and 'REJECT IDENTITY' in control
     assert video.count('HARD CUT') == 1 and 'PRIMARY' not in control
+    for block in re.findall(r'```text\n(.*?)\n```', control, re.S):
+        assert primary.count(block) == 1
     guide = (scene / 'PANDUAN.md').read_text()
     assert re.findall(r'^\| \[([A-Z0-9_]+)\]', guide, re.M) == expected
 
 
-def validate_locked_paths(locked):
-    # PR 16 permits only these exact P07 edits inside the locked directories.
-    expected = {
-        '03_VISUAL_BIBLE/CHARACTER_MASTER_PROMPTS.md': '24ac8dd823938e1122cf65a761b8283529f39ee5',
-        '05_PRODUCTION_PROMPTS/SC08/RR_DG001_SC08_SH03.md': 'de844d1a59912555c3795591435139a64215f218',
-    }
-    changed = subprocess.check_output(
-        ['git', 'diff', '--name-only', '--no-renames', BASE, '--', *locked], text=True
-    ).splitlines()
-    assert set(changed) == set(expected), ('Unexpected or missing locked changes', set(changed) ^ set(expected))
-    for path, blob in expected.items():
-        actual = subprocess.check_output(['git', 'hash-object', path], text=True).strip()
-        assert actual == blob, ('Unexpected change outside the exact P07 revision', path)
+# Only production blocks are scanned. Narration, QC and experiment archives
+# intentionally contain descriptions. The exact approved style DNA is invariant.
+DESCRIPTION = re.compile(
+    r'\b(?:young(?:er|ful)?|old(?:er)?|elderly|aged(?! ochre)|teenager|adult|'
+    r'\d{1,2}[- ]years?[- ]old|age[d]? \d+|in (?:his|her) \w*ties|'
+    r'beard\w*|mou?stache\w*|clean.shaven|stubble|blond\w*|brunette|freckles?|'
+    r'braid\w*|curls|wavy|bald|complexion|gaunt|slim|slender|muscular|stocky|'
+    r'cheekbones?|jawline|coat|waistcoat|dress|gown|shirt|sleeves?|cuff|collar|'
+    r'cravat|jacket|trousers|suit|tie|brooch|lace|uniform|wearing|dressed|'
+    r'(?:tall|short|broad) (?:man|woman|build|shoulders)|'
+    r'(?:round\w*|thin|long|oval|angular|sharp|narrow|full|soft) (?:face|jaw|chin|nose|cheeks)|'
+    r'(?:blue|green|grey|gray|brown|hazel|fair|pale|dark|golden|black|red|light|'
+    r'white|waved|curly|straight|short|long|parted) (?:eyes?|hair|skin|clothing|costume|outfit))\b', re.I)
+NAMES = dict(zip(('P01','P02','P03','P04','P05','P06','P07','P08'),
+                 ('Dorian','Basil','Henry','Sibyl','James','Alan','Hetty','house servant')))
+
+
+def check_identity(block, style, path):
+    match = DESCRIPTION.search(block.replace(style, ''))
+    assert not match, (path, match[0])
+
+
+def check_mapping(image, slots):
+    authority = image.split('Premium cinematic')[0]
+    assert not re.search(r'Reference (?:[3-9]|\d{2,})', image)
+    assert ('Reference 2' in image) == (len(slots) == 2), authority
+    for slot, ref in enumerate(slots, 1):
+        marker = f'Reference {slot}'
+        assert marker in authority, (ref, authority)
+        if ref in NAMES:
+            part = authority.split(marker)[1].split('Reference')[0] if len(slots) > 1 else authority
+            assert NAMES[ref] in part, (ref, authority)
+
+
+def select_route(route, closeups=None, result=None):
+    """Return exclusive source IDs, never a submission. None means awaiting QC."""
+    if closeups is None:
+        return []
+    faces = route['required_faces'].split('|')
+    if result not in (None, 'PASS', 'IDENTITY', 'MOTION', 'TIMING'):
+        raise ValueError(result)
+    if any(closeups.get(face) is False for face in faces) or result in ('IDENTITY', 'MOTION', 'TIMING'):
+        return route['ss_clip_ids'].split('|')
+    if all(closeups.get(face) is True for face in faces):
+        return [route['ms_clip_id']]
+    return []
+
+
+def validate_routes(routes, clips, shots):
+    by_id = {c['clip_id']: c for c in clips}
+    shot_map = {r['shot_id']: r for r in shots}
+    names = ['RR_DG001_' + x for x in ('SC03_CL003', 'SC04_CL006', 'SC06_CL001',
+                                        'SC07_CL002', 'SC07_CL003')]
+    assert [r['ms_clip_id'] for r in routes] == names
+    used = set()
+    for r in routes:
+        key = r['ms_clip_id']
+        ids = r['shot_ids'].split('|')
+        assert len(ids) == 2 and not used.intersection(ids)
+        used.update(ids)
+        a, b = (shot_map[x] for x in ids)
+        folder = P / a['scene_id']
+        base_ids = r['base_clip_ids'].split('|')
+        assert base_ids == ([i + '_SS' for i in ids] if key == names[0] else [key])
+        assert '|'.join(by_id[i]['editorial_shot_ids'] for i in base_ids) == r['shot_ids']
+        assert r['ss_clip_ids'].split('|') == [i + '_SS' for i in ids]
+        assert (r['gate'], r['on_pass'], r['on_failure']) == ('ALL_CLEAR_CLOSEUP','MS_ONLY','SS_ONLY')
+        assert a['planned_out'] == b['planned_in'] == r['cut_absolute']
+        cut = ms(a['planned_out']) - ms(a['planned_in'])
+        duration = ms(b['planned_out']) - ms(a['planned_in'])
+        assert cut == int(r['cut_ms']) and duration <= int(r['ms_seconds']) * 1000 <= 10000
+        refs = r['reference_slots'].split('|')
+        faces = list(dict.fromkeys([a['character_id'], b['character_id']]))
+        assert faces == r['required_faces'].split('|')
+        assert refs == (faces if len(faces) == 2 else [faces[0], a['ref2']])
+        if key != names[0]:
+            for col, src in [('reference_slots','reference_asset_ids'), ('cut_ms','intended_internal_cuts_ms'),
+                             ('ss_clip_ids','fallback_clip_ids'), ('ms_seconds','generation_duration_seconds')]:
+                assert r[col] == by_id[key][src]
+        path = folder / (key + '.md')
+        text, video = prompts(path)
+        image = text.split('```text\n')[1].split('```')[0]
+        check_mapping(image, refs)
+        assert 'MS bersyarat' in text and f"{r['ms_seconds']} dtk" in text
+        assert all(word in image.lower() for word in ('close-up', 'large', 'sharp', 'unobstructed')), path
+        assert video.count('HARD CUT') == 1 and f'{cut}–{duration} ms · HARD CUT' in text
+        if key == names[0]:
+            candidate = dict(production_mode='MS-2', internal_shot_count=2, image_stages=1,
+                             editorial_duration_ms=duration, usable_target_ms=duration,
+                             reference_asset_ids=r['reference_slots'], visible_character_ids=r['required_faces'],
+                             intended_internal_cuts_ms=str(cut), critical_prop_ids='')
+            validate_clip(candidate, text, video, set(faces), set(faces), set(),
+                          {ids[0]: (0, cut), ids[1]: (cut, duration)})
+        seconds = r['ss_seconds'].split('|')
+        assert len(seconds) == 2
+        for shot, sec in zip((a, b), seconds):
+            card = folder / (shot['shot_id'] + '.md')
+            fallback, motion = prompts(card)
+            assert card.name in text and 'FALLBACK ONLY' in fallback and 'HARD CUT' not in motion
+            assert shot['shot_id'] + '_SS' in fallback and sec + ' dtk' in fallback
+            assert ms(shot['planned_out']) - ms(shot['planned_in']) <= int(sec) * 1000 <= 10000
+
+
+def validate_production(shots, style):
+    handbook = Path('00_HANDBOOK/RecapsReads_Production_Handbook_V1.4.md')
+    guide = Path('07_POST_PRODUCTION/RR_DG001_FILM_PRODUCTION_TUTORIAL.md')
+    for path in [*P.rglob('*.md'), handbook, guide]:
+        content = path.read_text()
+        if path == handbook:
+            # Exclude the master creation template. Include the operator examples.
+            content = content.split('### 06.2')[1].split('## 09. Quality')[0]
+        for block in re.findall(r'```text\n(.*?)\n```', content, re.S):
+            check_identity(block, style, path)
+    for shot in shots:
+        path = P / shot['scene_id'] / (shot['shot_id'] + '.md')
+        images = re.findall(r'```text\n(.*?)\n```', path.read_text(), re.S)[:-1]
+        for i, image in enumerate(images):
+            slots = [shot['ref1']]
+            if not i and shot['scene_id'] != 'SC03' and shot['ref2']:
+                slots.append(shot['ref2'])
+            check_mapping(image, slots)
 
 
 if not __debug__:
@@ -229,13 +341,17 @@ if not __debug__:
 
 
 if __name__ == '__main__':
-    locked = ['02_EDITORIAL', '03_VISUAL_BIBLE', '06_RENDER_QC/ACTUAL_STATE_LEDGER.csv',
+    locked = ['02_EDITORIAL', '03_VISUAL_BIBLE', '06_RENDER_QC', '00_HANDBOOK/CASE_STUDIES', 'AGENTS.md', str(D / 'GENERATION_CLIPS.csv'),
               '00_HANDBOOK/RecapsReads_Production_Handbook_V1.2.md', '07_POST_PRODUCTION/*.csv',
               '07_POST_PRODUCTION/MUSIC_PROMPT_BANK.md', '01_RESEARCH_RIGHTS']
-    locked.extend(str(scene) for scene in P.glob('SC??') if scene.name != 'SC03')
+    # Pin the reviewed cards as a set, including filenames and original bytes.
+    digest = hashlib.sha256()
+    for path in sorted(P.glob('SC*/*.md')):
+        digest.update(str(path).encode() + b'\0' + path.read_bytes() + b'\0')
+    assert digest.hexdigest() == '503ba4eac0188ac63fbdf3d49207cc3d3765136d9ce6d03431f90954565e935e', 'Unexpected scene file changes'
     locked.extend(str(D / name) for name in (
         'SCENE_SUMMARY.csv', 'SHOT_LIST.csv', 'AUDIO_TO_SHOT_CONFORM.csv', 'ASSET_REGISTRY.csv', 'CUE_TO_SHOT_MAP.csv'))
-    validate_locked_paths(locked)
+    subprocess.run(['git', 'diff', '--exit-code', BASE, '--', *locked], check=True)
     source = subprocess.check_output(['git', 'show', BASE + ':05_PRODUCTION_PROMPTS/SC01/RR_DG001_SC01_SH01.md']).decode()
     dna = re.search(r'Premium cinematic painterly stylized realism\..*?flat 2D illustration\.', source, re.S)[0]
     shots = read(D / 'SHOT_LIST.csv')
@@ -249,12 +365,9 @@ if __name__ == '__main__':
     assert len({r['scene_id'] for r in shots}) == 10
     assert len({c['clip_id'] for c in clips}) == len(clips)
     assert {p.stem for p in P.glob('SC*/RR_DG001_SC??_SH??.md')} == {r['shot_id'] for r in shots}
-    baseline = subprocess.check_output(['git', 'show', BASE + ':' + str(D / 'GENERATION_CLIPS.csv')])
-    def other(data):
-        return [r for r in data.splitlines(keepends=True) if not r.startswith(b'SC03,')]
-
-    assert other(baseline) == other((D / 'GENERATION_CLIPS.csv').read_bytes())
     validate_field_log()
+    validate_production(shots, dna)
+    validate_routes(read(D / 'CONDITIONAL_ROUTES.csv'), clips, shots)
     validate_sc03([c for c in clips if c['scene_id'] == 'SC03'],
                   [r for r in shots if r['scene_id'] == 'SC03'])
     cursor = pos = 0
@@ -325,7 +438,8 @@ if __name__ == '__main__':
                 assert 'FALLBACK ONLY' in fallback and c['clip_id'] in fallback
                 assert card.name in text and r['shot_id'] + '_SS' in c['fallback_clip_ids']
             else:
-                assert card == path and 'PRIMARY' in text
+                role = 'FALLBACK ONLY' if c['clip_id'].endswith('_SS') else 'PRIMARY'
+                assert card == path and role in text
                 if mode != 'CROP':
                     assert not c['fallback_clip_ids']
             pos += 1
@@ -357,7 +471,7 @@ if __name__ == '__main__':
         for target in re.findall(r'\]\(([^)\n]+)\)', re.sub(r'```.*?```', '', s, flags=re.S)):
             if not target.startswith(('http:', 'https:', '#', 'mailto:')):
                 assert (path.parent / target.split('#')[0]).exists(), (path, target)
-    print('SC03: 16 shots / 15 units / 14 SS + 1 crop / 59090 ms. Evidence and tutorial OK.')
+    print('V4.5: 5 conditional routes OK. SC03: 16 shots / 59090 ms / 14 or 15 units. Base manifest:')
     print(len(clips), Counter(c['production_mode'] for c in clips), cursor, 'ms')
     print('Image stages', sum(int(c['image_stages']) for c in clips),
           'HY', len({c['hy_sequence'] for c in clips} - {''}),

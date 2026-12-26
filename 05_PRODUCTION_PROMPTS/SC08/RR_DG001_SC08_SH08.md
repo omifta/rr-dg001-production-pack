@@ -58,7 +58,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same painted Dorian with the exact expression from the reference. No visible living human figure. No additional portrait or reflected face.
 The approved artwork stands in its fixed frame with the purple drape beside it.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.
@@ -97,7 +97,7 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Keep the exact fixed oil artwork, frame and pigment texture. Preserve the dimensional painted finish of all visible surroundings. The painted subject stays flat on canvas.
 
-Exactly one inanimate painted figure, same aged painted Dorian with cunning eyes and hypocritical mouth. No visible living human figure. No additional portrait or reflected face.
+Exactly one inanimate painted figure, same painted Dorian with the exact expression from the reference. No visible living human figure. No additional portrait or reflected face.
 The approved artwork stands in its fixed frame with the purple drape beside it.
 
 Inside the hidden schoolroom, the portrait position is left of the small window and covered furniture lines the right wall. Keep the artwork in its fixed wall position and show only elements visible from this angle.

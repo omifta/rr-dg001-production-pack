@@ -32,7 +32,7 @@ MCU, mirror-side profile · Dorian sits beside an ornate mirror, youthful face v
 
 ## CREATE IMAGE — COPY-PASTE
 ```text
-Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style.
+Reference 1: approved master, sole authority for Dorian Gray identity, wardrobe and rendering style.
 Reference 2: approved face-free plate, for object, spatial and lighting cues only.
 Preserve the approved references' identity, degree of stylization and established geometry.
 Do not introduce any second visible face or any human reflection.
@@ -60,12 +60,12 @@ excessive beauty retouching or flat 2D illustration.
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
 Exactly one visible living human face: Dorian Gray.
-He is a youthful late Victorian aristocratic man with golden-blond wavy hair, blue-grey eyes, a clean-shaven face and refined oval features. No physical ageing.
-Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt.
+
+
 
 Dorian is seated beside an ornate wall mirror in his residence.
 He is not posing, not smiling, not admiring himself, and not behaving vainly.
-He appears quietly contemplating the mirror, as if reflecting on the strange idea of seeing the same young face forever.
+He appears quietly contemplating the mirror, as if reflecting on the strange idea of seeing the same face forever.
 His expression is thoughtful, restrained, calm and faintly uneasy.
 
 Horizontal 16:9 animated feature-film frame.
@@ -91,7 +91,7 @@ No photographic skin or photographic background, no glossy plastic or exaggerate
 ## CREATE IMAGE — FALLBACK SINGLE REFERENCE (COPY-PASTE)
 Hanya jika pelat kedua merusak hasil dan seluruh detail lolos QC. Kosongkan slot 2.
 ```text
-Reference 1: approved master, sole authority for Dorian Gray facial identity and rendering style.
+Reference 1: approved master, sole authority for Dorian Gray identity, wardrobe and rendering style.
 Preserve the approved reference's identity, degree of stylization and established geometry; never copy studio lighting into a different scene.
 
 Premium cinematic painterly stylized realism.
@@ -116,8 +116,8 @@ excessive beauty retouching or flat 2D illustration.
 
 Cinematic painterly 3D animated feature frame. Sculpted facial planes, restrained gouache strokes on cheeks and hair, naturally sized eyes and matte woven cloth. Match the same painted finish in the background. Frame from just above the hair to the upper chest with both eyes and the chin readable.
 
-Exactly one visible living human face: Dorian Gray; youthful golden-blond wavy hair, blue-grey eyes, clean-shaven, refined oval face; no physical ageing. Costume: dark formal coat, charcoal waistcoat, muted oxblood cravat, ivory shirt. No other visible face, no person in reflection.
-Dorian sits beside an ornate mirror, youthful face visible directly, the mirror angled away so only a sliver of empty room reflects.
+Exactly one visible living human face: Dorian Gray. No other visible face, no person in reflection.
+Dorian sits beside an ornate mirror, face visible directly, the mirror angled away so only a sliver of empty room reflects.
 
 Late Victorian England, Dorian’s residence. Polished walnut desk near left window, ivory walls, dark emerald accents, mirror on right wall; hall is a distinct adjacent zone. Before relocation portrait is in salon, never in two physical rooms at once. Show only angle-appropriate elements; follow the stated room layout.
 Horizontal 16:9 animated feature-film frame, MCU, mirror-side profile. Clear visual hierarchy, sufficient headroom and relevant support/contact visibility.

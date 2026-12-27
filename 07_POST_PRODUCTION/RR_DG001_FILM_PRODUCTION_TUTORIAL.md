@@ -1,5 +1,7 @@
 # RECAPSREADS — COMPLETE FILM PRODUCTION TUTORIAL V1.0
 
+> [V4.7 · Standar produksi dan contoh R2](../05_PRODUCTION_PROMPTS/PRODUKSI-V47.md) · Variasi visual kecil diterima selama identitas, ruang dan aksi tetap konsisten.
+
 > **V4.6 · SC03** · [Panduan FIN dan hasil uji](../05_PRODUCTION_PROMPTS/SC03/FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
 
 **RR_DG001_REV_002 · 9 Desember 2026 · Bahasa operator: Indonesia**

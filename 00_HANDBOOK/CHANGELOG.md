@@ -1,5 +1,9 @@
 # RecapsReads Production Handbook — CHANGELOG
 
+## 27 Desember 2026 · V4.7
+
+[SC03 R2](../05_PRODUCTION_PROMPTS/PRODUKSI-V47.md) diterima produser sebagai acuan visual. Koreksi figur tambahan SH07, fallback dan pemeriksaan ekspor. Conform dan izin rilis tetap terpisah.
+
 ## 27 Desember 2026 · SC03 FIN V4.6
 
 [Uji FIN](../05_PRODUCTION_PROMPTS/SC03/FIN-V46.md) mencatat pertukaran posisi dan variasi cut. Khusus CL003, pasang Basil P02 kiri lalu Dorian P01 kanan. Urutan editorial tetap Dorian lalu Basil. Take A menunggu QC, A2 ditolak karena dissolve. Uji statis melalui test_v43.py dan validate_v43.py. Belum ada persetujuan final.

@@ -1,5 +1,7 @@
 # RECAPSREADS — PRODUCTION HANDBOOK
 
+> [V4.7 · Standar produksi dan contoh R2](../05_PRODUCTION_PROMPTS/PRODUKSI-V47.md) · Variasi visual kecil diterima selama identitas, ruang dan aksi tetap konsisten.
+
 > **V4.6 · SC03** · [Panduan FIN dan hasil uji](../05_PRODUCTION_PROMPTS/SC03/FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
 
 > [V4.5 · Identitas dari master](../05_PRODUCTION_PROMPTS/REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika gagal saat inspeksi atau identitas berubah setelah cut, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.

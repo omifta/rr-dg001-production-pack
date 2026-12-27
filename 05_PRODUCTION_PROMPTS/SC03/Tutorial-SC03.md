@@ -1,5 +1,7 @@
 # SC03 · Studio Basil di VideoExpress.ai
 
+> [V4.7 · Standar produksi dan contoh R2](../PRODUKSI-V47.md) · Variasi visual kecil diterima selama identitas, ruang dan aksi tetap konsisten.
+
 > **V4.6 · SC03** · [Panduan FIN dan hasil uji](FIN-V46.md). CL003 memakai DORIAN_GRAY_FIN, slot 1 Basil P02 kiri dan slot 2 Dorian P01 kanan. Urutan ini khusus CL003. Pertahankan rute lain.
 
 > [V4.5 · Identitas dari master](../REFERENSI-V45.md) · Gunakan master sesuai kostum. **V4.5 · MS bersyarat** · Jalankan MS jika semua wajah sudah hadir bersama dalam close-up pembuka, tajam, utuh, tidak tertutup dan sesuai master. Jika opening, identitas, gerak atau timing gagal, pakai satu SS per shot dan potong di editor. Pilih satu jalur saja.
@@ -439,7 +441,7 @@ backgrounds. Not hyperrealistic CGI, exaggerated cartoon proportions,
 doll-like faces, oversized eyes or heads, glossy plastic rendering,
 excessive beauty retouching or flat 2D illustration.
 
-Dorian alone. Seated on the right in the same walnut posing chair, listening intently to someone offscreen left. Relaxed eyebrows. Tight eye-level close-up, hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
+Dorian alone. Seated on the right in the same walnut posing chair, gazing slightly left of camera. Empty ivory wall fills the left third. Clean unobstructed foreground. Relaxed eyebrows. Tight eye-level close-up, hands offscreen. Basil’s late Victorian London studio. Landscape 16:9. Ivory plaster and walnut. Warm-neutral daylight from the left, soft shadows, moderate contrast. Both eyes visible, forehead and chin intact, lips naturally closed. No other people, reflections or visible artwork. No modern objects, text, logo or watermark.
 ```
 
 #### VIDEO PROMPT

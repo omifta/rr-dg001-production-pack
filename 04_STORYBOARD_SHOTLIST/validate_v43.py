@@ -359,7 +359,7 @@ if __name__ == '__main__':
     digest = hashlib.sha256()
     for path in sorted(P.glob('SC*/*.md')):
         digest.update(str(path).encode() + b'\0' + path.read_bytes() + b'\0')
-    assert digest.hexdigest() == 'd2ca96bbf4110551d204855d875cacb35f4ecc473479a0143440feb9426afa7a', 'Unexpected scene file changes'
+    assert digest.hexdigest() == 'd4c7ff41eb5c09dfbc7c05067df3f427e54a4579ea455e65eb886e8c3e6a9ef5', 'Unexpected scene file changes'
     locked.extend(str(D / name) for name in (
         'SCENE_SUMMARY.csv', 'SHOT_LIST.csv', 'AUDIO_TO_SHOT_CONFORM.csv', 'ASSET_REGISTRY.csv', 'CUE_TO_SHOT_MAP.csv'))
     subprocess.run(['git', 'diff', '--exit-code', BASE, '--', *locked], check=True)
